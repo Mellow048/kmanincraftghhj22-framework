@@ -2,18 +2,43 @@
   "tool": "scripts/sound.py v1",
   "film": "in-this-town-nobody-eats-the-honey",
   "mix": "public/audio/in-this-town-nobody-eats-the-honey/mix.mp3",
-  "seconds": 99.5,
+  "seconds": 99.5333,
   "built_from": {
-    "timing.json": "9f8f459c7f8f5fd1df687823ebc9a7c1a95fd52b",
-    "sound.json": "0c44d909d32b227ddfe0fa6e10bac7714b4aecc1",
-    "narration.mp3": "ff99eb439c0df0dbd3d61a41743038ed6ef9cd97"
+    "timing.json": "fe575c812223f0d0fa1f9654a61eea93f7112330",
+    "sound.json": "77c9057b4d6e07c420d843b4f1f730b27805e6a0",
+    "narration.mp3": "c5f8562eebd58118b753e5063d239bddd8fdc391"
   },
-  "mix_sha1": "d1b7c8e51e6f39cd6c62547dc56711f4d45e278d",
+  "mix_sha1": "dfb431165fd2a5e57de58bad90a61630a0260fcc",
   "music_sections": [
     {
       "from": "1.town",
-      "mood": "town",
+      "mood": "curious",
       "at": 0.0
+    },
+    {
+      "from": "2.poppy",
+      "mood": "playful",
+      "at": 10.9
+    },
+    {
+      "from": "3.try",
+      "mood": "wonder",
+      "at": 25.37
+    },
+    {
+      "from": "4.golden",
+      "mood": "drone",
+      "at": 40.9
+    },
+    {
+      "from": "5.hall",
+      "mood": "tense",
+      "at": 55.17
+    },
+    {
+      "from": "6.list",
+      "mood": "hope",
+      "at": 72.23
     }
   ],
   "music_file": {
@@ -30,22 +55,14 @@
     "sfxKinds": 6,
     "longestGapSeconds": 4.1,
     "longestGapAt": 72.2,
-    "sfxBuried": 18,
-    "voiceOverRestMedianDb": 12.1,
-    "voiceOverRestWorstDb": 4.3,
+    "sfxBuried": 7,
+    "voiceOverRestMedianDb": 11.9,
+    "voiceOverRestWorstDb": 4.1,
     "voiceOverRestWorst": [
       {
-        "db": 4.3,
+        "db": 4.1,
         "t": 4.8,
         "cue": "1.tag",
-        "sounding": [
-          "chime"
-        ]
-      },
-      {
-        "db": 4.4,
-        "t": 82.1,
-        "cue": "6.grandma",
         "sounding": [
           "chime"
         ]
@@ -59,7 +76,7 @@
         ]
       },
       {
-        "db": 6.7,
+        "db": 5.3,
         "t": 34.1,
         "cue": "3.well",
         "sounding": [
@@ -67,7 +84,7 @@
         ]
       },
       {
-        "db": 7.0,
+        "db": 5.6,
         "t": 43.9,
         "cue": "4.land",
         "sounding": [
@@ -75,18 +92,25 @@
         ]
       },
       {
-        "db": 7.5,
-        "t": 69.4,
-        "cue": "5.mine",
+        "db": 6.2,
+        "t": 14.2,
+        "cue": "2.bus",
         "sounding": [
-          "chime",
-          "pop"
+          "chime"
+        ]
+      },
+      {
+        "db": 6.8,
+        "t": 57.1,
+        "cue": "5.pour",
+        "sounding": [
+          "chime"
         ]
       }
     ],
-    "lufs": -14.7,
+    "lufs": -14.8,
     "truePeakDb": -2.2,
-    "limiterMaxDb": 0.9
+    "limiterMaxDb": 0.5
   },
   "failures": []
 }
