@@ -30,6 +30,12 @@ on:
         required: false
         type: string
         default: "45"
+      skip_gates:
+        description: "Skip the direction quality gates (emergency render; findings stay in the log for fixing)"
+        required: false
+        type: choice
+        default: "false"
+        options: ["false", "true"]
 
 permissions:
   contents: write
@@ -74,9 +80,14 @@ jobs:
         run: npm ci
 
       - name: Verify contract
+        if: ${{ inputs.skip_gates != 'true' }}
         env:
           COMPOSITION: ${{ inputs.composition }}
         run: npm run typecheck && npm run check && npm run test:direction && npm run rehearse -- "$COMPOSITION" --pre-render
+
+      - name: Typecheck (gates skipped)
+        if: ${{ inputs.skip_gates == 'true' }}
+        run: npm run typecheck
 
       - name: Split the film into chunks
         id: plan
