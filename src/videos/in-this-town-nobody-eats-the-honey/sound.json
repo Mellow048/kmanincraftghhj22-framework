@@ -18,7 +18,8 @@
    {
     "from": "3.try",
     "mood": "wonder",
-    "why": "The classroom says sorry to a bee; a sting kills the bee"
+    "why": "The classroom says sorry to a bee; a sting kills the bee",
+    "gain": -2
    },
    {
     "from": "4.golden",
@@ -36,7 +37,7 @@
     "why": "Payoff: his bee stays at dusk; the town plants 400 flowers and says sorry"
    }
   ],
-  "duck": 2.2
+  "duck": 3.0
  },
  "beds": [
   {
