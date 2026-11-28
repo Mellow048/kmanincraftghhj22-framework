@@ -24,6 +24,7 @@ import {
  */
 export const scene3 = storyScene(timing, {
   id: "scene3",
+  title: "Storm Breaks the Torches",
   shots: [
     {
       cue: "5.wind",

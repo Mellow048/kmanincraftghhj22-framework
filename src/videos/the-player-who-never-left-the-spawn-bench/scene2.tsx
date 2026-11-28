@@ -26,6 +26,7 @@ import {
  */
 export const scene2 = storyScene(timing, {
   id: "scene2",
+  title: "Griefer Jake Comes Mocking",
   shots: [
     {
       cue: "3.jake",

@@ -1,5 +1,5 @@
 import React from "react";
-import { Block, Dust, GodRay, LightPool, Torch, Vox } from "../../src/engine";
+import { Block, Dust, GodRay, LightPool, SolidBox, Torch, Vox } from "../../src/engine";
 import type { BlockKind, Vec3 } from "../../src/engine";
 import { Lantern } from "./things";
 

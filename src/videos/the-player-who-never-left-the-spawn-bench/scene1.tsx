@@ -19,6 +19,7 @@ import {
  */
 export const scene1 = storyScene(timing, {
   id: "scene1",
+  title: "Maya on the Spawn Bench",
   shots: [
     {
       cue: "1.bench",

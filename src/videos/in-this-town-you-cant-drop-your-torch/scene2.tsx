@@ -19,6 +19,7 @@ import {
  */
 export const scene2 = storyScene(timing, {
   id: "scene2",
+  title: "Kai Walks the Dark Avenue",
   shots: [
     {
       cue: "3.kai",

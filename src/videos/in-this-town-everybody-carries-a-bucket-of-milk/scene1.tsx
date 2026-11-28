@@ -142,7 +142,7 @@ export const scene1 = storyScene(timing, {
       zone: "town",
       note: "Comedy gag 4: Baker holds a blue water bucket instead of milk and starts rising.",
       stage: (t) => (
-        <Villager position={[0, ease(ramp(t, 0.35, 1.0)) * 2.2, 1.4]} rotationY={0} robe="white" animation="scared" face="wow" time={t} />
+        <Villager position={[0, ease(ramp(t, 0.35, 1.0)) * 2.2, 1.4]} rotationY={0} animation="scared" face="wow" time={t} />
       ),
     },
     {

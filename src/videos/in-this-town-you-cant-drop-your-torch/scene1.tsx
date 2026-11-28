@@ -21,6 +21,7 @@ import {
  */
 export const scene1 = storyScene(timing, {
   id: "scene1",
+  title: "Torch-Lit Avenue Hook",
   shots: [
     {
       cue: "1.town",

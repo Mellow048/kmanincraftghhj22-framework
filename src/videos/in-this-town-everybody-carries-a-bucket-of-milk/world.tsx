@@ -10,9 +10,9 @@ export const World: React.FC = () => (
       <Vox kind="grass" position={[0, -0.25, 0]} size={[44, 0.5, 44]} />
       <Vox kind="cobble" position={[0, 0.02, 2]} size={[14, 0.08, 16]} />
       {/* Houses lining north side (fronts at z = -4.2, exterior action stays z >= -2.5) */}
-      <Hut at={[-7.2, 0, -4.5]} wall="#c98e52" roof="#6e3c22" />
-      <Hut at={[0, 0, -5.2]} wall="#d4c7ad" roof="#3d5a80" />
-      <Hut at={[7.2, 0, -4.5]} wall="#f0ede4" roof="#228c4a" />
+      <Hut at={[-7.2, 0, -4.5]} wall="planks" tint="#c98e52" roof="#6e3c22" />
+      <Hut at={[0, 0, -5.2]} wall="planks" tint="#d4c7ad" roof="#3d5a80" />
+      <Hut at={[7.2, 0, -4.5]} wall="planks" tint="#f0ede4" roof="#228c4a" />
       <Tree position={[-10.5, 0, 2.5]} height={4.8} />
       <Tree position={[10.5, 0, 2.2]} height={4.5} />
       <Torch position={[-3.6, 1.4, 4.2]} light={0} />

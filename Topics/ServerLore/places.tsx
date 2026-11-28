@@ -20,7 +20,6 @@ import {
 } from "../../src/engine";
 import { SolidBox } from "../../src/engine";
 import type { Vec3 } from "../../src/engine";
-import { SolidBox } from "../../src/engine";
 import { Clock3AM, WritableBook } from "./props";
 
 /**

@@ -24,6 +24,7 @@ import {
  */
 export const scene3 = storyScene(timing, {
   id: "scene3",
+  title: "The Crater & The Torch Light",
   shots: [
     {
       cue: "5.quiet",
@@ -79,7 +80,7 @@ export const scene3 = storyScene(timing, {
         return (
           <>
             <Crater position={[0, 0, 1.2]} debris={1} />
-            <Owner position={[0, 0, 2.8]} rotationY={0} animation="cheer" face="brave" torch time={t} />
+            <Owner position={[0, 0, 2.8]} rotationY={0} animation="cheer" face="brave" time={t} />
             <ServerPlayer role="friendA" position={a.position} rotationY={a.rotationY} animation="run" animDistance={a.animDistance} torch time={t} />
             <ServerPlayer role="friendB" position={b.position} rotationY={b.rotationY} animation="run" animDistance={b.animDistance} torch time={t} />
             <ServerPlayer role="friendC" position={c.position} rotationY={c.rotationY} animation="run" animDistance={c.animDistance} torch time={t} />

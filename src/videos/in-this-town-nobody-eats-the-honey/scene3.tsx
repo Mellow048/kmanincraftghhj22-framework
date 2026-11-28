@@ -33,7 +33,7 @@ export const scene3 = storyScene(timing, {
           animation="creep"
           face="grin"
           time={t}
-          head={<Block position={[0, 0.16, 0]} size={[0.56, 0.44, 0.56]} color="#9ea8b4" headYaw={Math.sin(t * 2.0) * 0.14} />}
+          head={<Block position={[0, 0.16, 0]} size={[0.56, 0.44, 0.56]} color="#9ea8b4" />}
         >
           <WoodenSpoon position={[0, 0, 0.24]} scale={1.05} />
         </Kid>
@@ -51,7 +51,7 @@ export const scene3 = storyScene(timing, {
           animation="reach" blendTo="idle" blend={ease(ramp(t, 0.1, 0.52))}
           face="smile"
           time={t}
-          head={<Block position={[0, 0.16, 0]} size={[0.56, 0.44, 0.56]} color="#9ea8b4" headYaw={Math.sin(t * 2.0) * 0.14} />}
+          head={<Block position={[0, 0.16, 0]} size={[0.56, 0.44, 0.56]} color="#9ea8b4" />}
         >
           <WoodenSpoon position={[0, 0.1, 0.28]} scale={1.1} />
         </Kid>

@@ -24,6 +24,7 @@ import {
  */
 export const scene4 = storyScene(timing, {
   id: "scene4",
+  title: "Chief Flint & The Light Bugs",
   shots: [
     {
       cue: "7.flint2",
