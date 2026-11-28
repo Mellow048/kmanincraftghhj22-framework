@@ -132,15 +132,18 @@ export const scene3 = storyScene(timing, {
       ...cam.twoShot({ a: at(S, -0.7, 0, 7.0), b: at(S, 0.7, 0, 7.0), dist: 4.8, to: 4.08, height: 1.5, fov: 42 }),
       zone: "smp",
       look: "overworld-sunset",
-      note: "Grandson Sam steps out the front door and hugs Arthur under the glowing blue roof.",
-      stage: (t) => (
-        <>
-          <BlueRoofCottage position={at(S, 0, 0, 10.5)} roofMode="glowing" />
-          <FloatingHeart position={at(S, 0, 2.3, 7.0)} count={8} t={t} />
-          <ServerPlayer role="friendA" hair="#d6dbe2" shirtColor="#4a6fa5" nameTag="Arthur" position={at(S, -0.65, 0, 7.0)} rotationY={1.0} animation="hug" blendTo="idle" blend={ease(ramp(t, 0.12, 0.6))} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-          <ServerPlayer role="hero" nameTag="Sam" position={at(S, 0.65, 0, 7.0)} rotationY={-1.0} animation="hug" blendTo="idle" blend={ease(ramp(t, 0.12, 0.6))} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-        </>
-      ),
+      note: "Grandson Sam sprints out the front door across the porch and hugs Arthur under the glowing blue roof.",
+      stage: (t) => {
+        const w = moveBetween(at(S, 3.0, 0, 4.6), at(S, 0.65, 0, 7.0), t, 0.05, 0.9);
+        return (
+          <>
+            <BlueRoofCottage position={at(S, 0, 0, 10.5)} roofMode="glowing" />
+            <FloatingHeart position={at(S, 0, 2.3, 7.0)} count={8} t={t} />
+            <ServerPlayer role="friendA" hair="#d6dbe2" shirtColor="#4a6fa5" nameTag="Arthur" position={at(S, -0.65, 0, 7.0)} rotationY={1.0} animation="hug" blendTo="idle" blend={ease(ramp(t, 0.12, 0.6))} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <ServerPlayer role="hero" nameTag="Sam" position={w.position} rotationY={w.rotationY} animation={w.moving ? "run" : "hug"} animDistance={w.animDistance} blendTo="idle" blend={ease(ramp(t, 0.95, 1.35))} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+          </>
+        );
+      },
     },
     {
       cue: "7.found",

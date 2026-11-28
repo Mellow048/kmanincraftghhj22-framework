@@ -126,13 +126,16 @@ export const scene1 = storyScene(timing, {
       ...cam.twoShot({ a: at(S, -0.8, 0, 6.4), b: at(S, 1.1, 0, 6.4), dist: 5.0, to: 4.25, height: 1.5, fov: 42 }),
       zone: "smp",
       note: "Bully Rex follows Arthur around mocking every single step.",
-      stage: (t) => (
-        <>
-          <BlueRoofCottage position={at(S, 0, 0, 10.5)} roofMode="blue" />
-          <ServerPlayer role="friendA" hair="#d6dbe2" shirtColor="#4a6fa5" nameTag="Arthur" position={at(S, 1.1, 0, 6.4)} rotationY={0.4} animation="idle" blendTo="lookAround" blend={ease(ramp(t, 0.2, 0.9))} face="sad" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-          <ServerPlayer role="bully" nameTag="Rex" position={at(S, -0.9, 0, 6.4)} rotationY={1.1} animation="point" blendTo="idle" blend={ease(ramp(t, 0.12, 0.52))} face="laugh" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-        </>
-      ),
+      stage: (t) => {
+        const w = moveBetween(at(S, -3.2, 0, 8.0), at(S, -0.9, 0, 6.4), t, 0.1, 1.3);
+        return (
+          <>
+            <BlueRoofCottage position={at(S, 0, 0, 10.5)} roofMode="blue" />
+            <ServerPlayer role="friendA" hair="#d6dbe2" shirtColor="#4a6fa5" nameTag="Arthur" position={at(S, 1.1, 0, 6.4)} rotationY={0.4} animation="idle" blendTo="lookAround" blend={ease(ramp(t, 0.2, 0.9))} face="sad" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <ServerPlayer role="bully" nameTag="Rex" position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "point"} animDistance={w.animDistance} blendTo="idle" blend={ease(ramp(t, 1.4, 1.8))} face="laugh" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+          </>
+        );
+      },
     },
     {
       cue: "3.desk",
