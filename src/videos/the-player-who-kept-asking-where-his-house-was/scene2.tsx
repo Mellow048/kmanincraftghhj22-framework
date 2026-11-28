@@ -1,6 +1,7 @@
 import {
   BlueLanternRoad,
   BlueRoofCottage,
+  TrailSign,
   ChestGridUI,
   EnchantedCompass,
   LodestoneBlock,
