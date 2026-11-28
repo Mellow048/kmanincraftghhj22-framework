@@ -122,7 +122,7 @@ is cut into several pictures in the scene files (`cut:`).
 # clip 20b-hus wait 0.6
 [7.hus1] HUS HUS HUS! HUS HUS HUS!
 # clip 21-bro wait 0.65
-[7.bro] BRO. HOW?!
+[7.bro] Bro. How?!
 # clip 22-training wait 0.6
 [7.training] Training.
 # clip 23-hus3 wait 0.75

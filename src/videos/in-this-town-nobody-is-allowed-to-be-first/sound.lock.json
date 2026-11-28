@@ -2,13 +2,13 @@
   "tool": "scripts/sound.py v1",
   "film": "in-this-town-nobody-is-allowed-to-be-first",
   "mix": "public/audio/in-this-town-nobody-is-allowed-to-be-first/mix.mp3",
-  "seconds": 98.4333,
+  "seconds": 98.4667,
   "built_from": {
-    "timing.json": "653d2f90e75b29bde961890c5b4437fb5a84a2bd",
-    "sound.json": "5ada137fa94db890596733d752739e94a0892d46",
-    "narration.mp3": "3f605315205d7f45b214b0f62393ea801c3f0d1d"
+    "timing.json": "a9e6191b53f881a8c4f65c61f3765e3323ed1f87",
+    "sound.json": "cbb00c4212b115a04d1e3d3d74b4438dadd89f2d",
+    "narration.mp3": "9761c3189a0a62e9adfb3bb0e6b5a188c5194e99"
   },
-  "mix_sha1": "d9fb35bdf6376ffd9245082a783ed1fcea541a88",
+  "mix_sha1": "d5f9f7455fa8e06e5692706e2c2c2050722f6419",
   "music_sections": [
     {
       "from": "1.door",
@@ -23,7 +23,7 @@
     {
       "from": "3.try",
       "mood": "wonder",
-      "at": 28.13
+      "at": 28.17
     },
     {
       "from": "4.friend",
@@ -33,7 +33,7 @@
     {
       "from": "5.dusk",
       "mood": "dark",
-      "at": 48.1
+      "at": 48.13
     },
     {
       "from": "6.run",
@@ -53,20 +53,28 @@
     "sfx": 71,
     "sfxPerMinute": 43.3,
     "sfxKinds": 6,
-    "longestGapSeconds": 3.8,
-    "longestGapAt": 74.3,
-    "sfxBuried": 4,
+    "longestGapSeconds": 3.7,
+    "longestGapAt": 74.4,
+    "sfxBuried": 2,
     "voiceOverRestMedianDb": 12.1,
-    "voiceOverRestWorstDb": 3.4,
+    "voiceOverRestWorstDb": 3.6,
     "voiceOverRestWorst": [
       {
-        "db": 3.4,
+        "db": 3.6,
         "t": 7.0,
         "cue": "1.what",
         "sounding": []
       },
       {
-        "db": 3.9,
+        "db": 4.9,
+        "t": 96.2,
+        "cue": "6.free",
+        "sounding": [
+          "ding"
+        ]
+      },
+      {
+        "db": 5.1,
         "t": 35.3,
         "cue": "3.laugh",
         "sounding": [
@@ -83,21 +91,13 @@
         ]
       },
       {
-        "db": 5.6,
-        "t": 66.0,
-        "cue": "5.never",
+        "db": 6.6,
+        "t": 91.7,
+        "cue": "6.crowd",
         "sounding": []
       },
       {
-        "db": 6.3,
-        "t": 59.3,
-        "cue": "5.skel",
-        "sounding": [
-          "chime"
-        ]
-      },
-      {
-        "db": 6.7,
+        "db": 6.8,
         "t": 18.0,
         "cue": "2.itch",
         "sounding": [
@@ -108,7 +108,7 @@
     ],
     "lufs": -14.8,
     "truePeakDb": -2.2,
-    "limiterMaxDb": 1.1
+    "limiterMaxDb": 0.9
   },
   "failures": []
 }

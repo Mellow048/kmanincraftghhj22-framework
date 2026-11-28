@@ -2,13 +2,13 @@
   "tool": "scripts/sound.py v1",
   "film": "still-rushing-the-third-one",
   "mix": "public/audio/still-rushing-the-third-one/mix.mp3",
-  "seconds": 85.0667,
+  "seconds": 68.7667,
   "built_from": {
-    "timing.json": "3514ce1be35a017400af67de66735c11184e4ec8",
+    "timing.json": "9c56ccc7dc948b07137b9ffd3ee1a9028dbe43b5",
     "sound.json": "788e0c21c6550519a5946ed9f651812e272372b1",
-    "narration.mp3": "1c27fdd841f00116cdf6ca75597c92e6f8a50aec"
+    "narration.mp3": "36ef9cb29ce1a4bb4e1642155d4d8e6f627fb8cc"
   },
-  "mix_sha1": "c4e435e87907be7fbac46bd09163f63a4524ea50",
+  "mix_sha1": "3ceb326683db2de2bbf8c49452590ab6970819f7",
   "music_sections": [
     {
       "from": "1.trial",
@@ -18,145 +18,149 @@
     {
       "from": "1.best",
       "mood": "playful",
-      "at": 4.3
+      "at": 3.83
     },
     {
       "from": "2.gold",
       "mood": "wonder",
-      "at": 11.97
+      "at": 10.37
     },
     {
       "from": "2.fold",
       "mood": "playful",
-      "at": 19.53
+      "at": 16.33
     },
     {
       "from": "3.friday",
       "mood": "party",
-      "at": 21.67
+      "at": 18.2
     },
     {
       "from": "3.stay",
       "mood": "grind",
-      "at": 23.9
+      "at": 19.93
     },
     {
       "from": "4.almost",
       "mood": "playful",
-      "at": 36.57
+      "at": 30.43
     },
     {
       "from": "4.dots",
       "mood": "curious",
-      "at": 39.63
+      "at": 32.1
     },
     {
       "from": "5.drill",
       "mood": "grind",
-      "at": 52.1
+      "at": 41.73
     },
     {
       "from": "6.full",
       "mood": "tense",
-      "at": 54.27
+      "at": 43.17
     },
     {
       "from": "6.three",
       "mood": "none",
-      "at": 63.5
+      "at": 51.2
     },
     {
       "from": "7.mine",
       "mood": "hope",
-      "at": 65.47
+      "at": 53.07
     },
     {
       "from": "7.shut",
       "mood": "playful",
-      "at": 68.97
+      "at": 55.83
     },
     {
       "from": "7.pair",
       "mood": "hope",
-      "at": 77.43
+      "at": 61.63
     },
     {
       "from": "7.training",
       "mood": "none",
-      "at": 82.07
+      "at": 66.27
     },
     {
       "from": "7.echo",
       "mood": "grind",
-      "at": 83.2
+      "at": 67.6
     }
   ],
   "beds": 4,
   "measured": {
-    "musicUnderVoiceDb": 19.2,
-    "secondsWithoutMusic": 4.0,
+    "musicUnderVoiceDb": 18.4,
+    "secondsWithoutMusic": 3.6,
     "bedsUnderVoiceDb": 28.7,
     "sfx": 108,
-    "sfxPerMinute": 76.2,
+    "sfxPerMinute": 94.2,
     "sfxKinds": 26,
-    "longestGapSeconds": 2.6,
-    "longestGapAt": 37.3,
+    "longestGapSeconds": 1.5,
+    "longestGapAt": 54.6,
     "sfxBuried": 0,
-    "voiceOverRestMedianDb": 16.1,
-    "voiceOverRestWorstDb": 5.3,
+    "voiceOverRestMedianDb": 14.9,
+    "voiceOverRestWorstDb": 8.0,
     "voiceOverRestWorst": [
       {
-        "db": 5.3,
-        "t": 10.1,
-        "cue": "1.day",
-        "sounding": [
-          "count"
-        ]
-      },
-      {
-        "db": 6.0,
-        "t": 55.9,
-        "cue": "6.full",
-        "sounding": [
-          "cheer"
-        ]
-      },
-      {
-        "db": 7.1,
-        "t": 76.8,
-        "cue": "7.wedge",
-        "sounding": [
-          "creak"
-        ]
-      },
-      {
-        "db": 7.2,
-        "t": 84.2,
-        "cue": "7.echo",
-        "sounding": [
-          "plink"
-        ]
-      },
-      {
         "db": 8.0,
-        "t": 78.0,
+        "t": 62.2,
         "cue": "7.pair",
         "sounding": [
           "ding"
         ]
       },
       {
-        "db": 8.3,
-        "t": 45.4,
-        "cue": "5.watch",
+        "db": 8.9,
+        "t": 11.3,
+        "cue": "2.gold",
         "sounding": [
-          "rustle"
+          "chime"
+        ]
+      },
+      {
+        "db": 9.7,
+        "t": 5.5,
+        "cue": "1.drink",
+        "sounding": [
+          "plink",
+          "scrape"
+        ]
+      },
+      {
+        "db": 10.3,
+        "t": 14.2,
+        "cue": "2.year",
+        "sounding": [
+          "ding"
+        ]
+      },
+      {
+        "db": 10.4,
+        "t": 54.2,
+        "cue": "7.mine",
+        "sounding": [
+          "chime",
+          "creak",
+          "step_wood"
+        ]
+      },
+      {
+        "db": 10.6,
+        "t": 53.3,
+        "cue": "7.mine",
+        "sounding": [
+          "chime",
+          "place"
         ]
       }
     ],
     "lufs": -14.8,
-    "truePeakDb": -2.9,
-    "limiterMaxDb": 0.0
+    "truePeakDb": -2.2,
+    "limiterMaxDb": 1.3
   },
   "failures": []
 }

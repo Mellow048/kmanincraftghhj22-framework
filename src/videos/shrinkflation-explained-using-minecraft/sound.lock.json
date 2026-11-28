@@ -4,11 +4,11 @@
   "mix": "public/audio/shrinkflation-explained-using-minecraft/mix.mp3",
   "seconds": 85.8,
   "built_from": {
-    "timing.json": "eee745a9f5b878f1f146a69744093034efa79020",
-    "sound.json": "bb752ec88455b0c928d471f10f6bacc4cf116ac1",
-    "narration.mp3": "5469567ee739caef23340c42f01f5da3730862e9"
+    "timing.json": "541d74296a93488a993cf6c6ca7b3a06b376673a",
+    "sound.json": "3f81a7c3dce2707ec4befff8fb6a8c0d3926ee42",
+    "narration.mp3": "1f8bd89fded0ec44d9c114c63196dc34e6425344"
   },
-  "mix_sha1": "82c2134a4fffc6579aacc9806676575d26f3c54d",
+  "mix_sha1": "721cbdcafca96e165ebb0550e10078bdaf3d80ab",
   "music_sections": [
     {
       "from": "1.hook",
@@ -18,7 +18,7 @@
     {
       "from": "2.day1",
       "mood": "playful",
-      "at": 9.47
+      "at": 9.43
     },
     {
       "from": "3.costs",
@@ -28,7 +28,7 @@
     {
       "from": "4.slam",
       "mood": "dark",
-      "at": 29.37
+      "at": 29.33
     },
     {
       "from": "5.chests",
@@ -60,32 +60,30 @@
     "sfxKinds": 6,
     "longestGapSeconds": 2.9,
     "longestGapAt": 6.6,
-    "sfxBuried": 2,
-    "voiceOverRestMedianDb": 11.8,
-    "voiceOverRestWorstDb": 4.1,
+    "sfxBuried": 1,
+    "voiceOverRestMedianDb": 11.9,
+    "voiceOverRestWorstDb": 5.7,
     "voiceOverRestWorst": [
       {
-        "db": 4.1,
-        "t": 50.9,
-        "cue": "4.w3",
+        "db": 5.7,
+        "t": 48.7,
+        "cue": "4.w2",
         "sounding": []
       },
       {
         "db": 6.2,
-        "t": 6.2,
-        "cue": "1.slice",
-        "sounding": [
-          "chime",
-          "pop",
-          "whoosh"
-        ]
-      },
-      {
-        "db": 6.3,
         "t": 36.5,
         "cue": "4.cut",
         "sounding": [
           "whoosh"
+        ]
+      },
+      {
+        "db": 6.2,
+        "t": 28.6,
+        "cue": "3.zero",
+        "sounding": [
+          "chime"
         ]
       },
       {
@@ -97,25 +95,25 @@
         ]
       },
       {
-        "db": 6.4,
-        "t": 28.6,
-        "cue": "3.zero",
-        "sounding": [
-          "chime"
-        ]
-      },
-      {
         "db": 6.5,
         "t": 42.7,
         "cue": "4.pile",
         "sounding": [
           "chime"
         ]
+      },
+      {
+        "db": 6.6,
+        "t": 5.0,
+        "cue": "1.slice",
+        "sounding": [
+          "chime"
+        ]
       }
     ],
     "lufs": -14.8,
-    "truePeakDb": -2.2,
-    "limiterMaxDb": 1.1
+    "truePeakDb": -2.1,
+    "limiterMaxDb": 0.8
   },
   "failures": []
 }

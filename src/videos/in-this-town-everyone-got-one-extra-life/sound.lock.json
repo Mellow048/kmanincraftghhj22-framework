@@ -2,13 +2,13 @@
   "tool": "scripts/sound.py v1",
   "film": "in-this-town-everyone-got-one-extra-life",
   "mix": "public/audio/in-this-town-everyone-got-one-extra-life/mix.mp3",
-  "seconds": 99.4667,
+  "seconds": 99.4333,
   "built_from": {
-    "timing.json": "6f36450b863f90a73d4aab9d8e6136adf67ec67e",
-    "sound.json": "eb1df0af0bb2085e853b71f211710877932a1dad",
-    "narration.mp3": "12fdcd37f48f308d81ed7209c7ce13766946234f"
+    "timing.json": "9845eab17f12bceec66bb0c29d613504affeadff",
+    "sound.json": "33254fa83eb2a789a5934fcd65c5fd72fff2895d",
+    "narration.mp3": "29c351513f4cb51aaedfcf54c74d54b5a64d9666"
   },
-  "mix_sha1": "c50b0da6613a89015ecbae5c1976c7b60cdd3e47",
+  "mix_sha1": "4d0d97b504e7417e964ad4f4e86e8539b989de39",
   "music_sections": [
     {
       "from": "1.tower",
@@ -28,12 +28,12 @@
     {
       "from": "5.annual",
       "mood": "tense",
-      "at": 43.5
+      "at": 43.47
     },
     {
       "from": "6.dive",
       "mood": "party",
-      "at": 60.13
+      "at": 60.1
     },
     {
       "from": "7.sunset",
@@ -47,43 +47,26 @@
   },
   "beds": 0,
   "measured": {
-    "musicUnderVoiceDb": 13.1,
+    "musicUnderVoiceDb": 13.0,
     "secondsWithoutMusic": 0.4,
     "bedsUnderVoiceDb": null,
     "sfx": 75,
-    "sfxPerMinute": 45.2,
+    "sfxPerMinute": 45.3,
     "sfxKinds": 6,
     "longestGapSeconds": 2.3,
     "longestGapAt": 80.8,
-    "sfxBuried": 4,
+    "sfxBuried": 1,
     "voiceOverRestMedianDb": 12.2,
-    "voiceOverRestWorstDb": 4.0,
+    "voiceOverRestWorstDb": 4.5,
     "voiceOverRestWorst": [
       {
-        "db": 4.0,
+        "db": 4.5,
         "t": 77.8,
         "cue": "6.pig",
         "sounding": []
       },
       {
-        "db": 6.9,
-        "t": 5.0,
-        "cue": "1.pop",
-        "sounding": [
-          "chime"
-        ]
-      },
-      {
-        "db": 7.6,
-        "t": 24.0,
-        "cue": "3.jar",
-        "sounding": [
-          "chime",
-          "whoosh"
-        ]
-      },
-      {
-        "db": 7.7,
+        "db": 7.3,
         "t": 78.5,
         "cue": "6.pig",
         "sounding": [
@@ -91,24 +74,43 @@
         ]
       },
       {
-        "db": 7.9,
-        "t": 46.8,
-        "cue": "5.line",
-        "sounding": []
+        "db": 7.4,
+        "t": 5.0,
+        "cue": "1.pop",
+        "sounding": [
+          "chime"
+        ]
       },
       {
-        "db": 7.9,
+        "db": 7.4,
         "t": 37.7,
         "cue": "4.splash",
         "sounding": [
           "chime",
           "plink"
         ]
+      },
+      {
+        "db": 7.6,
+        "t": 47.5,
+        "cue": "5.line",
+        "sounding": [
+          "chime"
+        ]
+      },
+      {
+        "db": 7.7,
+        "t": 24.0,
+        "cue": "3.jar",
+        "sounding": [
+          "chime",
+          "whoosh"
+        ]
       }
     ],
     "lufs": -14.8,
-    "truePeakDb": -2.1,
-    "limiterMaxDb": 0.4
+    "truePeakDb": -2.2,
+    "limiterMaxDb": 0.6
   },
   "failures": []
 }
