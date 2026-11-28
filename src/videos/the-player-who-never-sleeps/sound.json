@@ -3,7 +3,7 @@
  "README": "The sound sheet. Read Topics/ServerLore/SOUND.md first. Times are cues and words, never seconds. Then: python3 scripts/sound.py build the-player-who-never-sleeps",
  "music": {
   "track": "Topics/ServerLore/up_happy.m4a",
-  "gain": -11,
+  "gain": -13.5,
   "trackFrom": 2.5,
   "sections": [
    {
@@ -28,8 +28,9 @@
    },
    {
     "from": "5.msg",
-    "mood": "none",
-    "why": "Emotional hush: the Owner's private message"
+    "mood": "drone",
+    "why": "Emotional hush: the Owner's private message (quiet drone: silence cap)",
+    "gain": -4
    },
    {
     "from": "6.one",
@@ -91,13 +92,13 @@
    "cue": "1.vamp",
    "sfx": "plink",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "1.open",
    "sfx": "swish",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "2.three",
@@ -108,7 +109,7 @@
    "cue": "2.sky",
    "sfx": "chime",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "2.fight",
@@ -119,7 +120,7 @@
    "cue": "2.roof",
    "sfx": "plink",
    "why": "keep beat-level audio energy alive",
-   "trim": -2
+   "trim": 0
   },
   {
    "cue": "3.not",
@@ -135,7 +136,7 @@
    "cue": "3.irl",
    "sfx": "chime",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "3.awake",
@@ -146,7 +147,7 @@
    "cue": "3.safe",
    "sfx": "plink",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "4.bully",
@@ -162,7 +163,7 @@
    "cue": "4.hurt",
    "sfx": "chime",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "4.left",
@@ -178,7 +179,7 @@
    "cue": "5.tell",
    "sfx": "swish",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "5.idea",
@@ -199,13 +200,13 @@
    "cue": "6.build",
    "sfx": "plink",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "6.fifty",
    "sfx": "swish",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "7.join",
@@ -216,7 +217,7 @@
    "cue": "7.wait",
    "sfx": "chime",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "7.chat",
@@ -227,13 +228,13 @@
    "cue": "7.all",
    "sfx": "plink",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "7.sleep",
    "sfx": "swish",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "7.dawn",
@@ -244,7 +245,7 @@
    "cue": "7.hug",
    "sfx": "chime",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "7.sub",
@@ -256,7 +257,7 @@
    "word": "bed",
    "sfx": "swish",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "1.vamp",
@@ -269,7 +270,7 @@
    "word": "everyone",
    "sfx": "chime",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "2.three",
@@ -282,21 +283,21 @@
    "word": "out",
    "sfx": "plink",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "2.fight",
    "word": "AM,",
    "sfx": "swish",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "3.not",
    "word": "vampire",
    "sfx": "chime",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "3.bro",
@@ -309,14 +310,14 @@
    "word": "brother",
    "sfx": "plink",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "3.awake",
    "word": "awake",
    "sfx": "swish",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "3.safe",
@@ -329,7 +330,7 @@
    "word": "laughed",
    "sfx": "chime",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "4.mock",
@@ -342,14 +343,14 @@
    "word": "and",
    "sfx": "plink",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "4.left",
    "word": "logged",
    "sfx": "swish",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "5.msg",
@@ -362,7 +363,7 @@
    "word": "about",
    "sfx": "chime",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "5.idea",
@@ -375,14 +376,14 @@
    "word": "Minecraft",
    "sfx": "plink",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "6.ping",
    "word": "to",
    "sfx": "swish",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "6.build",
@@ -395,7 +396,7 @@
    "word": "fifty",
    "sfx": "chime",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "7.join",
@@ -408,7 +409,7 @@
    "word": "smiling",
    "sfx": "plink",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 5
   }
  ],
  "raw": {

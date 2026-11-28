@@ -179,11 +179,6 @@
    "why": "keep beat-level audio energy alive"
   },
   {
-   "cue": "5.chests",
-   "sfx": "whoosh",
-   "why": "scene 5 starts: a new place or a new time"
-  },
-  {
    "cue": "5.before",
    "sfx": "pop",
    "why": "keep beat-level audio energy alive"
