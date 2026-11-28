@@ -2,13 +2,13 @@
   "tool": "scripts/sound.py v1",
   "film": "in-this-town-nobody-eats-the-honey",
   "mix": "public/audio/in-this-town-nobody-eats-the-honey/mix.mp3",
-  "seconds": 99.5333,
+  "seconds": 99.5,
   "built_from": {
-    "timing.json": "fe575c812223f0d0fa1f9654a61eea93f7112330",
-    "sound.json": "77c9057b4d6e07c420d843b4f1f730b27805e6a0",
-    "narration.mp3": "c5f8562eebd58118b753e5063d239bddd8fdc391"
+    "timing.json": "609a325ef9aa8f80601b21864feb5fe15f605cd7",
+    "sound.json": "0f06e475d698ebefb8d662025bcbdfd4e9a3ef1d",
+    "narration.mp3": "d06370c05e1aedab692abb7fd18501dfb6586f2b"
   },
-  "mix_sha1": "dfb431165fd2a5e57de58bad90a61630a0260fcc",
+  "mix_sha1": "c73ae009406316715d88542fcc8205f1394bce89",
   "music_sections": [
     {
       "from": "1.town",
@@ -47,20 +47,34 @@
   },
   "beds": 2,
   "measured": {
-    "musicUnderVoiceDb": 13.0,
-    "secondsWithoutMusic": 0.4,
+    "musicUnderVoiceDb": 14.3,
+    "secondsWithoutMusic": 0.5,
     "bedsUnderVoiceDb": 26.0,
     "sfx": 72,
     "sfxPerMinute": 43.4,
     "sfxKinds": 6,
     "longestGapSeconds": 4.1,
     "longestGapAt": 72.2,
-    "sfxBuried": 7,
-    "voiceOverRestMedianDb": 11.9,
+    "sfxBuried": 0,
+    "voiceOverRestMedianDb": 13.1,
     "voiceOverRestWorstDb": 4.1,
     "voiceOverRestWorst": [
       {
         "db": 4.1,
+        "t": 30.2,
+        "cue": "3.swarm",
+        "sounding": []
+      },
+      {
+        "db": 4.8,
+        "t": 80.6,
+        "cue": "6.why",
+        "sounding": [
+          "chime"
+        ]
+      },
+      {
+        "db": 4.9,
         "t": 4.8,
         "cue": "1.tag",
         "sounding": [
@@ -68,31 +82,7 @@
         ]
       },
       {
-        "db": 4.7,
-        "t": 97.0,
-        "cue": "6.sorry2",
-        "sounding": [
-          "ding"
-        ]
-      },
-      {
-        "db": 5.3,
-        "t": 34.1,
-        "cue": "3.well",
-        "sounding": [
-          "chime"
-        ]
-      },
-      {
-        "db": 5.6,
-        "t": 43.9,
-        "cue": "4.land",
-        "sounding": [
-          "chime"
-        ]
-      },
-      {
-        "db": 6.2,
+        "db": 6.0,
         "t": 14.2,
         "cue": "2.bus",
         "sounding": [
@@ -100,9 +90,17 @@
         ]
       },
       {
-        "db": 6.8,
-        "t": 57.1,
-        "cue": "5.pour",
+        "db": 6.1,
+        "t": 43.9,
+        "cue": "4.land",
+        "sounding": [
+          "chime"
+        ]
+      },
+      {
+        "db": 6.6,
+        "t": 34.1,
+        "cue": "3.well",
         "sounding": [
           "chime"
         ]
@@ -110,7 +108,7 @@
     ],
     "lufs": -14.8,
     "truePeakDb": -2.2,
-    "limiterMaxDb": 0.5
+    "limiterMaxDb": 1.1
   },
   "failures": []
 }

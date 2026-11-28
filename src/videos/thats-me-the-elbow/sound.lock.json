@@ -2,13 +2,13 @@
   "tool": "scripts/sound.py v1",
   "film": "thats-me-the-elbow",
   "mix": "public/audio/thats-me-the-elbow/mix.mp3",
-  "seconds": 77.5,
+  "seconds": 67.5667,
   "built_from": {
-    "timing.json": "c9b71f37cc05eb79004d6f03790b6dce9787c4e0",
-    "sound.json": "65c287fe1a9fb8851da3c8cbf2d5e2576c34a5ec",
-    "narration.mp3": "d2b2b346757cdb5ae62ac71621c958428e6c3a66"
+    "timing.json": "f2e3e5609738acab9dd9cb5ce151c9937a9d15da",
+    "sound.json": "95af91252483ab8aa8e612843c3b85a6a460992c",
+    "narration.mp3": "851e3dcbe0f456ffce3a484b7635426c1341604b"
   },
-  "mix_sha1": "a478c16753d74857aff7ec049943d67862c2c3ca",
+  "mix_sha1": "9c646eada622a5472ce5ec06d6b88cb6b00573e6",
   "music_sections": [
     {
       "from": "1.left",
@@ -18,143 +18,144 @@
     {
       "from": "2.drill",
       "mood": "grind",
-      "at": 2.97
+      "at": 3.33
     },
     {
       "from": "2.timer",
       "mood": "explain",
-      "at": 5.47
+      "at": 5.83
     },
     {
       "from": "3.tape",
       "mood": "curious",
-      "at": 16.93
+      "at": 15.4
     },
     {
       "from": "3.reps",
       "mood": "grind",
-      "at": 25.13
+      "at": 22.5
     },
     {
       "from": "4.friends",
       "mood": "playful",
-      "at": 26.47
+      "at": 23.77
     },
     {
       "from": "4.run",
       "mood": "grind",
-      "at": 30.53
+      "at": 27.37
     },
     {
       "from": "4.best",
       "mood": "wonder",
-      "at": 31.93
+      "at": 28.63
     },
     {
       "from": "4.ears",
       "mood": "none",
-      "at": 35.8
+      "at": 31.53
     },
     {
       "from": "5.chairs",
       "mood": "curious",
-      "at": 40.17
+      "at": 35.07
     },
     {
       "from": "5.reps",
       "mood": "grind",
-      "at": 52.03
+      "at": 45.0
     },
     {
       "from": "6.party",
       "mood": "hope",
-      "at": 54.37
+      "at": 47.57
     },
     {
       "from": "6.light",
       "mood": "tense",
-      "at": 58.5
+      "at": 51.07
     },
     {
       "from": "6.reps",
       "mood": "grind",
-      "at": 64.33
+      "at": 56.5
     },
     {
       "from": "6.fridge",
       "mood": "hope",
-      "at": 66.03
+      "at": 58.03
     },
     {
       "from": "7.couple",
       "mood": "playful",
-      "at": 70.3
+      "at": 61.57
     },
     {
       "from": "7.reps",
       "mood": "grind",
-      "at": 75.5
+      "at": 66.4
     }
   ],
   "beds": 5,
   "measured": {
-    "musicUnderVoiceDb": 18.3,
-    "secondsWithoutMusic": 5.2,
+    "musicUnderVoiceDb": 17.9,
+    "secondsWithoutMusic": 4.2,
     "bedsUnderVoiceDb": 29.3,
     "sfx": 94,
-    "sfxPerMinute": 72.8,
+    "sfxPerMinute": 83.5,
     "sfxKinds": 20,
-    "longestGapSeconds": 2.6,
-    "longestGapAt": 10.8,
-    "sfxBuried": 0,
-    "voiceOverRestMedianDb": 17.1,
-    "voiceOverRestWorstDb": 5.1,
+    "longestGapSeconds": 2.1,
+    "longestGapAt": 10.3,
+    "sfxBuried": 4,
+    "voiceOverRestMedianDb": 16.6,
+    "voiceOverRestWorstDb": 6.4,
     "voiceOverRestWorst": [
       {
-        "db": 5.1,
-        "t": 0.7,
-        "cue": "1.left",
-        "sounding": [
-          "stamp"
-        ]
-      },
-      {
-        "db": 5.5,
-        "t": 42.0,
-        "cue": "5.chairs",
-        "sounding": [
-          "creak"
-        ]
-      },
-      {
-        "db": 5.7,
-        "t": 31.4,
-        "cue": "4.run",
+        "db": 6.4,
+        "t": 5.0,
+        "cue": "2.drill",
         "sounding": [
           "stamp",
           "step_wood"
         ]
       },
       {
-        "db": 6.5,
-        "t": 7.4,
-        "cue": "2.timer",
+        "db": 8.3,
+        "t": 27.1,
+        "cue": "4.tape",
         "sounding": [
-          "count"
+          "tick"
         ]
       },
       {
-        "db": 6.7,
-        "t": 76.3,
-        "cue": "7.reps",
+        "db": 8.5,
+        "t": 39.1,
+        "cue": "5.uncle",
         "sounding": [
-          "stamp",
-          "step_stone"
+          "place",
+          "rustle"
         ]
       },
       {
-        "db": 7.5,
-        "t": 53.8,
+        "db": 8.9,
+        "t": 56.4,
+        "cue": "6.lean",
+        "sounding": [
+          "rustle"
+        ]
+      },
+      {
+        "db": 9.0,
+        "t": 36.0,
+        "cue": "5.chairs",
+        "sounding": [
+          "creak",
+          "scrape"
+        ]
+      },
+      {
+        "db": 9.1,
+        "t": 46.6,
         "cue": "5.reps",
         "sounding": [
           "stamp",
@@ -163,8 +164,8 @@
       }
     ],
     "lufs": -14.8,
-    "truePeakDb": -2.2,
-    "limiterMaxDb": 0.5
+    "truePeakDb": -2.0,
+    "limiterMaxDb": 0.2
   },
   "failures": []
 }
