@@ -7,8 +7,33 @@
   "sections": [
    {
     "from": "1.town",
-    "mood": "town",
-    "why": "TODO: one section per act. `python3 scripts/sound.py list` shows the moods."
+    "mood": "curious",
+    "why": "Bee mystery hook: a bee hovers between the spoon and 400 named honey jars"
+   },
+   {
+    "from": "2.poppy",
+    "mood": "playful",
+    "why": "Bees follow poppies and calm near campfire smoke"
+   },
+   {
+    "from": "3.try",
+    "mood": "wonder",
+    "why": "The classroom says sorry to a bee; a sting kills the bee"
+   },
+   {
+    "from": "4.golden",
+    "mood": "drone",
+    "why": "Golden harvest: honey cures poison"
+   },
+   {
+    "from": "5.hall",
+    "mood": "tense",
+    "why": "The kid swats, gets poisoned, the mayor cures him"
+   },
+   {
+    "from": "6.list",
+    "mood": "hope",
+    "why": "Payoff: his bee stays at dusk; the town plants 400 flowers and says sorry"
    }
   ]
  },
@@ -33,12 +58,14 @@
   {
    "cue": "1.names",
    "sfx": "plink",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "1.tag",
    "sfx": "swish",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "1.first",
@@ -48,7 +75,8 @@
   {
    "cue": "1.want",
    "sfx": "chime",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "1.misread",
@@ -63,7 +91,8 @@
   {
    "cue": "2.bus",
    "sfx": "swish",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "2.smoke",
@@ -73,7 +102,8 @@
   {
    "cue": "2.calm",
    "sfx": "chime",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "2.class",
@@ -83,12 +113,14 @@
   {
    "cue": "2.sorry",
    "sfx": "plink",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "2.mayor",
    "sfx": "swish",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "3.try",
@@ -98,7 +130,8 @@
   {
    "cue": "3.reach",
    "sfx": "chime",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "3.swarm",
@@ -109,12 +142,14 @@
   {
    "cue": "3.chase",
    "sfx": "plink",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "3.well",
    "sfx": "swish",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "3.truce",
@@ -124,7 +159,8 @@
   {
    "cue": "3.soft",
    "sfx": "chime",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "3.mine",
@@ -139,7 +175,8 @@
   {
    "cue": "4.land",
    "sfx": "swish",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "4.panic",
@@ -149,7 +186,8 @@
   {
    "cue": "4.swat",
    "sfx": "chime",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "4.poison",
@@ -159,12 +197,14 @@
   {
    "cue": "4.ticks",
    "sfx": "plink",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "4.sprint",
    "sfx": "swish",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "5.hall",
@@ -174,7 +214,8 @@
   {
    "cue": "5.pour",
    "sfx": "chime",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "5.cure",
@@ -184,12 +225,14 @@
   {
    "cue": "5.red",
    "sfx": "plink",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "5.dusk",
    "sfx": "swish",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "5.home",
@@ -199,7 +242,8 @@
   {
    "cue": "5.mine",
    "sfx": "chime",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "5.still",
@@ -214,7 +258,8 @@
   {
    "cue": "6.sting",
    "sfx": "swish",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "6.why",
@@ -224,7 +269,8 @@
   {
    "cue": "6.grandma",
    "sfx": "chime",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "6.saved",
@@ -234,12 +280,14 @@
   {
    "cue": "6.empty",
    "sfx": "plink",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "6.mine2",
    "sfx": "swish",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "6.plant",
@@ -249,7 +297,8 @@
   {
    "cue": "6.rally",
    "sfx": "chime",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "6.crops",
@@ -259,7 +308,8 @@
   {
    "cue": "6.sorry2",
    "sfx": "plink",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "6.sub",
@@ -270,7 +320,8 @@
    "cue": "1.town",
    "word": "nobody",
    "sfx": "swish",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "1.names",
@@ -282,7 +333,8 @@
    "cue": "1.tag",
    "word": "a",
    "sfx": "chime",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "1.first",
@@ -294,13 +346,15 @@
    "cue": "1.want",
    "word": "tiny",
    "sfx": "plink",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "1.misread",
    "word": "hoarded",
    "sfx": "swish",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "2.poppy",
@@ -312,7 +366,8 @@
    "cue": "2.bus",
    "word": "floated",
    "sfx": "chime",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "2.smoke",
@@ -324,13 +379,15 @@
    "cue": "2.calm",
    "word": "up",
    "sfx": "plink",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "2.class",
    "word": "one",
    "sfx": "swish",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "2.sorry",
@@ -342,7 +399,8 @@
    "cue": "2.mayor",
    "word": "once.",
    "sfx": "chime",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "3.try",
@@ -354,14 +412,15 @@
    "cue": "3.reach",
    "word": "with",
    "sfx": "plink",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "3.swarm",
    "word": "roared",
    "sfx": "swish",
    "why": "mid-shot accent",
-   "trim": -3
+   "trim": 0
   },
   {
    "cue": "3.chase",
@@ -373,7 +432,8 @@
    "cue": "3.well",
    "word": "into",
    "sfx": "chime",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "3.truce",
@@ -385,13 +445,15 @@
    "cue": "3.soft",
    "word": "and",
    "sfx": "plink",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "3.mine",
    "word": "hovering",
    "sfx": "swish",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "4.golden",
@@ -403,7 +465,8 @@
    "cue": "4.land",
    "word": "right",
    "sfx": "chime",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "4.panic",
