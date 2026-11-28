@@ -1,0 +1,39 @@
+node_modules
+out
+.remotion
+*.mp4
+# A reference video the user asked agents to study is source material, not a render.
+!Topics/*/reference/**/*.mp4
+!Topics/Recreation/Hus hus reference/*.mp4
+*.mov
+.DS_Store
+__pycache__
+.venv/
+
+# Code-only mirror: restored media and generated output must never be committed.
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.zip
+renders/
+review/
+.cache-sheets/
+out/
+
+# Audio needed for reproducible GitHub renders and TTS alignment (like the main repo):
+# per-film narration/mix audio and the topic music tracks. Everything else stays code-only.
+!public/audio/
+!public/audio/**
+!Topics/InThisTown/InThisTownMusic.aac
+!Topics/Explainer/explainer_bgm_loop.wav
+!Topics/ServerLore/up_happy.m4a
+!Topics/ServerLore/up_sad.m4a
