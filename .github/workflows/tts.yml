@@ -43,7 +43,6 @@ jobs:
       - name: Align narration words and build timing.json
         env:
           COMPOSITION: ${{ inputs.composition }}
-        env:
           GAP: ${{ inputs.gap }}
         run: python3 scripts/narration.py build "$COMPOSITION" --require-alignment --gap "$GAP"
 
