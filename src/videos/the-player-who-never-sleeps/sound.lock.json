@@ -2,13 +2,13 @@
   "tool": "scripts/sound.py v1",
   "film": "the-player-who-never-sleeps",
   "mix": "public/audio/the-player-who-never-sleeps/mix.mp3",
-  "seconds": 68.0333,
+  "seconds": 68.0,
   "built_from": {
-    "timing.json": "1d453f952f8e921b76ef6d8f61ddf33b13ae08f7",
-    "sound.json": "dee43dd5534a730413c399275047960d26d4f8a2",
-    "narration.mp3": "6055826990881fe646d9fab567a13f57a663b530"
+    "timing.json": "ba299a5e8b4e01d3a6fcfe32990170a69b4ae6ef",
+    "sound.json": "8128b52c7ea3ca08271697cdc5d95e1b8bd6dc81",
+    "narration.mp3": "80b5150c0c4cc615180e70d3b192b42b780af443"
   },
-  "mix_sha1": "c09818af3f3778ca865bc308ac78aee3c25c34db",
+  "mix_sha1": "9dd7063d2d31adcf653db7c8707a474462ecd7b0",
   "music_sections": [
     {
       "from": "1.never",
@@ -32,13 +32,13 @@
     },
     {
       "from": "5.msg",
-      "mood": "none",
+      "mood": "drone",
       "at": 35.3
     },
     {
       "from": "6.one",
       "mood": "hope",
-      "at": 41.67
+      "at": 41.63
     }
   ],
   "music_file": {
@@ -47,50 +47,20 @@
   },
   "beds": 8,
   "measured": {
-    "musicUnderVoiceDb": 13.2,
-    "secondsWithoutMusic": 6.6,
+    "musicUnderVoiceDb": 15.8,
+    "secondsWithoutMusic": 0.5,
     "bedsUnderVoiceDb": 26.4,
     "sfx": 55,
     "sfxPerMinute": 48.5,
     "sfxKinds": 6,
-    "longestGapSeconds": 2.5,
+    "longestGapSeconds": 2.4,
     "longestGapAt": 61.3,
-    "sfxBuried": 5,
-    "voiceOverRestMedianDb": 12.6,
-    "voiceOverRestWorstDb": 3.6,
+    "sfxBuried": 0,
+    "voiceOverRestMedianDb": 14.0,
+    "voiceOverRestWorstDb": 4.8,
     "voiceOverRestWorst": [
       {
-        "db": 3.6,
-        "t": 14.9,
-        "cue": "2.roof",
-        "sounding": [
-          "whoosh"
-        ]
-      },
-      {
-        "db": 5.5,
-        "t": 16.3,
-        "cue": "3.not",
-        "sounding": [
-          "chime"
-        ]
-      },
-      {
-        "db": 6.0,
-        "t": 5.0,
-        "cue": "1.open",
-        "sounding": [
-          "chime"
-        ]
-      },
-      {
-        "db": 6.3,
-        "t": 12.5,
-        "cue": "2.fight",
-        "sounding": []
-      },
-      {
-        "db": 6.7,
+        "db": 4.8,
         "t": 38.4,
         "cue": "5.tell",
         "sounding": [
@@ -98,15 +68,49 @@
         ]
       },
       {
-        "db": 6.9,
-        "t": 1.2,
-        "cue": "1.never",
-        "sounding": []
+        "db": 4.8,
+        "t": 16.1,
+        "cue": "3.not",
+        "sounding": [
+          "chime"
+        ]
+      },
+      {
+        "db": 5.2,
+        "t": 5.0,
+        "cue": "1.open",
+        "sounding": [
+          "chime"
+        ]
+      },
+      {
+        "db": 5.7,
+        "t": 14.9,
+        "cue": "2.roof",
+        "sounding": [
+          "whoosh"
+        ]
+      },
+      {
+        "db": 6.5,
+        "t": 27.6,
+        "cue": "4.bully",
+        "sounding": [
+          "chime"
+        ]
+      },
+      {
+        "db": 6.5,
+        "t": 49.0,
+        "cue": "6.fifty",
+        "sounding": [
+          "chime"
+        ]
       }
     ],
-    "lufs": -14.8,
+    "lufs": -14.7,
     "truePeakDb": -2.2,
-    "limiterMaxDb": 1.1
+    "limiterMaxDb": 0.4
   },
   "failures": []
 }

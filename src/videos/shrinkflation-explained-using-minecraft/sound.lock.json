@@ -4,11 +4,11 @@
   "mix": "public/audio/shrinkflation-explained-using-minecraft/mix.mp3",
   "seconds": 85.8,
   "built_from": {
-    "timing.json": "2dd90ffe33673827701182c870a98aced524848b",
-    "sound.json": "1a6656324d31eb26f6b235ba7ab5dafad2e94869",
-    "narration.mp3": "106a350066223fa23ff885bc916294f27187943c"
+    "timing.json": "f5bc987e9009fbebff4332d68c1217e3f93615de",
+    "sound.json": "7c336740b8dd9af37994dfdb1785f11996584c11",
+    "narration.mp3": "f383b522482dd10fa18a8abea26607142e84a2e6"
   },
-  "mix_sha1": "ca2654dfe9b416feb8b6d5ef4ed0fcc32a6eeb8e",
+  "mix_sha1": "fe4038a615bb48d9a45805e0a69c67d6045d5adb",
   "music_sections": [
     {
       "from": "1.hook",
@@ -55,17 +55,17 @@
     "musicUnderVoiceDb": 12.9,
     "secondsWithoutMusic": 0.2,
     "bedsUnderVoiceDb": 28.0,
-    "sfx": 58,
-    "sfxPerMinute": 40.6,
+    "sfx": 57,
+    "sfxPerMinute": 39.9,
     "sfxKinds": 6,
-    "longestGapSeconds": 2.9,
-    "longestGapAt": 6.6,
-    "sfxBuried": 1,
-    "voiceOverRestMedianDb": 11.8,
-    "voiceOverRestWorstDb": 5.6,
+    "longestGapSeconds": 4.1,
+    "longestGapAt": 51.6,
+    "sfxBuried": 0,
+    "voiceOverRestMedianDb": 11.9,
+    "voiceOverRestWorstDb": 5.5,
     "voiceOverRestWorst": [
       {
-        "db": 5.6,
+        "db": 5.5,
         "t": 48.7,
         "cue": "4.w2",
         "sounding": []
@@ -79,9 +79,17 @@
         ]
       },
       {
+        "db": 6.3,
+        "t": 38.6,
+        "cue": "4.tall",
+        "sounding": [
+          "chime"
+        ]
+      },
+      {
         "db": 6.4,
-        "t": 36.5,
-        "cue": "4.cut",
+        "t": 67.4,
+        "cue": "5.punch3",
         "sounding": [
           "whoosh"
         ]
@@ -96,24 +104,16 @@
       },
       {
         "db": 6.4,
-        "t": 38.6,
-        "cue": "4.tall",
+        "t": 36.5,
+        "cue": "4.cut",
         "sounding": [
-          "chime"
-        ]
-      },
-      {
-        "db": 6.5,
-        "t": 42.7,
-        "cue": "4.pile",
-        "sounding": [
-          "chime"
+          "whoosh"
         ]
       }
     ],
     "lufs": -14.8,
     "truePeakDb": -2.2,
-    "limiterMaxDb": 1.0
+    "limiterMaxDb": 0.9
   },
   "failures": []
 }
