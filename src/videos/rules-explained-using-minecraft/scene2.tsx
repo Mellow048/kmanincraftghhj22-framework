@@ -79,7 +79,7 @@ export const scene2 = storyScene(timing, {
             <EliteLead variant="pres" nameTag="Mod" position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "press"} animDistance={w.animDistance} face="frown" time={t} />
           </>
         );
-      ),
+      },
     },
     {
       cue: "3.r3",

@@ -210,7 +210,7 @@ export const scene1 = storyScene(timing, {
         toYaw: 20,
         pitch: 8,
         fov: 44,
-      , ease: "linear"}),
+        ease: "linear"}),
       zone: "village",
       shake: 0.022,
       note: "Completely unobstructed view of the 2-story brick schoolhouse: a kid dives out the 2nd-story window and pops a Totem instead of using the wooden stairs.",
