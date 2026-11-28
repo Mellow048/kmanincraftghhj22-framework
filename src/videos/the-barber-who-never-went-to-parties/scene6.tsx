@@ -197,7 +197,7 @@ export const scene6 = storyScene(timing, {
     },
     {
       cue: "6.forty",
-      cut: 1.15,
+      cut: 0.55,
       ...cam.push({ on: add(OWNER, 0, 1.36, 0), dist: 2.2, to: 1.9, yaw: 8, pitch: 2, fov: 38 }),
       zone: "shop",
       look: "overworld-day",
@@ -215,7 +215,7 @@ export const scene6 = storyScene(timing, {
     },
     {
       cue: "6.forty",
-      cut: 1.85,
+      cut: 0.85,
       ...cam.push({ on: [-1.9, 1.3, -3.4], dist: 3.9, to: 3.5, yaw: 9, pitch: 4, fov: 40 }),
       zone: "shopx",
       look: "overworld-day",
