@@ -110,7 +110,7 @@ function checkSound({ root, slug, dir, film, topic, tag, timing, complete, fail,
   }
   const mixPath = path.join(root, lock.mix ?? "");
   if (!lock.mix || !fs.existsSync(mixPath)) {
-    if (!hasAudioMedia(root)) {
+    if (!fs.existsSync(path.join(root, "public", "audio", slug))) {
       info(`${tag}: audio is not restored in this code-only checkout. Run: bash scripts/restore-assets.sh`);
     } else {
       fail(`${tag}: the mix (${lock.mix ?? "?"}) is missing. Run: ${build}`);

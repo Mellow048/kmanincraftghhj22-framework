@@ -7,7 +7,32 @@
    {
     "from": "1.tower",
     "mood": "town",
-    "why": "Bright cliff-town hook, totem bursts and Mr. Vex scams"
+    "why": "Sunlit cliff-town hook: totem bursts and the clocktower jump"
+   },
+   {
+    "from": "3.mock",
+    "mood": "sad",
+    "why": "Leo has zero totems; dad's bandaged hand and the cracked gold wing"
+   },
+   {
+    "from": "4.once",
+    "mood": "sneak",
+    "why": "Mr. Vex sells painted wooden fakes for 50 emeralds"
+   },
+   {
+    "from": "5.annual",
+    "mood": "tense",
+    "why": "Annual jump day: 30 kids on the 40-block cliff"
+   },
+   {
+    "from": "6.dive",
+    "mood": "party",
+    "why": "Leo's MLG water-bucket clutch saves all 30; Vex lands in the pig pen"
+   },
+   {
+    "from": "7.sunset",
+    "mood": "hope",
+    "why": "Dad's totem popped holding baby Leo; the town switches to water buckets"
    }
   ],
   "track": "Topics/InThisTown/InThisTownMusic.aac"
@@ -22,7 +47,8 @@
   {
    "cue": "1.burst",
    "sfx": "plink",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "1.pop",
@@ -32,7 +58,8 @@
   {
    "cue": "1.zero",
    "sfx": "whoosh",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "1.bucket",
@@ -47,7 +74,8 @@
   {
    "cue": "2.mail",
    "sfx": "plink",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "2.baker",
@@ -72,7 +100,8 @@
   {
    "cue": "3.hand",
    "sfx": "plink",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "3.jar",
@@ -97,7 +126,8 @@
   {
    "cue": "4.price",
    "sfx": "plink",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "4.shed",
@@ -122,7 +152,8 @@
   {
    "cue": "4.scam",
    "sfx": "plink",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "5.annual",
@@ -147,7 +178,8 @@
   {
    "cue": "5.vex",
    "sfx": "plink",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "5.leap",
@@ -172,7 +204,8 @@
   {
    "cue": "6.fall",
    "sfx": "plink",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "6.blocks",
@@ -197,7 +230,8 @@
   {
    "cue": "6.sticks",
    "sfx": "plink",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "6.karma",
@@ -212,7 +246,8 @@
   {
    "cue": "6.bin",
    "sfx": "chime",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "7.sunset",
@@ -222,7 +257,8 @@
   {
    "cue": "7.band",
    "sfx": "plink",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "7.two",
@@ -247,7 +283,8 @@
   {
    "cue": "7.porch",
    "sfx": "plink",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "7.trust",
@@ -263,7 +300,8 @@
    "cue": "1.tower",
    "word": "kid",
    "sfx": "swish",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "1.burst",
@@ -287,7 +325,8 @@
    "cue": "1.bucket",
    "word": "a",
    "sfx": "plink",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "2.stairs",
@@ -317,7 +356,8 @@
    "cue": "3.step",
    "word": "stair",
    "sfx": "plink",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "3.dad",
@@ -329,7 +369,8 @@
    "cue": "3.hand",
    "word": "bandage",
    "sfx": "whoosh",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "3.jar",
@@ -347,7 +388,8 @@
    "cue": "4.once",
    "word": "once",
    "sfx": "plink",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "4.shop",
@@ -377,7 +419,8 @@
    "cue": "4.splash",
    "word": "with",
    "sfx": "plink",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "4.wood",
@@ -407,7 +450,8 @@
    "cue": "5.count",
    "word": "countdown:",
    "sfx": "plink",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 3
   },
   {
    "cue": "5.yell",
