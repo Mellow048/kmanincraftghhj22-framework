@@ -374,5 +374,8 @@
    "sfx": "plink",
    "why": "mid-shot accent"
   }
- ]
+ ],
+ "raw": {
+  "sfxGain": -3
+ }
 }
