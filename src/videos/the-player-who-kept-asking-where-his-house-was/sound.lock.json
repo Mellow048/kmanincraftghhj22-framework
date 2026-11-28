@@ -4,11 +4,11 @@
   "mix": "public/audio/the-player-who-kept-asking-where-his-house-was/mix.mp3",
   "seconds": 88.1,
   "built_from": {
-    "timing.json": "e9696a52645b1c4c1a6b7032a4d0a5d168963dab",
-    "sound.json": "48e15ffa5c91867e295c1b13a98c12158d58666d",
-    "narration.mp3": "afba641ca494a065ecccb0320c388e3e2f717989"
+    "timing.json": "b00379f01053a42a4c14050bbaa8d59aa3cfec57",
+    "sound.json": "03c367b0122d5908fe13ba7c485b825ea3018f40",
+    "narration.mp3": "5cccd3f723a73c8d609a0c408e55564e7a928dc2"
   },
-  "mix_sha1": "29d00a5c707ce882788c18efc1f8ebb5f74b97c2",
+  "mix_sha1": "386ede1caf0ddcb8a00c5831bdcb2e48450272bb",
   "music_sections": [
     {
       "from": "1.ask",
@@ -32,7 +32,7 @@
     },
     {
       "from": "5.owner",
-      "mood": "none",
+      "mood": "drone",
       "at": 43.13
     },
     {
@@ -47,16 +47,16 @@
   },
   "beds": 5,
   "measured": {
-    "musicUnderVoiceDb": 11.4,
-    "secondsWithoutMusic": 9.1,
+    "musicUnderVoiceDb": 14.8,
+    "secondsWithoutMusic": 1.8,
     "bedsUnderVoiceDb": 26.2,
     "sfx": 70,
     "sfxPerMinute": 47.7,
     "sfxKinds": 6,
     "longestGapSeconds": 2.7,
     "longestGapAt": 76.3,
-    "sfxBuried": 11,
-    "voiceOverRestMedianDb": 11.1,
+    "sfxBuried": 0,
+    "voiceOverRestMedianDb": 13.0,
     "voiceOverRestWorstDb": 4.1,
     "voiceOverRestWorst": [
       {
@@ -68,31 +68,41 @@
         ]
       },
       {
-        "db": 4.5,
-        "t": 71.0,
-        "cue": "7.open",
-        "sounding": []
-      },
-      {
         "db": 4.7,
-        "t": 78.2,
-        "cue": "7.cheer",
-        "sounding": []
+        "t": 53.8,
+        "cue": "6.join",
+        "sounding": [
+          "chime"
+        ]
       },
       {
-        "db": 5.0,
-        "t": 1.2,
-        "cue": "1.ask",
-        "sounding": []
+        "db": 4.8,
+        "t": 61.4,
+        "cue": "6.road",
+        "sounding": [
+          "chime"
+        ]
       },
       {
-        "db": 5.4,
-        "t": 75.6,
-        "cue": "7.walk",
-        "sounding": []
+        "db": 4.9,
+        "t": 31.2,
+        "cue": "4.cobble",
+        "sounding": [
+          "chime",
+          "plink"
+        ]
       },
       {
-        "db": 5.8,
+        "db": 4.9,
+        "t": 65.5,
+        "cue": "6.fill",
+        "sounding": [
+          "chime",
+          "plink"
+        ]
+      },
+      {
+        "db": 5.1,
         "t": 20.9,
         "cue": "3.note",
         "sounding": [
@@ -101,8 +111,8 @@
         ]
       }
     ],
-    "lufs": -14.7,
-    "truePeakDb": -2.2,
+    "lufs": -14.8,
+    "truePeakDb": -2.1,
     "limiterMaxDb": 0.7
   },
   "failures": []

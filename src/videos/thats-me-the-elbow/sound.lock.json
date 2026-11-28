@@ -2,13 +2,13 @@
   "tool": "scripts/sound.py v1",
   "film": "thats-me-the-elbow",
   "mix": "public/audio/thats-me-the-elbow/mix.mp3",
-  "seconds": 67.5667,
+  "seconds": 67.6,
   "built_from": {
-    "timing.json": "f2e3e5609738acab9dd9cb5ce151c9937a9d15da",
-    "sound.json": "95af91252483ab8aa8e612843c3b85a6a460992c",
-    "narration.mp3": "851e3dcbe0f456ffce3a484b7635426c1341604b"
+    "timing.json": "4dc509d698e2e3cfb5c6fd71c88a2f0ff0c782b8",
+    "sound.json": "ebff6eec9c2fef259571aa7543ba15216ce1b595",
+    "narration.mp3": "2799a448078448833b6fb4a1247ce0515244db64"
   },
-  "mix_sha1": "9c646eada622a5472ce5ec06d6b88cb6b00573e6",
+  "mix_sha1": "2ec113208536cf2d19ec25350c3a67085ef2c987",
   "music_sections": [
     {
       "from": "1.left",
@@ -33,85 +33,100 @@
     {
       "from": "3.reps",
       "mood": "grind",
-      "at": 22.5
+      "at": 22.53
     },
     {
       "from": "4.friends",
       "mood": "playful",
-      "at": 23.77
+      "at": 23.8
     },
     {
       "from": "4.run",
       "mood": "grind",
-      "at": 27.37
+      "at": 27.4
     },
     {
       "from": "4.best",
       "mood": "wonder",
-      "at": 28.63
+      "at": 28.7
     },
     {
       "from": "4.ears",
       "mood": "none",
-      "at": 31.53
+      "at": 31.57
     },
     {
       "from": "5.chairs",
       "mood": "curious",
-      "at": 35.07
+      "at": 35.1
     },
     {
       "from": "5.reps",
       "mood": "grind",
-      "at": 45.0
+      "at": 45.03
     },
     {
       "from": "6.party",
       "mood": "hope",
-      "at": 47.57
+      "at": 47.6
     },
     {
       "from": "6.light",
       "mood": "tense",
-      "at": 51.07
+      "at": 51.1
     },
     {
       "from": "6.reps",
       "mood": "grind",
-      "at": 56.5
+      "at": 56.57
     },
     {
       "from": "6.fridge",
       "mood": "hope",
-      "at": 58.03
+      "at": 58.1
     },
     {
       "from": "7.couple",
       "mood": "playful",
-      "at": 61.57
+      "at": 61.6
     },
     {
       "from": "7.reps",
       "mood": "grind",
-      "at": 66.4
+      "at": 66.47
     }
   ],
   "beds": 5,
   "measured": {
     "musicUnderVoiceDb": 17.9,
-    "secondsWithoutMusic": 4.2,
+    "secondsWithoutMusic": 4.5,
     "bedsUnderVoiceDb": 29.3,
-    "sfx": 94,
-    "sfxPerMinute": 83.5,
+    "sfx": 89,
+    "sfxPerMinute": 79.0,
     "sfxKinds": 20,
     "longestGapSeconds": 2.1,
     "longestGapAt": 10.3,
-    "sfxBuried": 4,
-    "voiceOverRestMedianDb": 16.6,
-    "voiceOverRestWorstDb": 6.4,
+    "sfxBuried": 0,
+    "voiceOverRestMedianDb": 16.3,
+    "voiceOverRestWorstDb": 5.4,
     "voiceOverRestWorst": [
       {
-        "db": 6.4,
+        "db": 5.4,
+        "t": 36.2,
+        "cue": "5.chairs",
+        "sounding": [
+          "creak",
+          "scrape"
+        ]
+      },
+      {
+        "db": 5.5,
+        "t": 46.8,
+        "cue": "5.reps",
+        "sounding": []
+      },
+      {
+        "db": 6.5,
         "t": 5.0,
         "cue": "2.drill",
         "sounding": [
@@ -120,15 +135,16 @@
         ]
       },
       {
-        "db": 8.3,
-        "t": 27.1,
-        "cue": "4.tape",
+        "db": 7.4,
+        "t": 53.5,
+        "cue": "6.behind",
         "sounding": [
-          "tick"
+          "rustle",
+          "step_stone"
         ]
       },
       {
-        "db": 8.5,
+        "db": 8.9,
         "t": 39.1,
         "cue": "5.uncle",
         "sounding": [
@@ -137,35 +153,17 @@
         ]
       },
       {
-        "db": 8.9,
+        "db": 9.5,
         "t": 56.4,
         "cue": "6.lean",
         "sounding": [
           "rustle"
         ]
-      },
-      {
-        "db": 9.0,
-        "t": 36.0,
-        "cue": "5.chairs",
-        "sounding": [
-          "creak",
-          "scrape"
-        ]
-      },
-      {
-        "db": 9.1,
-        "t": 46.6,
-        "cue": "5.reps",
-        "sounding": [
-          "stamp",
-          "step_wood"
-        ]
       }
     ],
     "lufs": -14.8,
-    "truePeakDb": -2.0,
-    "limiterMaxDb": 0.2
+    "truePeakDb": -2.1,
+    "limiterMaxDb": 0.7
   },
   "failures": []
 }
