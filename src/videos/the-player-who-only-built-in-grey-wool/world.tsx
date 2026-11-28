@@ -97,7 +97,7 @@ export const World: React.FC = () => (
       <Vox kind="grass" position={on(PLACE.server, 0, -0.25, 0)} size={[38, 0.5, 38]} />
       <Vox kind="cobble" position={on(PLACE.server, 0, 0.02, 1.5)} size={[10, 0.08, 12]} />
       {/* Colorful neighbor houses in the background to contrast Sam's grey build */}
-      <Hut at={on(PLACE.server, -6.5, 0, -4.5)} wall="brick" tint="#c94b3b" roof="#3d6cb8" />
+      <Hut at={on(PLACE.server, -6.5, 0, -4.5)} wall="bricks" tint="#c94b3b" roof="#3d6cb8" />
       <Hut at={on(PLACE.server, 6.5, 0, -4.2)} wall="planks" tint="#e0a838" roof="#2d8a5e" />
       <ScoreboardWall
         title="SERVER BUILDS"
