@@ -385,6 +385,13 @@
    "word": "across",
    "sfx": "pop",
    "why": "mid-shot accent"
+  },
+  {
+   "cue": "2.day1",
+   "p": 0.8,
+   "sfx": "plink",
+   "trim": 3,
+   "why": "keep beat-level audio energy alive"
   }
  ]
 }
