@@ -286,7 +286,7 @@ export const scene5 = storyScene(timing, {
     },
     {
       cue: "6.pig",
-      ...cam.sweep({ on: at(C, 8.0, 0.85, 2.5), dist: 6.4, distTo: 5.3, fromYaw: -22, toYaw: 18, pitch: -2, fov: 44 , ease: "outCubic"}),
+      ...cam.sweep({ on: at(C, 8.0, 1.75, 2.5), dist: 6.8, distTo: 5.8, fromYaw: -22, toYaw: 18, pitch: 12, fov: 44 , ease: "outCubic"}),
       zone: "canyon",
       look: "overworld-golden",
       impacts: [{ at: 0.58, amp: 0.08, dur: 0.35 }],

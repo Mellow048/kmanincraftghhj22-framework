@@ -118,7 +118,7 @@ export const scene2 = storyScene(timing, {
     },
     {
       cue: "3.dad",
-      ...cam.twoShot({ a: at(H, -1.9, 1.0, 0.4), b: at(H, -0.5, 0.4, 1.2), dist: 5.2, to: 4.3, height: 1.7, fov: 44 }),
+      ...cam.twoShot({ a: at(H, -1.9, 1.0, 0.4), b: at(H, -0.5, 0.4, 1.2), dist: 5.6, to: 4.6, height: 1.7, fov: 44, side: -1 }),
       zone: "home",
       look: "warm-room",
       note: "Inside home, Dad walks down the wooden stairs right beside Leo, both glancing warmly at each other.",
