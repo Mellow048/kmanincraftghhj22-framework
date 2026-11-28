@@ -1,0 +1,84 @@
+{
+  "tool": "scripts/sound.py v1",
+  "film": "in-this-town-nobody-is-allowed-to-be-first",
+  "mix": "public/audio/in-this-town-nobody-is-allowed-to-be-first/mix.mp3",
+  "seconds": 98.4667,
+  "built_from": {
+    "timing.json": "a08a6ed32d7efae9c9da78fe9515d7e4f40b8c35",
+    "sound.json": "754b920bd5ec0f93bbbe9ba9782ee1207f5b456e",
+    "narration.mp3": "4105f85221170de7d7b07889fe1839d02efdce12"
+  },
+  "mix_sha1": "3ac2fff4e2eb5ff354d6b4e21e3871edebc08754",
+  "music_sections": [
+    {
+      "from": "1.door",
+      "mood": "town",
+      "at": 0.0
+    }
+  ],
+  "music_file": {
+    "path": "Topics/InThisTown/InThisTownMusic.aac",
+    "sha1": "ac78c0596b68de45928fe2e3eb7d6179c70a8b8d"
+  },
+  "beds": 6,
+  "measured": {
+    "musicUnderVoiceDb": 12.8,
+    "secondsWithoutMusic": 0.4,
+    "bedsUnderVoiceDb": 25.5,
+    "sfx": 71,
+    "sfxPerMinute": 43.3,
+    "sfxKinds": 6,
+    "longestGapSeconds": 3.8,
+    "longestGapAt": 74.3,
+    "sfxBuried": 15,
+    "voiceOverRestMedianDb": 12.3,
+    "voiceOverRestWorstDb": 3.6,
+    "voiceOverRestWorst": [
+      {
+        "db": 3.6,
+        "t": 7.0,
+        "cue": "1.what",
+        "sounding": []
+      },
+      {
+        "db": 4.2,
+        "t": 35.3,
+        "cue": "3.laugh",
+        "sounding": [
+          "chime",
+          "whoosh"
+        ]
+      },
+      {
+        "db": 6.0,
+        "t": 96.2,
+        "cue": "6.free",
+        "sounding": [
+          "ding"
+        ]
+      },
+      {
+        "db": 6.4,
+        "t": 66.0,
+        "cue": "5.never",
+        "sounding": []
+      },
+      {
+        "db": 6.5,
+        "t": 62.4,
+        "cue": "5.banner",
+        "sounding": []
+      },
+      {
+        "db": 6.7,
+        "t": 85.9,
+        "cue": "6.first",
+        "sounding": []
+      }
+    ],
+    "lufs": -14.8,
+    "truePeakDb": -2.1,
+    "limiterMaxDb": 0.9
+  },
+  "failures": []
+}

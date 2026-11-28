@@ -1,0 +1,87 @@
+{
+  "tool": "scripts/sound.py v1",
+  "film": "rules-explained-using-minecraft",
+  "mix": "public/audio/rules-explained-using-minecraft/mix.mp3",
+  "seconds": 72.8333,
+  "built_from": {
+    "timing.json": "296966867f9b8960869bf58913a886fc7f3ef1c5",
+    "sound.json": "0583e782c17c4b1ca099775219c60f9a7b267ba5",
+    "narration.mp3": "5cdb73d9f2689882fa6b27e2f0970a2f1c1dbd46"
+  },
+  "mix_sha1": "8c9d0de5cc3359efd4e984a6f8aa850b61ce5b7d",
+  "music_sections": [
+    {
+      "from": "1.hook",
+      "mood": "explain",
+      "at": 0.0
+    }
+  ],
+  "music_file": {
+    "path": "Topics/Explainer/explainer_bgm_loop.wav",
+    "sha1": "a513987a318cf0558b5aa950d8b6634594e7fa83"
+  },
+  "beds": 5,
+  "measured": {
+    "musicUnderVoiceDb": 12.8,
+    "secondsWithoutMusic": 0.2,
+    "bedsUnderVoiceDb": 28.0,
+    "sfx": 52,
+    "sfxPerMinute": 42.8,
+    "sfxKinds": 6,
+    "longestGapSeconds": 2.7,
+    "longestGapAt": 61.7,
+    "sfxBuried": 9,
+    "voiceOverRestMedianDb": 12.1,
+    "voiceOverRestWorstDb": 5.0,
+    "voiceOverRestWorst": [
+      {
+        "db": 5.0,
+        "t": 47.8,
+        "cue": "5.ban",
+        "sounding": []
+      },
+      {
+        "db": 5.6,
+        "t": 15.4,
+        "cue": "2.same",
+        "sounding": [
+          "chime"
+        ]
+      },
+      {
+        "db": 6.1,
+        "t": 20.4,
+        "cue": "3.r1",
+        "sounding": [
+          "chime"
+        ]
+      },
+      {
+        "db": 6.3,
+        "t": 5.0,
+        "cue": "1.server",
+        "sounding": [
+          "chime"
+        ]
+      },
+      {
+        "db": 7.2,
+        "t": 27.1,
+        "cue": "3.r3",
+        "sounding": [
+          "chime"
+        ]
+      },
+      {
+        "db": 7.3,
+        "t": 37.7,
+        "cue": "4.one",
+        "sounding": []
+      }
+    ],
+    "lufs": -14.8,
+    "truePeakDb": -2.1,
+    "limiterMaxDb": 0.9
+  },
+  "failures": []
+}

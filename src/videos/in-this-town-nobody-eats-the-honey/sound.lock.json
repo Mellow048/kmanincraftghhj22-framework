@@ -1,0 +1,92 @@
+{
+  "tool": "scripts/sound.py v1",
+  "film": "in-this-town-nobody-eats-the-honey",
+  "mix": "public/audio/in-this-town-nobody-eats-the-honey/mix.mp3",
+  "seconds": 99.5,
+  "built_from": {
+    "timing.json": "9f8f459c7f8f5fd1df687823ebc9a7c1a95fd52b",
+    "sound.json": "0c44d909d32b227ddfe0fa6e10bac7714b4aecc1",
+    "narration.mp3": "ff99eb439c0df0dbd3d61a41743038ed6ef9cd97"
+  },
+  "mix_sha1": "d1b7c8e51e6f39cd6c62547dc56711f4d45e278d",
+  "music_sections": [
+    {
+      "from": "1.town",
+      "mood": "town",
+      "at": 0.0
+    }
+  ],
+  "music_file": {
+    "path": "Topics/InThisTown/InThisTownMusic.aac",
+    "sha1": "ac78c0596b68de45928fe2e3eb7d6179c70a8b8d"
+  },
+  "beds": 2,
+  "measured": {
+    "musicUnderVoiceDb": 13.0,
+    "secondsWithoutMusic": 0.4,
+    "bedsUnderVoiceDb": 26.0,
+    "sfx": 72,
+    "sfxPerMinute": 43.4,
+    "sfxKinds": 6,
+    "longestGapSeconds": 4.1,
+    "longestGapAt": 72.2,
+    "sfxBuried": 18,
+    "voiceOverRestMedianDb": 12.1,
+    "voiceOverRestWorstDb": 4.3,
+    "voiceOverRestWorst": [
+      {
+        "db": 4.3,
+        "t": 4.8,
+        "cue": "1.tag",
+        "sounding": [
+          "chime"
+        ]
+      },
+      {
+        "db": 4.4,
+        "t": 82.1,
+        "cue": "6.grandma",
+        "sounding": [
+          "chime"
+        ]
+      },
+      {
+        "db": 4.7,
+        "t": 97.0,
+        "cue": "6.sorry2",
+        "sounding": [
+          "ding"
+        ]
+      },
+      {
+        "db": 6.7,
+        "t": 34.1,
+        "cue": "3.well",
+        "sounding": [
+          "chime"
+        ]
+      },
+      {
+        "db": 7.0,
+        "t": 43.9,
+        "cue": "4.land",
+        "sounding": [
+          "chime"
+        ]
+      },
+      {
+        "db": 7.5,
+        "t": 69.4,
+        "cue": "5.mine",
+        "sounding": [
+          "chime",
+          "pop"
+        ]
+      }
+    ],
+    "lufs": -14.7,
+    "truePeakDb": -2.2,
+    "limiterMaxDb": 0.9
+  },
+  "failures": []
+}

@@ -1,0 +1,111 @@
+{
+  "tool": "scripts/sound.py v1",
+  "film": "the-player-who-never-sleeps",
+  "mix": "public/audio/the-player-who-never-sleeps/mix.mp3",
+  "seconds": 68.0333,
+  "built_from": {
+    "timing.json": "80d967573d9f018d554e336548a3c3860257d1f0",
+    "sound.json": "3ea04a75f81ccae0d8e3ffe17997e0b52513498a",
+    "narration.mp3": "39b3e180fdc238877f978fb5ae8b1e0901e39806"
+  },
+  "mix_sha1": "63689e3cb2bd5574901070360b15832a06fc43db",
+  "music_sections": [
+    {
+      "from": "1.never",
+      "mood": "dark",
+      "at": 0.0,
+      "track": "Topics/ServerLore/up_happy.m4a"
+    },
+    {
+      "from": "3.not",
+      "mood": "sad",
+      "at": 15.57,
+      "track": "Topics/ServerLore/up_sad.m4a"
+    },
+    {
+      "from": "5.msg",
+      "mood": "none",
+      "at": 35.3
+    },
+    {
+      "from": "6.one",
+      "mood": "hope",
+      "at": 41.67,
+      "track": "Topics/ServerLore/up_happy.m4a"
+    }
+  ],
+  "music_file": {
+    "path": "Topics/ServerLore/up_happy.m4a",
+    "sha1": "28d561ce5e592a6d1e7e8c41f7b301d52bb88421"
+  },
+  "music_files": [
+    {
+      "path": "Topics/ServerLore/up_happy.m4a",
+      "sha1": "28d561ce5e592a6d1e7e8c41f7b301d52bb88421"
+    },
+    {
+      "path": "Topics/ServerLore/up_sad.m4a",
+      "sha1": "c580671a30b702c0676494f96fc28dbe5b32fca7"
+    }
+  ],
+  "beds": 8,
+  "measured": {
+    "musicUnderVoiceDb": 11.7,
+    "secondsWithoutMusic": 7.3,
+    "bedsUnderVoiceDb": 26.4,
+    "sfx": 55,
+    "sfxPerMinute": 48.5,
+    "sfxKinds": 6,
+    "longestGapSeconds": 2.5,
+    "longestGapAt": 61.3,
+    "sfxBuried": 19,
+    "voiceOverRestMedianDb": 11.5,
+    "voiceOverRestWorstDb": 3.9,
+    "voiceOverRestWorst": [
+      {
+        "db": 3.9,
+        "t": 14.9,
+        "cue": "2.roof",
+        "sounding": [
+          "whoosh"
+        ]
+      },
+      {
+        "db": 6.4,
+        "t": 12.5,
+        "cue": "2.fight",
+        "sounding": []
+      },
+      {
+        "db": 6.7,
+        "t": 25.0,
+        "cue": "3.safe",
+        "sounding": [
+          "whoosh"
+        ]
+      },
+      {
+        "db": 6.8,
+        "t": 62.9,
+        "cue": "7.dawn",
+        "sounding": []
+      },
+      {
+        "db": 7.0,
+        "t": 1.2,
+        "cue": "1.never",
+        "sounding": []
+      },
+      {
+        "db": 7.1,
+        "t": 56.2,
+        "cue": "7.chat",
+        "sounding": []
+      }
+    ],
+    "lufs": -14.8,
+    "truePeakDb": -2.3,
+    "limiterMaxDb": 0.0
+  },
+  "failures": []
+}
