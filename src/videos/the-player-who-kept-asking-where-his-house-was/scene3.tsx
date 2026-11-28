@@ -86,7 +86,7 @@ export const scene3 = storyScene(timing, {
             <BlueLanternRoad position={at(S, 0, 0, 2.5)} />
             <BlueRoofCottage position={at(S, 0, 0, 10.5)} roofMode="glowing" />
             <LodestoneBlock position={at(S, 1.6, 0, 7.6)} />
-            <ServerPlayer role="friendA" hair="#d6dbe2" shirtColor="#4a6fa5" nameTag="Arthur" position={w.position} rotationY={w.rotationY} animation="walk" animDistance={w.animDistance} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14}>
+            <ServerPlayer role="friendA" hair="#d6dbe2" shirtColor="#4a6fa5" nameTag="Arthur" position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "cheer"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.85))} animDistance={w.animDistance} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14}>
               <EnchantedCompass position={[0, 0.04, 0.24]} scale={1.1} />
             </ServerPlayer>
           </>
@@ -114,7 +114,7 @@ export const scene3 = storyScene(timing, {
     },
     {
       cue: "7.sam2",
-      ...cam.front({ actor: at(S, 0, 0, 7.8), facing: Math.PI, dist: 2.8, to: 2.25, fov: 42, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
+      ...cam.front({ actor: at(S, 0, 0, 7.8), facing: Math.PI, dist: 4.6, to: 3.9, fov: 42, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
       zone: "smp",
       look: "overworld-sunset",
       hud: { chat: [{ text: "Sam joined the game", color: "#55ff55" }] },
@@ -154,7 +154,7 @@ export const scene3 = storyScene(timing, {
         chat: [{ sender: "Arthur", text: "I found it.", color: "#55ff55" }],
         typing: true,
       },
-      note: "Warm IRL cutaway: 72-year-old Arthur smiles at his monitor and types 'I found it.'",
+      note: "Warm IRL cutaway, OTS POV over Arthur's shoulder: 72-year-old Arthur smiles at his monitor and types 'I found it.'",
       stage: (t) => (
         <ServerPlayer role="friendA" hair="#d6dbe2" shirtColor="#4a6fa5" position={at(I, 0, 0, -1.6)} rotationY={Math.PI} animation="press" face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
       ),

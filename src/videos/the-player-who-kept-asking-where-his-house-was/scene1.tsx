@@ -39,7 +39,7 @@ export const scene1 = storyScene(timing, {
     },
     {
       cue: "1.close",
-      ...cam.sweep({ on: at(S, 0, 1.8, 7.5), dist: 8.5, distTo: 7.31, fromYaw: -20, toYaw: 20, pitch: 8, fov: 46 , ease: "inOutCubic"}),
+      ...cam.sweep({ on: at(S, 0, 1.6, 2.2), dist: 5.8, distTo: 4.8, fromYaw: -26, toYaw: 26, pitch: 8, fov: 46 , ease: "inOutCubic"}),
       zone: "smp",
       note: "Wide parallax showing Arthur standing just ten blocks from his bright blue wool roof.",
       stage: (t) => (
@@ -51,7 +51,7 @@ export const scene1 = storyScene(timing, {
     },
     {
       cue: "1.mock",
-      ...cam.twoShot({ a: at(S, -1.3, 0, 1.8), b: at(S, 1.3, 0, 1.8), dist: 5.2, to: 4.42, height: 1.5, fov: 44 }),
+      ...cam.twoShot({ a: at(S, -1.3, 0, 1.8), b: at(S, 1.3, 0, 1.8), dist: 5.2, to: 4.42, height: 1.5, fov: 44, side: -1 }),
       zone: "smp",
       hud: {
         chat: [
@@ -79,24 +79,27 @@ export const scene1 = storyScene(timing, {
     },
     {
       cue: "2.signs",
-      ...cam.track({ from: at(S, 0, 0, -1.0), to: at(S, 0, 0, 5.0), sideDist: 5.2, lead: 1.0, height: 1.6, fov: 44 }),
+      ...cam.track({ from: at(S, 0, 0, -1.0), to: at(S, 0, 0, 5.0), sideDist: 4.6, lead: 1.0, height: 2.1, fov: 44 }),
       zone: "smp",
-      note: "Arthur walks carefully placing clumsy oak trail signs every five blocks from Spawn.",
+      note: "Arthur walks carefully placing clumsy oak trail signs every five blocks from Spawn — each sign pops into the ground right behind him as he passes it.",
       stage: (t) => {
         const w = moveBetween(at(S, 0, 0, -1.0), at(S, 0, 0, 5.0), t, 0, 1.4);
+        const placed = [0.5, 2.6, 4.7].filter((z) => w.position[2] > z + 0.15).length;
+        const reachK = ease(ramp(t, Math.max(0.1, (w.position[2] - 0.2) * 0.28), Math.max(0.3, (w.position[2] - 0.2) * 0.28 + 0.2)));
         return (
           <>
             <BlueRoofCottage position={at(S, 0, 0, 10.5)} roofMode="blue" />
-            <TrailSign position={at(S, 1.8, 0, 0.5)} title="MY HOUSE ->" />
-            <TrailSign position={at(S, 1.8, 0, 5.0)} title="BLUE ROOF" />
-            <ServerPlayer role="friendA" hair="#d6dbe2" shirtColor="#4a6fa5" nameTag="Arthur" position={w.position} rotationY={w.rotationY} animation="walk" animDistance={w.animDistance} face="calm" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            {placed >= 1 && <TrailSign position={at(S, 1.6, 0, 0.5)} title="MY HOUSE ->" />}
+            {placed >= 2 && <TrailSign position={at(S, 1.6, 0, 2.6)} title="MY HOUSE ->" />}
+            {placed >= 3 && <TrailSign position={at(S, 1.6, 0, 4.7)} title="BLUE ROOF" />}
+            <ServerPlayer role="friendA" hair="#d6dbe2" shirtColor="#4a6fa5" nameTag="Arthur" position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "idle"} animDistance={w.animDistance} blendTo={placed > 0 && w.position[2] < 4.4 ? "reach" : "idle"} blend={placed > 0 && w.position[2] < 4.4 ? reachK * 0.5 : 0} face="calm" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
           </>
         );
       },
     },
     {
       cue: "2.blue",
-      ...cam.heroLow({ on: at(S, 0, 2.8, 10.5), dist: 7.4, yaw: 16, fov: 44 }),
+      ...cam.heroLow({ on: at(S, 0, 4.8, 10.5), dist: 7.0, yaw: 168, fov: 44 }),
       zone: "smp",
       note: "Bright daylight hero angle up at Arthur's unmistakable bright blue wool roof.",
       stage: (t) => (
@@ -108,7 +111,7 @@ export const scene1 = storyScene(timing, {
     },
     {
       cue: "2.past",
-      ...cam.track({ from: at(S, -2.5, 0, 7.0), to: at(S, 2.8, 0, 7.0), sideDist: 5.4, lead: 0.9, height: 1.6, fov: 44 }),
+      ...cam.track({ from: at(S, -2.5, 0, 7.0), to: at(S, 2.8, 0, 7.0), sideDist: 5.4, lead: 0.9, height: 1.6, fov: 44, side: -1 }),
       zone: "smp",
       note: "Arthur accidentally walks right past his own front door while players snicker behind him.",
       stage: (t) => {
@@ -116,14 +119,14 @@ export const scene1 = storyScene(timing, {
         return (
           <>
             <BlueRoofCottage position={at(S, 0, 0, 10.5)} roofMode="blue" />
-            <ServerPlayer role="friendA" hair="#d6dbe2" shirtColor="#4a6fa5" nameTag="Arthur" position={w.position} rotationY={w.rotationY} animation="walk" animDistance={w.animDistance} face="worried" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <ServerPlayer role="friendA" hair="#d6dbe2" shirtColor="#4a6fa5" nameTag="Arthur" position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.5, 1.75))} animDistance={w.animDistance} face="worried" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
           </>
         );
       },
     },
     {
       cue: "2.rex",
-      ...cam.twoShot({ a: at(S, -0.8, 0, 6.4), b: at(S, 1.1, 0, 6.4), dist: 5.0, to: 4.25, height: 1.5, fov: 42 }),
+      ...cam.twoShot({ a: at(S, -0.8, 0, 6.4), b: at(S, 1.1, 0, 6.4), dist: 5.0, to: 4.25, height: 1.5, fov: 42, side: -1 }),
       zone: "smp",
       note: "Bully Rex follows Arthur around mocking every single step.",
       stage: (t) => {
@@ -160,7 +163,7 @@ export const scene1 = storyScene(timing, {
     },
     {
       cue: "3.sam",
-      ...cam.twoShot({ a: at(S, -1.1, 0, 7.2), b: at(S, 1.1, 0, 7.2), dist: 5.2, to: 4.42, height: 1.5, fov: 44 }),
+      ...cam.twoShot({ a: at(S, -1.1, 0, 7.2), b: at(S, 1.1, 0, 7.2), dist: 5.2, to: 4.42, height: 1.5, fov: 44, side: -1 }),
       zone: "smp",
       look: "overworld-golden",
       hud: { filter: "sepia", banner: { text: "BEFORE COLLEGE", color: "#ffdd57" } },
@@ -175,7 +178,7 @@ export const scene1 = storyScene(timing, {
     },
     {
       cue: "3.place",
-      ...cam.front({ actor: at(S, 0, 0, 7.2), dist: 2.8, to: 2.25, fov: 42, screenOffset: [0, 0.06] , ease: "linear"}),
+      ...cam.front({ actor: at(S, 0, 0, 7.2), facing: Math.PI, dist: 4.6, to: 3.9, fov: 42, screenOffset: [0, 0.06] , ease: "linear"}),
       zone: "smp",
       look: "overworld-golden",
       hud: { filter: "sepia" },

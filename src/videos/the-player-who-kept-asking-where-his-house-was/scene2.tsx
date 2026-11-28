@@ -32,26 +32,48 @@ export const scene2 = storyScene(timing, {
       zone: "smp",
       look: "overworld-rain",
       note: "Cruel breaking point: rainy night as Rex creeps toward Arthur's lane with a smug grin.",
-      stage: (t) => (
-        <>
-          <BlueRoofCottage position={at(S, 0, 0, 10.5)} roofMode="blue" />
-          <ServerPlayer role="bully" nameTag="Rex" position={at(S, -1.2, 0, 6.2)} rotationY={0.3} animation="creep" face="smug" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-        </>
-      ),
+      stage: (t) => {
+        const w2 = moveBetween(at(S, -2.6, 0, 7.4), at(S, -1.2, 0, 6.2), t, 0.05, 1.4);
+        return (
+          <>
+            <BlueRoofCottage position={at(S, 0, 0, 10.5)} roofMode="blue" />
+            <ServerPlayer role="bully" nameTag="Rex" position={w2.position} rotationY={0.3} animation={w2.moving ? "creep" : "idle"} animDistance={w2.animDistance} blendTo="idle" blend={ease(ramp(t, 1.5, 1.8))} face="smug" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+          </>
+        );
+      },
     },
     {
       cue: "4.break",
       ...cam.sweep({ on: at(S, 1.5, 1.1, 4.5), dist: 3.55, distTo: 2.91, fromYaw: -20, toYaw: 20, pitch: 10, fov: 42 , ease: "outCubic"}),
       zone: "smp",
       look: "overworld-rain",
-      note: "Rex smashes every wooden trail sign along Arthur's road in the rain.",
-      stage: (t) => (
-        <ServerPlayer role="bully" nameTag="Rex" position={at(S, 1.2, 0, 4.5)} rotationY={0.4} animation="push" face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-      ),
+      note: "Rex marches down the trail-sign road smashing every wooden sign: each sign tips, cracks and vanishes right as he swings.",
+      stage: (t) => {
+        const w = moveBetween(at(S, 0.2, 0, 2.2), at(S, 2.6, 0, 6.2), t, 0, 1.5);
+        const signs = [
+          { z: 2.6, tiltAt: 0.42, goneAt: 0.58 },
+          { z: 4.3, tiltAt: 0.92, goneAt: 1.08 },
+          { z: 6.0, tiltAt: 1.42, goneAt: 1.58 },
+        ];
+        return (
+          <>
+            {signs.map((sg, i) => {
+              const gone = t > sg.goneAt;
+              const tilt = t > sg.tiltAt ? Math.min(1.15, (t - sg.tiltAt) * 3.2) : 0;
+              return gone ? null : (
+                <group key={i} position={at(S, 1.6, 0, sg.z)} rotation={[0, 0.2, tilt]}>
+                  <TrailSign position={[0, 0, 0]} title={i < 2 ? "MY HOUSE ->" : "BLUE ROOF"} />
+                </group>
+              );
+            })}
+            <ServerPlayer role="bully" nameTag="Rex" position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "push"} animDistance={w.animDistance} blendTo="idle" blend={ease(ramp(t, 1.6, 1.9))} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+          </>
+        );
+      },
     },
     {
       cue: "4.cobble",
-      ...cam.heroLow({ on: at(S, 0, 3.2, 10.5), dist: 7.4, yaw: -16, fov: 44 }),
+      ...cam.heroLow({ on: at(S, 0, 4.8, 10.5), dist: 7.0, yaw: 168, fov: 44 }),
       zone: "smp",
       look: "overworld-rain",
       note: "Arthur's bright blue wool roof is covered completely in plain grey cobblestone.",
@@ -64,7 +86,7 @@ export const scene2 = storyScene(timing, {
     },
     {
       cue: "4.wander",
-      ...cam.track({ from: at(S, -3.5, 0, 6.8), to: at(S, 3.2, 0, 6.8), sideDist: 5.4, lead: 0.9, height: 1.6, fov: 44 }),
+      ...cam.track({ from: at(S, -3.5, 0, 6.8), to: at(S, 3.2, 0, 6.8), sideDist: 5.4, lead: 0.9, height: 1.6, fov: 44, side: -1 }),
       zone: "smp",
       look: "overworld-rain",
       note: "Heartbreak: Arthur wanders right past his own cobble-covered cottage in the dark rain.",
@@ -73,7 +95,7 @@ export const scene2 = storyScene(timing, {
         return (
           <>
             <BlueRoofCottage position={at(S, 0, 0, 10.5)} roofMode="cobble" />
-            <ServerPlayer role="friendA" hair="#d6dbe2" shirtColor="#4a6fa5" nameTag="Arthur" position={w.position} rotationY={w.rotationY} animation="walk" animDistance={w.animDistance} face="sad" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <ServerPlayer role="friendA" hair="#d6dbe2" shirtColor="#4a6fa5" nameTag="Arthur" position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w.animDistance} face="sad" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
           </>
         );
       },
@@ -127,7 +149,7 @@ export const scene2 = storyScene(timing, {
         return (
           <>
             <OpeningChest position={at(C, 1.6, 0, -2.2)} open={0} contents="book" />
-            <ServerPlayer role="owner" nameTag="Owner" crown position={w.position} rotationY={w.rotationY} animation="walk" animDistance={w.animDistance} face="worried" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <ServerPlayer role="owner" nameTag="Owner" crown position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.4, 1.7))} animDistance={w.animDistance} face="worried" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
           </>
         );
       },
