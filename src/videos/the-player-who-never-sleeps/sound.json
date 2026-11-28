@@ -107,7 +107,8 @@
   {
    "cue": "2.roof",
    "sfx": "plink",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": -5
   },
   {
    "cue": "3.not",
@@ -269,7 +270,8 @@
    "cue": "2.roof",
    "word": "cabin",
    "sfx": "whoosh",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": -5
   },
   {
    "cue": "3.not",
