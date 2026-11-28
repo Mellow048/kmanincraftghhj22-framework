@@ -137,7 +137,7 @@
    "cue": "3.swarm",
    "sfx": "pop",
    "why": "keep beat-level audio energy alive",
-   "trim": -4
+   "trim": 4
   },
   {
    "cue": "3.chase",
@@ -154,7 +154,8 @@
   {
    "cue": "3.truce",
    "sfx": "whoosh",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 3
   },
   {
    "cue": "3.soft",
@@ -237,7 +238,8 @@
   {
    "cue": "5.home",
    "sfx": "whoosh",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 4
   },
   {
    "cue": "5.mine",
@@ -253,7 +255,8 @@
   {
    "cue": "6.list",
    "sfx": "whoosh",
-   "why": "scene 6 starts: a new place or a new time"
+   "why": "scene 6 starts: a new place or a new time",
+   "trim": 2
   },
   {
    "cue": "6.sting",
@@ -270,7 +273,7 @@
    "cue": "6.grandma",
    "sfx": "chime",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 7
   },
   {
    "cue": "6.saved",
@@ -420,7 +423,7 @@
    "word": "roared",
    "sfx": "swish",
    "why": "mid-shot accent",
-   "trim": 0
+   "trim": 2
   },
   {
    "cue": "3.chase",
@@ -446,7 +449,7 @@
    "word": "and",
    "sfx": "plink",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "3.mine",

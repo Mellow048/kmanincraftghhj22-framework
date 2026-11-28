@@ -101,7 +101,8 @@
   {
    "cue": "2.house",
    "sfx": "whoosh",
-   "why": "scene 2 starts: a new place or a new time"
+   "why": "scene 2 starts: a new place or a new time",
+   "trim": 3
   },
   {
    "cue": "2.table",
@@ -118,7 +119,8 @@
   {
    "cue": "2.last",
    "sfx": "whoosh",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 2
   },
   {
    "cue": "2.itch",
@@ -156,7 +158,8 @@
   {
    "cue": "3.shove",
    "sfx": "pop",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 2
   },
   {
    "cue": "3.last",
@@ -223,7 +226,7 @@
    "cue": "5.deep",
    "sfx": "swish",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "5.skel",

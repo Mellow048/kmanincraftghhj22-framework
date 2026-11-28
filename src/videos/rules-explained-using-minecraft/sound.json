@@ -213,7 +213,8 @@
   {
    "cue": "6.real",
    "sfx": "whoosh",
-   "why": "scene 6 starts: a new place or a new time"
+   "why": "scene 6 starts: a new place or a new time",
+   "trim": 2
   },
   {
    "cue": "6.class",

@@ -230,7 +230,7 @@
    "cue": "6.chips",
    "sfx": "swish",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "6.hide",
@@ -380,7 +380,8 @@
    "cue": "4.cut",
    "word": "clean",
    "sfx": "whoosh",
-   "why": "mid-shot accent"
+   "why": "mid-shot accent",
+   "trim": 2
   },
   {
    "cue": "4.tall",

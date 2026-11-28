@@ -48,7 +48,7 @@
    "cue": "1.burst",
    "sfx": "plink",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "1.pop",
@@ -168,7 +168,8 @@
   {
    "cue": "5.count",
    "sfx": "chime",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 2
   },
   {
    "cue": "5.yell",
@@ -205,12 +206,13 @@
    "cue": "6.fall",
    "sfx": "plink",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "6.blocks",
    "sfx": "swish",
-   "why": "keep beat-level audio energy alive"
+   "why": "keep beat-level audio energy alive",
+   "trim": 2
   },
   {
    "cue": "6.splash",
