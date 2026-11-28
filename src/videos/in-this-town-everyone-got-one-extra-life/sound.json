@@ -135,11 +135,6 @@
    "why": "keep beat-level audio energy alive"
   },
   {
-   "cue": "4.drop",
-   "sfx": "whoosh",
-   "why": "keep beat-level audio energy alive"
-  },
-  {
    "cue": "4.splash",
    "sfx": "chime",
    "why": "keep beat-level audio energy alive"

@@ -3,7 +3,7 @@
  "README": "The sound sheet. Read Topics/ServerLore/SOUND.md first. Times are cues and words, never seconds. Then: python3 scripts/sound.py build the-player-who-kept-asking-where-his-house-was",
  "music": {
   "track": "Topics/ServerLore/up_happy.m4a",
-  "gain": -11,
+  "gain": -14,
   "trackFrom": 2.5,
   "sections": [
    {
@@ -28,8 +28,9 @@
    },
    {
     "from": "5.owner",
-    "mood": "none",
-    "why": "Emotional hush: the Owner finds the book in the chest"
+    "mood": "drone",
+    "why": "Emotional hush: the Owner finds the book in the chest (quiet drone: silence cap 6s)",
+    "gain": -6
    },
    {
     "from": "6.join",
@@ -75,13 +76,13 @@
    "cue": "1.close",
    "sfx": "plink",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "1.mock",
    "sfx": "swish",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "1.tease",
@@ -102,13 +103,13 @@
    "cue": "2.past",
    "sfx": "plink",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "2.rex",
    "sfx": "swish",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "3.desk",
@@ -119,7 +120,7 @@
    "cue": "3.note",
    "sfx": "chime",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "3.sam",
@@ -130,7 +131,7 @@
    "cue": "3.place",
    "sfx": "plink",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "4.rain",
@@ -146,7 +147,7 @@
    "cue": "4.cobble",
    "sfx": "chime",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "4.wander",
@@ -157,13 +158,13 @@
    "cue": "4.stop",
    "sfx": "plink",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "4.sorry",
    "sfx": "swish",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "4.left",
@@ -184,13 +185,13 @@
    "cue": "5.book",
    "sfx": "plink",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "5.ping",
    "sfx": "swish",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "6.join",
@@ -201,7 +202,7 @@
    "cue": "6.lode",
    "sfx": "chime",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "6.comp",
@@ -212,13 +213,13 @@
    "cue": "6.roof",
    "sfx": "plink",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "6.road",
    "sfx": "swish",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "6.place2",
@@ -229,7 +230,7 @@
    "cue": "6.fill",
    "sfx": "chime",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "7.back",
@@ -240,13 +241,13 @@
    "cue": "7.open",
    "sfx": "plink",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "7.snap",
    "sfx": "swish",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "7.walk",
@@ -257,7 +258,7 @@
    "cue": "7.cheer",
    "sfx": "chime",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "7.sam2",
@@ -268,13 +269,13 @@
    "cue": "7.door",
    "sfx": "plink",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "7.found",
    "sfx": "swish",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "7.sub",
@@ -286,7 +287,7 @@
    "word": "his",
    "sfx": "swish",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "1.close",
@@ -299,7 +300,7 @@
    "word": "called",
    "sfx": "chime",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "1.tease",
@@ -312,14 +313,14 @@
    "word": "oak",
    "sfx": "plink",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "2.blue",
    "word": "toward",
    "sfx": "swish",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "2.past",
@@ -332,7 +333,7 @@
    "word": "followed",
    "sfx": "chime",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "3.desk",
@@ -345,14 +346,14 @@
    "word": "taped:",
    "sfx": "plink",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "3.sam",
    "word": "that",
    "sfx": "swish",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "3.place",
@@ -365,7 +366,7 @@
    "word": "pulled",
    "sfx": "chime",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "4.break",
@@ -378,14 +379,14 @@
    "word": "blue",
    "sfx": "plink",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "4.wander",
    "word": "past",
    "sfx": "swish",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "4.stop",
@@ -398,7 +399,7 @@
    "word": "cannot",
    "sfx": "chime",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "4.left",
@@ -411,14 +412,14 @@
    "word": "into",
    "sfx": "plink",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "5.chest",
    "word": "and",
    "sfx": "swish",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "5.book",
@@ -431,7 +432,7 @@
    "word": "pinged",
    "sfx": "chime",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "6.join",
@@ -444,14 +445,14 @@
    "word": "never",
    "sfx": "plink",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "6.comp",
    "word": "a",
    "sfx": "swish",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "6.roof",
@@ -464,7 +465,7 @@
    "word": "lantern",
    "sfx": "chime",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "6.place2",
@@ -477,14 +478,14 @@
    "word": "with",
    "sfx": "plink",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   },
   {
    "cue": "7.back",
    "word": "joined",
    "sfx": "swish",
    "why": "mid-shot accent",
-   "trim": 3
+   "trim": 6
   }
  ]
 }

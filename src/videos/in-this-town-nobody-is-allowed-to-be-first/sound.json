@@ -146,11 +146,6 @@
    "trim": 3
   },
   {
-   "cue": "2.decide",
-   "sfx": "whoosh",
-   "why": "keep beat-level audio energy alive"
-  },
-  {
    "cue": "3.try",
    "sfx": "whoosh",
    "why": "scene 3 starts: a new place or a new time"
@@ -227,11 +222,6 @@
    "sfx": "swish",
    "why": "keep beat-level audio energy alive",
    "trim": 5
-  },
-  {
-   "cue": "5.skel",
-   "sfx": "whoosh",
-   "why": "keep beat-level audio energy alive"
   },
   {
    "cue": "5.carve",

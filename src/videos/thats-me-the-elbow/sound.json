@@ -261,15 +261,6 @@
   },
   {
    "cue": "4.run",
-   "at": 0.797,
-   "sfx": "step_wood",
-   "pan": 0.21,
-   "pitch": 0.91,
-   "trim": -2,
-   "why": "Shoes land on the portrait mark."
-  },
-  {
-   "cue": "4.run",
    "at": 0.97,
    "sfx": "stamp",
    "pitch": 1.52,
@@ -296,23 +287,6 @@
   },
   {
    "cue": "5.reps",
-   "at": 0.667,
-   "sfx": "step_wood",
-   "pan": 0.21,
-   "pitch": 0.91,
-   "trim": -2.5,
-   "why": "Shoes land on the portrait mark."
-  },
-  {
-   "cue": "5.reps",
-   "at": 0.84,
-   "sfx": "stamp",
-   "pitch": 1.52,
-   "trim": -4,
-   "why": "Mechanical shutter at the end of this rep."
-  },
-  {
-   "cue": "5.reps",
    "at": 1.112,
    "sfx": "tick",
    "pan": -0.25,
@@ -328,23 +302,6 @@
    "pitch": 1.2,
    "trim": -2,
    "why": "Cross the sofa arm or slip behind the row."
-  },
-  {
-   "cue": "5.reps",
-   "at": 1.722,
-   "sfx": "step_wood",
-   "pan": 0.21,
-   "pitch": 0.91,
-   "trim": 0.5,
-   "why": "Shoes land on the portrait mark."
-  },
-  {
-   "cue": "5.reps",
-   "at": 1.895,
-   "sfx": "stamp",
-   "pitch": 1.52,
-   "trim": -4,
-   "why": "Mechanical shutter at the end of this rep."
   },
   {
    "cue": "6.reps",

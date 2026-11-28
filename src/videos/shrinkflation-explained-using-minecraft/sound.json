@@ -68,11 +68,6 @@
    "trim": 3
   },
   {
-   "cue": "1.price",
-   "sfx": "whoosh",
-   "why": "keep beat-level audio energy alive"
-  },
-  {
    "cue": "2.day1",
    "sfx": "whoosh",
    "why": "scene 2 starts: a new place or a new time"
