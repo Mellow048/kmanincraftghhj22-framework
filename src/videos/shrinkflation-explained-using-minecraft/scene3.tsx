@@ -9,6 +9,7 @@ import {
   ShinyCakeBox,
   at,
   cam,
+  moveBetween,
   ease,
   ramp,
   storyScene,
@@ -114,10 +115,13 @@ export const scene3 = storyScene(timing, {
       cue: "6.real",
       ...cam.truck({ on: at(M, 7.8, 1.8, -1.8), by: [3.4, 0, 0], dist: 4.6, yaw: 0, pitch: 6, fov: 42 }),
       zone: "market",
-      note: "Real-world bridge: lateral truck along the grocery aisle shelf.",
-      stage: (t) => (
-        <CitizenLead variant="leo" nameTag="Felint" position={at(M, 8.2, 0, 0.2)} rotationY={Math.PI} animation="idle" blendTo="lookAround" blend={ease(ramp(t, 0.2, 0.9))} face="uneasy" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-      ),
+      note: "Real-world bridge: Felint walks down the grocery aisle checking the shelf as the camera trucks alongside.",
+      stage: (t) => {
+        const w = moveBetween(at(M, 7.4, 0, 0.2), at(M, 10.8, 0, 0.2), t, 0, 1.5);
+        return (
+          <CitizenLead variant="leo" nameTag="Felint" position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "idle"} animDistance={w.animDistance} blendTo="lookAround" blend={ease(ramp(t, 1.6, 2.0))} face="uneasy" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+        );
+      },
     },
     {
       cue: "6.chips",
@@ -133,8 +137,13 @@ export const scene3 = storyScene(timing, {
           ],
         },
       },
-      note: "Checklist modal highlights half-empty chip bags, smaller cereal boxes, and thinner candy bars.",
-      stage: (t) => null,
+      note: "Felint keeps walking past the aisle while the checklist modal highlights half-empty chip bags, smaller cereal boxes, and thinner candy bars.",
+      stage: (t) => {
+        const w = moveBetween(at(M, 10.8, 0, 0.2), at(M, 12.4, 0, 0.2), t, 0, 1.4);
+        return (
+          <CitizenLead variant="leo" nameTag="Felint" position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "idle"} animDistance={w.animDistance} face="uneasy" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+        );
+      },
     },
     {
       cue: "6.hide",

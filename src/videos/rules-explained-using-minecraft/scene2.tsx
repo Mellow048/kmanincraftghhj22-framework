@@ -53,26 +53,32 @@ export const scene2 = storyScene(timing, {
       cue: "3.again",
       ...cam.sweep({ on: at(S, 0, 0.9, -0.4), dist: 4.4, distTo: 3.78, fromYaw: 20, toYaw: -20, pitch: 14, fov: 42 , ease: "linear"}),
       zone: "spawn",
-      impacts: [{ at: 0.28, amp: 0.06, dur: 0.3 }],
+      impacts: [{ at: 1.2, amp: 0.06, dur: 0.3 }],
       note: "Five minutes later, Griefer walks right back and smashes another chest anyway!",
-      stage: (t) => (
-        <>
-          <SpawnChest position={at(S, 0, 0.04, -0.4)} broken={t > 0.3} />
-          <Griefer position={at(S, -1.1, 0, -0.2)} rotationY={1.3} animation="push" face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-        </>
-      ),
+      stage: (t) => {
+        const w = moveBetween(at(S, -4.4, 0, 2.6), at(S, -1.1, 0, -0.2), t, 0.05, 1.1);
+        return (
+          <>
+            <SpawnChest position={at(S, 0, 0.04, -0.4)} broken={t > 1.15} />
+            <Griefer position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "push"} animDistance={w.animDistance} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+          </>
+        );
+      },
     },
     {
       cue: "3.r2",
       ...cam.front({ actor: at(S, 0, 0, -1.8), dist: 3.4, to: 2.75, fov: 42, screenOffset: [0, 0.06] , ease: "outCubic"}),
       zone: "spawn",
       hud: { banner: { text: "RULE #2: LOCK CHESTS", color: "#ffdd57" } },
-      note: "Mod hammers up Rule #2 onto the growing Spawn board.",
-      stage: (t) => (
-        <>
-          <RuleBoard position={at(S, 0, 1.8, -2.6)} mode="chaos" width={3.0} height={1.5} />
-          <EliteLead variant="pres" nameTag="Mod" position={at(S, -1.5, 0, -1.4)} rotationY={0.5} animation="press" face="frown" time={t} />
-        </>
+      note: "Mod walks up to the growing Spawn board and hammers up Rule #2.",
+      stage: (t) => {
+        const w = moveBetween(at(S, -3.6, 0, -0.6), at(S, -1.5, 0, -1.4), t, 0.05, 0.95);
+        return (
+          <>
+            <RuleBoard position={at(S, 0, 1.8, -2.6)} mode="chaos" width={3.0} height={1.5} />
+            <EliteLead variant="pres" nameTag="Mod" position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "press"} animDistance={w.animDistance} face="frown" time={t} />
+          </>
+        );
       ),
     },
     {

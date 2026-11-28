@@ -14,6 +14,7 @@ import {
   SpawnChest,
   at,
   cam,
+  moveBetween,
   ease,
   ramp,
   storyScene,
@@ -107,28 +108,35 @@ export const scene3 = storyScene(timing, {
       cue: "6.real",
       ...cam.streetOverview({ from: at(C, 0, 0, 9.5), to: at(C, 0, 0, 4.6), on: at(C, 0, 1.5, -1.5), height: 5.2, fov: 46 }),
       zone: "campus",
-      note: "Real-world bridge into the open-roof SchoolCampusMap classroom with the teacher at the chalkboard.",
-      stage: (t) => (
-        <>
-          <EliteLead variant="pres" nameTag="Teacher" position={at(C, 0, 0.06, -2.0)} rotationY={0} animation="talk" face="calm" time={t} />
-          <CitizenLead variant="leo" position={at(C, -3.0, 0.06, 0.05)} rotationY={Math.PI} animation="sit" face="calm" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-          <CitizenLead variant="sam" position={at(C, 0, 0.06, 0.05)} rotationY={Math.PI} animation="sit" face="calm" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-          <CitizenLead variant="alex" position={at(C, 3.0, 0.06, 0.05)} rotationY={Math.PI} animation="sit" face="calm" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-        </>
-      ),
+      note: "Real-world bridge into the open-roof SchoolCampusMap classroom: the teacher walks to the chalkboard to start the lesson.",
+      stage: (t) => {
+        const w = moveBetween(at(C, -2.4, 0.06, -0.2), at(C, 0, 0.06, -2.0), t, 0.05, 1.4);
+        return (
+          <>
+            <EliteLead variant="pres" nameTag="Teacher" position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "talk"} animDistance={w.animDistance} face="calm" time={t} />
+            <CitizenLead variant="leo" position={at(C, -3.0, 0.06, 0.05)} rotationY={Math.PI} animation="sit" face="calm" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <CitizenLead variant="sam" position={at(C, 0, 0.06, 0.05)} rotationY={Math.PI} animation="sit" face="calm" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <CitizenLead variant="alex" position={at(C, 3.0, 0.06, 0.05)} rotationY={Math.PI} animation="sit" face="calm" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+          </>
+        );
+      },
     },
     {
       cue: "6.class",
       ...cam.truck({ on: at(C, -2.5, 1.3, 0.4), by: [5.0, 0, 0], dist: 4.8, yaw: 0, pitch: 14, fov: 44 }),
       zone: "campus",
-      note: "Lateral truck across the seated class—99% of students just want a normal day.",
-      stage: (t) => (
-        <>
-          <CitizenLead variant="leo" position={at(C, -3.0, 0.06, 0.05)} rotationY={Math.PI} animation="sit" face="smile" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-          <CitizenLead variant="sam" position={at(C, 0, 0.06, 0.05)} rotationY={Math.PI} animation="sit" face="smile" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-          <CitizenLead variant="alex" position={at(C, 3.0, 0.06, 0.05)} rotationY={Math.PI} animation="sit" face="smile" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-        </>
-      ),
+      note: "Lateral truck across the class as one student slips in late to their seat—99% of students just want a normal day.",
+      stage: (t) => {
+        const late = moveBetween(at(C, 4.6, 0.06, 2.4), at(C, 3.9, 0.06, 0.05), t, 0.15, 1.5);
+        return (
+          <>
+            <CitizenLead variant="leo" position={at(C, -3.0, 0.06, 0.05)} rotationY={Math.PI} animation="sit" face="smile" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <CitizenLead variant="sam" position={at(C, 0, 0.06, 0.05)} rotationY={Math.PI} animation="sit" face="smile" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <CitizenLead variant="alex" position={at(C, 3.0, 0.06, 0.05)} rotationY={Math.PI} animation="sit" face="smile" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <CitizenLead variant="maya" position={late.position} rotationY={late.rotationY} animation={late.moving ? "creep" : "sit"} animDistance={late.animDistance} face="uneasy" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+          </>
+        );
+      },
     },
     {
       cue: "6.kid",

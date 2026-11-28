@@ -119,21 +119,26 @@ export const scene1 = storyScene(timing, {
       cue: "2.share",
       ...cam.twoShot({ a: at(M, -1.2, 0, 2.2), b: at(M, 1.2, 0, 2.2), dist: 5.4, to: 4.59, height: 1.5, fov: 44 }),
       zone: "market",
-      note: "Felint shares all seven slices happily with friends in the sunny village square.",
-      stage: (t) => (
-        <>
-          <CitizenLead variant="leo" nameTag="Felint" position={at(M, 0, hop(t, 0.32, 0.24, 0.34), 2.2)} rotationY={0} animation="cheer" blendTo="idle" blend={ease(ramp(t, 0.08, 0.5))} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14}>
-            <MinecraftCake position={[0, 0.05, 0.28]} slices={7} scale={0.65} />
-          </CitizenLead>
-          <ExplainerCrowd
-            positions={[at(M, -1.8, 0, 2.0), at(M, 1.8, 0, 2.0)]}
-            rotationY={0}
-            animation="cheer"
-            face="grin"
-            time={t}
-          />
-        </>
-      ),
+      note: "Felint shares all seven slices happily as two friends hurry over in the sunny village square.",
+      stage: (t) => {
+        const wa = moveBetween(at(M, -3.4, 0, 3.4), at(M, -1.8, 0, 2.0), t, 0.05, 1.0);
+        const wb = moveBetween(at(M, 3.4, 0, 3.4), at(M, 1.8, 0, 2.0), t, 0.15, 1.1);
+        return (
+          <>
+            <CitizenLead variant="leo" nameTag="Felint" position={at(M, 0, hop(t, 0.32, 0.24, 0.34), 2.2)} rotationY={0} animation="cheer" blendTo="idle" blend={ease(ramp(t, 0.08, 0.5))} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14}>
+              <MinecraftCake position={[0, 0.05, 0.28]} slices={7} scale={0.65} />
+            </CitizenLead>
+            <ExplainerCrowd
+              positions={[wa.position, wb.position]}
+              rotationY={0}
+              animation={wa.moving ? "walk" : "laugh"}
+              animDistance={wa.animDistance}
+              face="grin"
+              time={t}
+            />
+          </>
+        );
+      },
     },
   ],
 });

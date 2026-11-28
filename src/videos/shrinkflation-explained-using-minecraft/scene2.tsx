@@ -170,13 +170,16 @@ export const scene2 = storyScene(timing, {
       ...cam.sweep({ on: at(W, 0, 1.4, -2.6), dist: 2.81, distTo: 2.3, fromYaw: 20, toYaw: -20, pitch: 8, fov: 40 , ease: "outCubic"}),
       zone: "workshop",
       look: "warm-room",
-      note: "He slides the shrunken cake into an even taller, flashier red-and-white box.",
-      stage: (t) => (
-        <>
-          <EliteLead variant="pres" nameTag="Sterling" position={at(W, 1.2, 0, -1.4)} rotationY={-2.5} animation="point" face="grin" time={t} />
-          <ShinyCakeBox position={at(W, 0, 0.99, -2.7)} lidOpen={0.4} tall slices={5} />
-        </>
-      ),
+      note: "Sterling carries the shrunken cake over and slides it into an even taller, flashier red-and-white box.",
+      stage: (t) => {
+        const w = moveBetween(at(W, 2.4, 0, -0.4), at(W, 1.2, 0, -1.4), t, 0.05, 1.0);
+        return (
+          <>
+            <EliteLead variant="pres" nameTag="Sterling" position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "press"} animDistance={w.animDistance} face="grin" time={t} />
+            <ShinyCakeBox position={at(W, 0, 0.99, -2.7)} lidOpen={0.4} tall slices={5} />
+          </>
+        );
+      },
     },
     {
       cue: "4.new",

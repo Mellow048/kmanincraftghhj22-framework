@@ -104,15 +104,18 @@ export const scene1 = storyScene(timing, {
       ...cam.sweep({ on: at(S, 0, 0.9, -0.4), dist: 4.4, distTo: 3.78, fromYaw: -22, toYaw: 20, pitch: 8, fov: 42 , ease: "inOutCubic"}),
       zone: "spawn",
       look: "overworld-night",
-      hud: { stamp: { text: "SMASHED!", color: "#ff3b30", at: 0.3, angle: -10 } },
-      impacts: [{ at: 0.28, amp: 0.06, dur: 0.3 }],
-      note: "Night one: Griefer smashes the shared spawn chest wide open into scattered planks and diamond gear.",
-      stage: (t) => (
-        <>
-          <SpawnChest position={at(S, 0, 0.04, -0.4)} broken={t > 0.35} />
-          <Griefer position={at(S, -1.1, 0, -0.2)} rotationY={1.3} animation="push" face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-        </>
-      ),
+      hud: { stamp: { text: "SMASHED!", color: "#ff3b30", at: 1.25, angle: -10 } },
+      impacts: [{ at: 1.2, amp: 0.06, dur: 0.3 }],
+      note: "Night one: Griefer creeps up to the shared spawn chest and smashes it wide open into scattered planks and diamond gear.",
+      stage: (t) => {
+        const w = moveBetween(at(S, -4.2, 0, 1.9), at(S, -1.1, 0, -0.2), t, 0.05, 1.15);
+        return (
+          <>
+            <SpawnChest position={at(S, 0, 0.04, -0.4)} broken={t > 1.2} />
+            <Griefer position={w.position} rotationY={w.rotationY} animation={w.moving ? "creep" : "push"} animDistance={w.animDistance} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+          </>
+        );
+      },
     },
     {
       cue: "2.lose",
