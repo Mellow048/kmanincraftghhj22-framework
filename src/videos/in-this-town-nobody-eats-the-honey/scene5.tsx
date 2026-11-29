@@ -24,7 +24,7 @@ export const scene5 = storyScene(timing, {
   title: "The Honey Cure & The Bee That Didn't Go Home",
   shots: [
     {
-      cue: "      cue: "5.hall",
+      cue: "5.hall",
       ...cam.twoShot({ a: at(H, -0.9, 0, 0.6), b: at(H, 0.9, 0, 0.6), dist: 5.0, to: 4.25, height: 1.5, fov: 44 }),
       zone: "hall",
       look: "overworld-sunset",
@@ -42,7 +42,7 @@ export const scene5 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "5.pour",
+      cue: "5.pour",
       ...cam.front({ actor: at(H, -0.4, 0, 0.7), dist: 3.6, to: 3.0, fov: 40, screenOffset: [0, 0.06] , ease: "linear"}),
       zone: "hall",
       look: "overworld-sunset",
@@ -59,7 +59,7 @@ export const scene5 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "5.cure",
+      cue: "5.cure",
       ...cam.sweep({ on: at(H, -0.5, 1.2, 0.7), dist: 3.26, distTo: 2.67, fromYaw: -18, toYaw: 18, pitch: 8, fov: 42 , ease: "inOutSine"}),
       zone: "hall",
       look: "overworld-sunset",
@@ -73,7 +73,7 @@ export const scene5 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "5.red",
+      cue: "5.red",
       ...cam.front({ actor: at(H, -0.6, 0, 0.7), dist: 3.4, to: 2.75, fov: 40, screenOffset: [0, 0.06] , ease: "outCubic"}),
       zone: "hall",
       look: "overworld-sunset",
@@ -84,7 +84,7 @@ export const scene5 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "5.dusk",
+      cue: "5.dusk",
       ...cam.streetOverview({
         from: at(M, 0, 0, 11.0),
         to: at(M, 0, 0, 6.2),
@@ -113,7 +113,7 @@ export const scene5 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "5.home",
+      cue: "5.home",
       ...cam.sweep({ on: at(M, -5.4, 1.8, -4.2), dist: 5.2, distTo: 4.47, fromYaw: -20, toYaw: 20, pitch: 10, fov: 44 , ease: "linear"}),
       zone: "meadow",
       look: "overworld-sunset",
@@ -136,7 +136,7 @@ export const scene5 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "5.mine",
+      cue: "5.mine",
       ...cam.sweep({ on: at(S, -0.2, 1.15, -1.6), dist: 3.1, distTo: 2.67, fromYaw: -20, toYaw: 16, pitch: 8, fov: 40 , ease: "outCubic"}),
       zone: "school",
       look: "overworld-sunset",
@@ -149,7 +149,7 @@ export const scene5 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "5.still",
+      cue: "5.still",
       ...cam.sweep({ on: at(S, 0, 1.12, -2.18), dist: 2.8, distTo: 2.41, fromYaw: -16, toYaw: 16, pitch: 8, fov: 36 , ease: "inOutCubic"}),
       zone: "school",
       look: "overworld-sunset",

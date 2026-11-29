@@ -24,7 +24,7 @@ export const scene2 = storyScene(timing, {
   title: "Flower Bus, Campfire Smoke & Classroom Sorry",
   shots: [
     {
-      cue: "      cue: "2.poppy",
+      cue: "2.poppy",
       ...cam.track({ from: at(V, -4.0, 0, 2.5), to: at(V, 1.5, 0, 2.5), sideDist: 5.4, lead: 1.0, height: 1.7, fov: 44 }),
       zone: "village",
       note: "Dad walks happily to work down the sunny street holding a bright red poppy.",
@@ -38,7 +38,7 @@ export const scene2 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "2.bus",
+      cue: "2.bus",
       ...cam.sweep({ on: at(V, -0.5, 1.4, 2.5), dist: 6.2, distTo: 5.33, fromYaw: -22, toYaw: 20, pitch: 14, fov: 44 , ease: "linear"}),
       zone: "village",
       note: "Six fuzzy Minecraft bees float in a cheerful conga line right behind Dad's poppy.",
@@ -63,7 +63,7 @@ export const scene2 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "2.smoke",
+      cue: "2.smoke",
       ...cam.sweep({ on: at(V, -3.8, 1.4, -2.0), dist: 5.4, distTo: 4.64, fromYaw: 20, toYaw: -20, pitch: 5, fov: 44 , ease: "outCubic"}),
       zone: "village",
       note: "Harvest day: calm campfires burn underneath the wooden bee hives. Framed from behind on purpose (OTS/POV).",
@@ -76,7 +76,7 @@ export const scene2 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "2.calm",
+      cue: "2.calm",
       ...cam.front({ actor: at(V, -3.8, 0, -0.4), facing: 0, dist: 2.8, to: 2.25, fov: 42, screenOffset: [0, 0.06] , ease: "linear"}),
       zone: "village",
       note: "White smoke curls peacefully around calm golden bees while villagers harvest safely.",
@@ -90,7 +90,7 @@ export const scene2 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "2.class",
+      cue: "2.class",
       ...cam.twoShot({ a: at(S, -1.2, 0, 0.2), b: at(S, 1.2, 0, 0.2), dist: 5.0, to: 4.25, height: 1.5, fov: 44 }),
       zone: "school",
       look: "warm-room",
@@ -105,7 +105,7 @@ export const scene2 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "2.sorry",
+      cue: "2.sorry",
       ...cam.front({ actor: at(S, 0, 0, 0.4), dist: 3.4, to: 2.75, fov: 42, screenOffset: [0, 0.06] , ease: "outCubic"}),
       zone: "school",
       look: "warm-room",
@@ -120,7 +120,7 @@ export const scene2 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "2.mayor",
+      cue: "2.mayor",
       ...cam.twoShot({ a: at(V, -0.9, 0, 2.2), b: at(V, 1.1, 0, 2.2), dist: 5.0, to: 4.25, height: 1.5, fov: 42 }),
       zone: "village",
       hud: { chat: [{ sender: "Mayor", text: "Not for eating.", color: "#ffdd57" }] },

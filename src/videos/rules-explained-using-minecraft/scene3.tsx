@@ -30,7 +30,7 @@ export const scene3 = storyScene(timing, {
   title: "Winners vs Losers, School Bridge & Seamless Loop",
   shots: [
     {
-      cue: "      cue: "5.keep",
+      cue: "5.keep",
       ...cam.twoShot({ a: at(S, -1.5, 0, 0.6), b: at(S, 1.5, 0, 0.6), dist: 5.4, to: 4.59, height: 1.5, fov: 44 }),
       zone: "spawn",
       note: "Who wins vs loses: Felint on the left vs Griefer on the right.",
@@ -42,7 +42,7 @@ export const scene3 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "5.ninety",
+      cue: "5.ninety",
       ...cam.sweep({ on: at(S, 0, 1.0, 0.2), dist: 5.8, distTo: 4.99, fromYaw: -20, toYaw: 20, pitch: 11, fov: 44 , ease: "inOutSine"}),
       zone: "spawn",
       hud: { banner: { text: "99 KEEP THEIR GEAR", color: "#55ff55" } },
@@ -56,7 +56,7 @@ export const scene3 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "5.ban",
+      cue: "5.ban",
       ...cam.front({ actor: at(S, 0, 0, 0.4), dist: 3.6, to: 3.0, fov: 42, screenOffset: [0, 0.06] , ease: "linear"}),
       zone: "spawn",
       hud: { stamp: { text: "BANNED!", color: "#ff3b30", at: 0.25, angle: -10 } },
@@ -71,7 +71,7 @@ export const scene3 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "5.mods",
+      cue: "5.mods",
       ...cam.sweep({ on: at(S, 0, 1.6, -1.2), dist: 5.0, distTo: 4.3, fromYaw: 18, toYaw: -18, pitch: 10, fov: 42 , ease: "linear"}),
       zone: "spawn",
       look: "overworld-night",
@@ -88,7 +88,7 @@ export const scene3 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "5.scale",
+      cue: "5.scale",
       ...cam.sweep({ on: at(S, 0, 1.5, 0.4), dist: 5.4, distTo: 4.64, fromYaw: -20, toYaw: 20, pitch: 10, fov: 44 , ease: "outCubic"}),
       zone: "spawn",
       note: "Balance scale tips decisively: 1 Griefer vs 99 protected spawn chests.",
@@ -105,7 +105,7 @@ export const scene3 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "6.real",
+      cue: "6.real",
       ...cam.streetOverview({ from: at(C, 0, 0, 9.5), to: at(C, 0, 0, 4.6), on: at(C, 0, 1.5, -1.5), height: 5.2, fov: 46 }),
       zone: "campus",
       note: "Real-world bridge into the open-roof SchoolCampusMap classroom: the teacher walks to the chalkboard to start the lesson. Framed from behind on purpose (OTS/POV).",
@@ -122,7 +122,7 @@ export const scene3 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "6.class",
+      cue: "6.class",
       ...cam.truck({ on: at(C, -2.5, 1.3, 0.4), by: [5.0, 0, 0], dist: 4.8, yaw: 0, pitch: 14, fov: 44 }),
       zone: "campus",
       note: "Lateral truck across the class as one student slips in late to their seat—99% of students just want a normal day. Framed from behind on purpose (OTS/POV).",
@@ -139,7 +139,7 @@ export const scene3 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "6.kid",
+      cue: "6.kid",
       ...cam.sweep({ on: at(C, 0, 1.8, -1.2), dist: 5.2, distTo: 4.47, fromYaw: -20, toYaw: 20, pitch: -4, fov: 44 , ease: "inOutCubic"}),
       zone: "campus",
       note: "One troublemaker kid launches a white paper airplane straight across the green chalkboard!",
@@ -155,7 +155,7 @@ export const scene3 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "6.rule",
+      cue: "6.rule",
       ...cam.front({ actor: at(C, 0, 0.06, -2.0), dist: 3.4, to: 2.75, fov: 42, screenOffset: [0, 0.06] , ease: "outCubic"}),
       zone: "campus",
       hud: { banner: { text: "NEW CLASS RULE!", color: "#ffdd57" } },
@@ -165,14 +165,14 @@ export const scene3 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "6.same2",
+      cue: "6.same2",
       ...cam.sweep({ on: at(S, 0, 1.8, -2.6), dist: 3.7, distTo: 3.03, fromYaw: 18, toYaw: -18, pitch: 8, fov: 42 , ease: "inOutSine"}),
       zone: "spawn",
       note: "Back at Server Spawn: same exact chain reaction, same exact RuleBoard.",
       stage: (t) => <RuleBoard position={at(S, 0, 1.8, -2.6)} mode="chaos" width={3.0} height={1.5} />,
     },
     {
-      cue: "      cue: "7.fault",
+      cue: "7.fault",
       ...cam.twoShot({ a: at(S, -1.4, 0, 0.4), b: at(S, 1.4, 0, 0.4), dist: 5.2, to: 4.42, height: 1.5, fov: 44 }),
       zone: "spawn",
       note: "Debate-bait split framing Griefer vs Mod to fuel comments.",
@@ -184,7 +184,7 @@ export const scene3 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "7.grief",
+      cue: "7.grief",
       ...cam.front({ actor: at(S, -1.4, 0, 0.4), dist: 2.8, to: 2.25, fov: 40, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
       zone: "spawn",
       note: "Close front shot on Griefer grinning beside the broken chest.",
@@ -196,7 +196,7 @@ export const scene3 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "7.mod",
+      cue: "7.mod",
       ...cam.front({ actor: at(S, 1.4, 0, 0.4), dist: 3.4, to: 2.75, fov: 40, screenOffset: [0, 0.06] , ease: "inOutSine"}),
       zone: "spawn",
       note: "Close front shot on Mod standing under the towering 100-rule board.",
@@ -208,7 +208,7 @@ export const scene3 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "7.when",
+      cue: "7.when",
       ...cam.sweep({ on: at(S, 0, 1.8, -2.6), dist: 5.4, distTo: 4.64, fromYaw: 16, toYaw: -15, pitch: 8, fov: 42 , ease: "linear"}),
       zone: "spawn",
       note: "Smooth glide back to the RuleBoard preparing for seamless Frame-0 handoff.",
@@ -221,7 +221,7 @@ export const scene3 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "7.loop",
+      cue: "7.loop",
       ...LOOP_CAM,
       zone: "spawn",
       note: "Exact LOOP_CAM handoff matching Frame 0 over the RuleBoard.",

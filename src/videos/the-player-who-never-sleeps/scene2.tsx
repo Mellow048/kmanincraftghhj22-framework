@@ -22,7 +22,7 @@ export const scene2 = storyScene(timing, {
   title: "Cruel Mockery, Owner DM & 50-Bed Server Rally",
   shots: [
     {
-      cue: "      cue: "4.bully",
+      cue: "4.bully",
       ...cam.twoShot({ a: at(C, -1.1, 0, 3.4), b: at(C, 1.1, 0, 3.4), dist: 5.0, to: 4.25, height: 1.5, fov: 42 }),
       zone: "cabin",
       look: "overworld-night",
@@ -38,7 +38,7 @@ export const scene2 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "4.mock",
+      cue: "4.mock",
       ...cam.front({ actor: at(C, -1.1, 0, 3.4), dist: 3.4, to: 2.75, fov: 40, screenOffset: [0, 0.06] , ease: "outCubic"}),
       zone: "cabin",
       look: "overworld-night",
@@ -53,7 +53,7 @@ export const scene2 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "4.hurt",
+      cue: "4.hurt",
       ...cam.front({ actor: at(C, 1.1, 0, 3.4), dist: 2.8, to: 2.25, fov: 40, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
       zone: "cabin",
       look: "overworld-night",
@@ -67,7 +67,7 @@ export const scene2 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "4.left",
+      cue: "4.left",
       ...cam.sweep({ on: at(C, 1.1, 1.2, 3.4), dist: 5.2, distTo: 4.47, fromYaw: -18, toYaw: 18, pitch: 10, fov: 44 , ease: "linear"}),
       zone: "cabin",
       look: "overworld-night",
@@ -84,7 +84,7 @@ export const scene2 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "5.msg",
+      cue: "5.msg",
       ...cam.front({ actor: at(C, 0, 0, 3.0), dist: 3.4, to: 2.75, fov: 42, screenOffset: [0, 0.06] , ease: "inOutSine"}),
       zone: "cabin",
       look: "lantern-night",
@@ -98,7 +98,7 @@ export const scene2 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "5.tell",
+      cue: "5.tell",
       ...cam.front({ actor: at(C, 0, 0, 3.0), dist: 2.8, to: 2.25, fov: 40, screenOffset: [0, 0.06] , ease: "linear"}),
       zone: "cabin",
       look: "lantern-night",
@@ -111,7 +111,7 @@ export const scene2 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "5.idea",
+      cue: "5.idea",
       ...cam.front({ actor: at(C, 0, 0, 3.0), dist: 3.4, to: 2.75, fov: 40, screenOffset: [0, 0.06] , ease: "outCubic"}),
       zone: "cabin",
       look: "lantern-night",
@@ -121,7 +121,7 @@ export const scene2 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "6.one",
+      cue: "6.one",
       ...cam.sweep({ on: at(H, 0, 0.8, 0), dist: 3.11, distTo: 2.55, fromYaw: -20, toYaw: 20, pitch: 14, fov: 42 , ease: "outCubic"}),
       zone: "hall",
       look: "warm-room",
@@ -136,7 +136,7 @@ export const scene2 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "6.ping",
+      cue: "6.ping",
       ...cam.front({ actor: at(H, 0, 0, 2.2), dist: 2.8, to: 2.25, fov: 42, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
       zone: "hall",
       look: "warm-room",
@@ -147,7 +147,7 @@ export const scene2 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "6.build",
+      cue: "6.build",
       ...cam.track({ from: at(H, -4.0, 0, 4.5), to: at(H, 1.5, 0, 2.2), sideDist: 5.4, lead: 1.0, height: 1.8, fov: 46 }),
       zone: "hall",
       look: "warm-room",
@@ -169,7 +169,7 @@ export const scene2 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "6.fifty",
+      cue: "6.fifty",
       ...cam.streetOverview({ from: at(H, 0, 0, 10.5), to: at(H, 0, 0, 5.2), on: at(H, 0, 1.2, -1.0), height: 5.2, fov: 46 }),
       zone: "hall",
       look: "warm-room",

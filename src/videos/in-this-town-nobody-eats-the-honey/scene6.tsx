@@ -28,7 +28,7 @@ export const scene6 = storyScene(timing, {
   title: "The Memorial Wall & 400-Flower Rally",
   shots: [
     {
-      cue: "      cue: "6.list",
+      cue: "6.list",
       ...cam.truck({ on: at(H, -1.8, 2.0, -2.0), by: [3.6, 0, 0], dist: 4.4, yaw: 0, pitch: 6, fov: 42 }),
       zone: "hall",
       look: "overworld-sunset",
@@ -46,7 +46,7 @@ export const scene6 = storyScene(timing, {
       stage: (t) => <Kid position={at(H, 0, 0, 1.0)} rotationY={Math.PI} animation="idle" blendTo="lookAround" blend={ease(ramp(t, 0.2, 0.9))} face="sad" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />,
     },
     {
-      cue: "      cue: "6.sting",
+      cue: "6.sting",
       ...cam.front({ actor: at(H, 0, 0, 0.8), dist: 3.6, to: 3.0, fov: 40, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
       zone: "hall",
       look: "overworld-sunset",
@@ -59,7 +59,7 @@ export const scene6 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "6.why",
+      cue: "6.why",
       ...cam.twoShot({ a: at(H, -0.8, 0, 0.8), b: at(H, 0.9, 0, 0.8), dist: 4.8, to: 4.08, height: 1.5, fov: 42 }),
       zone: "hall",
       look: "overworld-sunset",
@@ -72,7 +72,7 @@ export const scene6 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "6.grandma",
+      cue: "6.grandma",
       ...cam.sweep({ on: at(H, 0, 3.2, -2.0), dist: 2.66, distTo: 2.18, fromYaw: -18, toYaw: 18, pitch: 4, fov: 38 , ease: "inOutSine"}),
       zone: "hall",
       look: "overworld-sunset",
@@ -81,7 +81,7 @@ export const scene6 = storyScene(timing, {
       stage: (t) => <HoneyJar position={at(H, 0, 3.0, -2.1)} scale={1.15} glow={0.35 + Math.sin(t * 3) * 0.05} />,
     },
     {
-      cue: "      cue: "6.saved",
+      cue: "6.saved",
       ...cam.twoShot({ a: at(H, -1.6, 0, 1.2), b: at(H, 1.6, 0, 1.2), dist: 5.8, to: 4.93, height: 1.5, fov: 44 }),
       zone: "hall",
       look: "overworld-sunset",
@@ -96,7 +96,7 @@ export const scene6 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "6.empty",
+      cue: "6.empty",
       ...cam.sweep({ on: at(H, 0, 1.65, -2.0), dist: 3.4, distTo: 2.92, fromYaw: 18, toYaw: -18, pitch: 4, fov: 38 , ease: "linear"}),
       zone: "hall",
       look: "overworld-sunset",
@@ -110,7 +110,7 @@ export const scene6 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "6.mine2",
+      cue: "6.mine2",
       ...cam.front({ actor: at(H, 0, 0, 0.8), dist: 3.4, to: 2.75, fov: 40, screenOffset: [0, 0.06] , ease: "inOutSine"}),
       zone: "hall",
       look: "overworld-sunset",
@@ -120,7 +120,7 @@ export const scene6 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "6.plant",
+      cue: "6.plant",
       ...cam.front({ actor: at(S, 0, 0, -0.4), dist: 2.8, to: 2.25, fov: 42, screenOffset: [0, 0.06] , ease: "linear"}),
       zone: "school",
       look: "overworld-day",
@@ -133,7 +133,7 @@ export const scene6 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "6.rally",
+      cue: "6.rally",
       ...cam.streetOverview({
         from: at(M, 0, 0, 11.5),
         to: at(M, 0, 0, 5.5),
@@ -160,7 +160,7 @@ export const scene6 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "6.crops",
+      cue: "6.crops",
       ...cam.sweep({ on: at(M, 0, 1.2, 0), dist: 6.8, distTo: 5.85, fromYaw: -22, toYaw: 22, pitch: 14, fov: 46 , ease: "outCubic"}),
       zone: "meadow",
       look: "overworld-day",
@@ -181,7 +181,7 @@ export const scene6 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "6.sorry2",
+      cue: "6.sorry2",
       ...cam.twoShot({ a: at(M, -1.4, 0, 2.4), b: at(M, 1.4, 0, 2.4), dist: 5.8, to: 4.93, height: 1.5, fov: 44 }),
       zone: "meadow",
       look: "overworld-day",
@@ -197,7 +197,7 @@ export const scene6 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "6.sub",
+      cue: "6.sub",
       ...cam.front({ actor: at(H, 0, 0, 0.8), dist: 3.4, to: 2.75, fov: 44, screenOffset: [0, 0.06] , ease: "outCubic"}),
       zone: "hall",
       look: "overworld-day",

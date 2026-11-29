@@ -24,7 +24,7 @@ export const scene1 = storyScene(timing, {
   title: "RuleBoard Hook, 100 Players & Spawn Chest Smash",
   shots: [
     {
-      cue: "      cue: "1.hook",
+      cue: "1.hook",
       ...LOOP_CAM,
       zone: "spawn",
       hud: { banner: { text: "RULE #1: PLAY NICE", color: "#55ff55" } },
@@ -38,7 +38,7 @@ export const scene1 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "1.board",
+      cue: "1.board",
       ...cam.front({ actor: at(S, 0, 0, -2.0), dist: 3.6, to: 3.0, fov: 42, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
       zone: "spawn",
       note: "Clean front look at the single-rule board standing beside the shared wooden spawn chest.",
@@ -50,7 +50,7 @@ export const scene1 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "1.server",
+      cue: "1.server",
       ...cam.streetOverview({ from: at(S, 0, 0, 10.5), to: at(S, 0, 0, 5.2), on: at(S, 0, 1.2, 0), height: 4.5, fov: 46 }),
       zone: "spawn",
       hud: { counter: { label: "ONLINE NOW", from: 1, to: 100, startAt: 0.05, dur: 1.1, color: "#55ff55" } },
@@ -70,7 +70,7 @@ export const scene1 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "1.griefer",
+      cue: "1.griefer",
       ...cam.track({ from: at(S, -4.5, 0, 2.0), to: at(S, -1.2, 0, 0.2), sideDist: 4.8, lead: 0.9, height: 1.6, fov: 42 }),
       zone: "spawn",
       hud: { chat: [{ text: "Griefer joined the game", color: "#ffdd57" }] },
@@ -87,7 +87,7 @@ export const scene1 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "1.break",
+      cue: "1.break",
       ...cam.front({ actor: at(S, -1.1, 0, 0.2), dist: 3.4, to: 2.75, fov: 40, screenOffset: [0, 0.06] , ease: "inOutSine"}),
       zone: "spawn",
       impacts: [{ at: 0.28, amp: 0.06, dur: 0.3 }],
@@ -100,7 +100,7 @@ export const scene1 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "2.chest",
+      cue: "2.chest",
       ...cam.sweep({ on: at(S, 0, 0.9, -0.4), dist: 4.4, distTo: 3.78, fromYaw: -22, toYaw: 20, pitch: 8, fov: 42 , ease: "inOutCubic"}),
       zone: "spawn",
       look: "overworld-night",
@@ -118,7 +118,7 @@ export const scene1 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "2.lose",
+      cue: "2.lose",
       ...cam.twoShot({ a: at(S, -1.4, 0, 0.6), b: at(S, 1.4, 0, 0.6), dist: 5.2, to: 4.42, height: 1.5, fov: 44 }),
       zone: "spawn",
       look: "overworld-day",
@@ -132,7 +132,7 @@ export const scene1 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "2.same",
+      cue: "2.same",
       ...cam.front({ actor: at(S, -1.4, 0, 0.6), dist: 2.8, to: 2.25, fov: 42, screenOffset: [0, 0.06] , ease: "linear"}),
       zone: "spawn",
       note: "Felint shrugs at the lens: same server, same chest—so what just happened?",

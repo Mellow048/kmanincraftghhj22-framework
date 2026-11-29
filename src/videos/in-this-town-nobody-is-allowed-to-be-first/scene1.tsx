@@ -20,7 +20,7 @@ export const scene1 = storyScene(timing, {
   title: "The Doorway Threshold Hook",
   shots: [
     {
-      cue: "      cue: "1.door",
+      cue: "1.door",
       ...cam.front({ actor: at(V, 0, 0, -1.2), dist: 3.6, to: 3.0, fov: 44, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
       zone: "village",
       note: "Frame-0 hook: Teller stands right at the wooden doorway threshold while Sam and villagers wait nervously behind him.",
@@ -37,7 +37,7 @@ export const scene1 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "1.line",
+      cue: "1.line",
       ...cam.streetOverview({ from: at(V, 0, 0, 7.5), to: at(V, 0, 0, 3.2), on: at(V, 0, 1.2, -2.4), height: 4.4, fov: 44 }),
       zone: "village",
       note: "High crane revealing the entire dark-oak village lined up behind the doorway, refusing to step first.",
@@ -52,7 +52,7 @@ export const scene1 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "1.who",
+      cue: "1.who",
       ...cam.twoShot({ a: at(V, -1.0, 0, 1.4), b: at(V, 1.0, 0, 1.4), dist: 5.0, to: 4.25, height: 1.5, fov: 42 }),
       zone: "village",
       note: "Villagers shrug and shake their heads—nobody knows who invented the rule.",
@@ -64,7 +64,7 @@ export const scene1 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "1.what",
+      cue: "1.what",
       ...cam.sweep({ on: at(V, 0, 1.3, -11.5), dist: 6.4, distTo: 5.5, fromYaw: -20, toYaw: 20, pitch: 10, fov: 44 , ease: "inOutCubic"}),
       zone: "village",
       note: "Foreshadowing sweep toward the dark timber cave mouth at the edge of the dark oak woods.",
@@ -73,7 +73,7 @@ export const scene1 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "1.old",
+      cue: "1.old",
       ...cam.front({ actor: at(V, -1.4, 0, 2.2), dist: 3.4, to: 2.75, fov: 40, screenOffset: [0, 0.06] , ease: "inOutSine"}),
       zone: "village",
       note: "The silver-haired Oldest Man stands quietly at the very back of the village path.",

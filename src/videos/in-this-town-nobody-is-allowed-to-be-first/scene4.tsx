@@ -21,7 +21,7 @@ export const scene4 = storyScene(timing, {
   title: "The Founder's Cave & 100 Years of Fear",
   shots: [
     {
-      cue: "      cue: "5.dusk",
+      cue: "5.dusk",
       ...cam.front({ actor: at(V, 0, 0, -9.2), dist: 2.8, to: 2.25, fov: 42, screenOffset: [0, 0.06] , ease: "linear"}),
       zone: "village",
       look: "overworld-sunset",
@@ -33,7 +33,7 @@ export const scene4 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "5.step",
+      cue: "5.step",
       ...cam.track({ from: at(V, 0, 0, -9.2), to: at(V, 0, 0, -12.0), sideDist: 5.0, lead: 0.9, height: 1.6, fov: 42 }),
       zone: "village",
       look: "overworld-sunset",
@@ -48,7 +48,7 @@ export const scene4 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "5.dark",
+      cue: "5.dark",
       ...cam.track({ from: at(C, 0, 0, 4.5), to: at(C, 0, 0, -1.5), sideDist: 2.6, lead: 0.9, height: 1.5, fov: 44 }),
       zone: "cave",
       look: "lantern-night",
@@ -63,7 +63,7 @@ export const scene4 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "5.deep",
+      cue: "5.deep",
       ...cam.sweep({ on: at(C, 0, 1.1, -4.8), dist: 2.52, distTo: 2.07, fromYaw: -16, toYaw: 16, pitch: 8, fov: 42 , ease: "inOutSine"}),
       zone: "cave",
       look: "lantern-night",
@@ -76,7 +76,7 @@ export const scene4 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "5.skel",
+      cue: "5.skel",
       ...cam.sweep({ on: at(C, 0, 0.9, -7.2), dist: 4.0, distTo: 3.44, fromYaw: -20, toYaw: 20, pitch: 8, fov: 40 , ease: "linear"}),
       zone: "cave",
       look: "lantern-night",
@@ -88,7 +88,7 @@ export const scene4 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "5.carve",
+      cue: "5.carve",
       ...cam.sweep({ on: at(C, 0, 2.2, -8.3), dist: 2.66, distTo: 2.18, fromYaw: 18, toYaw: -18, pitch: 4, fov: 38 , ease: "outCubic"}),
       zone: "cave",
       look: "lantern-night",
@@ -99,7 +99,7 @@ export const scene4 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "5.banner",
+      cue: "5.banner",
       ...cam.front({ actor: at(C, 0, 0, -6.4), dist: 3.4, to: 2.89, fov: 38, screenOffset: [0, 0.06] }),
       zone: "cave",
       look: "lantern-night",
@@ -111,7 +111,7 @@ export const scene4 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "5.truth",
+      cue: "5.truth",
       ...cam.sweep({ on: at(C, 0, 1.1, -6.8), dist: 4.4, distTo: 3.78, fromYaw: -18, toYaw: 18, pitch: 10, fov: 42 , ease: "inOutCubic"}),
       zone: "cave",
       look: "lantern-night",
@@ -122,7 +122,7 @@ export const scene4 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "5.never",
+      cue: "5.never",
       ...cam.heroLow({ on: at(C, 0, 1.2, -7.2), dist: 4.2, yaw: 14, fov: 42 }),
       zone: "cave",
       look: "lantern-night",
@@ -134,7 +134,7 @@ export const scene4 = storyScene(timing, {
       ),
     },
     {
-      cue: "      cue: "5.fear",
+      cue: "5.fear",
       ...cam.front({ actor: at(C, 0, 0, -5.4), dist: 2.8, to: 2.25, fov: 40, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
       zone: "cave",
       look: "lantern-night",
