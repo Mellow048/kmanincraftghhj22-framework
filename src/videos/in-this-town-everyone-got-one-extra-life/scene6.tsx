@@ -30,7 +30,7 @@ export const scene6 = storyScene(timing, {
   shots: [
     {
       cue: "7.sunset",
-      ...cam.twoShot({ a: at(H, -1.15, 0, 1.95), b: at(H, 1.85, 0, 0.85), dist: 3.2, to: 2.7, height: 1.5, fov: 42 }),
+      ...cam.push({ on: at(H, 0.35, 1.25, 1.4), dist: 3.4, to: 2.9, yaw: 208, pitch: 8, fov: 42 }),
       zone: "home",
       look: "overworld-sunset",
       note: "Quiet golden sunset inside home as Dad walks from the shelf carrying the glass jar and sets it on the table in front of Leo.",
@@ -73,7 +73,7 @@ export const scene6 = storyScene(timing, {
     },
     {
       cue: "7.band",
-      ...cam.front({ actor: at(H, -1.15, 0, 1.95), dist: 3.4, to: 2.75, fov: 38, screenOffset: [0, 0.06] , ease: "outCubic"}),
+      ...cam.push({ on: at(H, 0.35, 1.25, 1.4), dist: 3.4, to: 2.9, yaw: 160, pitch: 14, fov: 38 }),
       zone: "home",
       look: "overworld-sunset",
       note: "Emotional push-in as Dad slowly raises his bandaged left hand and turns warmly toward Leo.",
@@ -96,7 +96,7 @@ export const scene6 = storyScene(timing, {
     },
     {
       cue: "7.two",
-      ...cam.twoShot({ a: at(H, -1.15, 0, 1.95), b: at(H, 1.85, 0, 0.85), dist: 3.2, to: 2.7, height: 1.4, fov: 42 }),
+      ...cam.push({ on: at(H, 0.35, 1.25, 1.4), dist: 3.4, to: 2.9, yaw: 208, pitch: 8, fov: 42 }),
       zone: "home",
       look: "overworld-sunset",
       note: "Dad speaks gently while Leo gasps and hops back on 'zero', eyes wide.",
