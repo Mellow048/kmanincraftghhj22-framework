@@ -177,7 +177,7 @@ function expandWorld(World) {
       }
       const nextOffset = name === 'group' && isVec3(p.position) ? vecAdd(offset, p.position) : offset;
       const pos = isVec3(p.position) ? vecAdd(p.position, offset) : null;
-      if (pos && !rotated) items.push({ name, pos, offset, props: p, zone, with: companions });
+      if ((pos || name === 'SnowTrail') && !rotated) items.push({ name, pos, offset, props: p, zone, with: companions });
       if (p.children) visit(p.children, nextOffset, zone, companions, rotated || hasRotation);
     };
     let rootTree = null;
