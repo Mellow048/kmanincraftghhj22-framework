@@ -123,7 +123,7 @@ export const scene3 = storyScene(timing, {
     },
     {
       cue: "6.class",
-      ...cam.truck({ on: at(C, -2.5, 1.3, 0.4), by: [5.0, 0, 0], dist: 4.8, yaw: 0, pitch: 14, fov: 44 }),
+      ...cam.push({ on: at(C, 0.5, 1.3, 0.4), dist: 4.6, to: 3.7, yaw: 245, pitch: 16, fov: 44 }),
       zone: "campus",
       note: "Lateral truck across the class as one student slips in late to their seat—99% of students just want a normal day. Framed from behind on purpose (OTS/POV).",
       stage: (t) => {
@@ -197,7 +197,7 @@ export const scene3 = storyScene(timing, {
     },
     {
       cue: "7.mod",
-      ...cam.front({ actor: at(S, 1.4, 0, 0.4), dist: 3.4, to: 2.75, fov: 40, screenOffset: [0, 0.06] , ease: "inOutSine"}),
+      ...cam.front({ actor: at(S, 1.4, 0, 0.4), dist: 4.0, to: 3.3, fov: 40, screenOffset: [0, 0.06] , ease: "inOutSine"}),
       zone: "spawn",
       note: "Close front shot on Mod standing under the towering 100-rule board.",
       stage: (t) => (
