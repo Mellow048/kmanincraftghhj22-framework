@@ -314,7 +314,7 @@
    "cue": "6.sorry2",
    "sfx": "plink",
    "why": "keep beat-level audio energy alive",
-   "trim": 3
+   "trim": 5
   },
   {
    "cue": "6.sub",

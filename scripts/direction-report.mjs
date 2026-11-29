@@ -332,7 +332,8 @@ function narration(film, timing, topic, script, covered, frames, r, replayLegacy
   const { words, cues, clips = [] } = timing;
   if (timing.fps !== fps || !Number.isFinite(timing.duration) || timing.duration <= 0) errors.push('Film and voice clocks disagree (fps/duration).');
   if (script && (script.cues.length !== cues.length || cues.some((c, i) => c.id !== script.cues[i].id || c.text !== script.cues[i].text))) errors.push('The cue transcript is stale. Record the edited script and rebuild timing.json.');
-  const expected = cues.flatMap(c => c.text.split(/\s+/).filter(w => /[A-Za-z0-9]/.test(w)));
+  // Mirror narration.py's word normalization: em/en dashes split into separate words.
+  const expected = cues.flatMap(c => c.text.replace(/[—–]+/g, ' ').split(/\s+/).filter(w => /[A-Za-z0-9]/.test(w)));
   if (expected.length !== words.length || words.some((w, i) => w.w !== expected[i])) errors.push('Caption text differs from the cue transcript. Rebuild timing.json; do not edit the captions.');
   const bad = words.findIndex((w, i) => !Number.isFinite(w.s) || !Number.isFinite(w.e) || w.s < 0 || w.e <= w.s ||
     w.e > timing.duration + 1/fps || (i > 0 && (w.s < words[i-1].s || w.s < words[i-1].e - .001)));
