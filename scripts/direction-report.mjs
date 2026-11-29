@@ -419,10 +419,6 @@ export function directionReport(film, timing, topic, script, { replayLegacy = fa
         }
         prevZone = s.zone;
         prevYawDeg = yaw0;
-        let shotMoved = false;
-        let shotCheer = 0;
-        let shotWave = 0;
-        let shotPoint = 0;
       }
       // Same threshold as pickShot: the earliest output frame that actually selects it.
       const first = Math.max(0, Math.ceil((s.at - 1e-6) * fps));
@@ -482,6 +478,10 @@ export function directionReport(film, timing, topic, script, { replayLegacy = fa
       }
 
       // Stationary / post-stop / uncoupled / sideways walk / standing-slide detection across the 5 sampled stage trees
+      let shotMoved = false;
+      let shotCheer = 0;
+      let shotWave = 0;
+      let shotPoint = 0;
       const actorSamples = sampleNodes.map((n) => {
         const list = [];
         collectActors(n, list);
