@@ -204,11 +204,11 @@ export const scene6 = storyScene(timing, {
       hud: { subscribe: true },
       note: "Seamless Frame-0 loop + story-locked CTA: back in Honey Hall holding a poppy beside the 400 glowing jars.",
       stage: (t) => {
-        const w = moveBetween(at(H, 0, 0, 1.6), at(H, 0, 0, 0.8), t, 0, 0.8, { yaw: Math.PI });
+        const w = moveBetween(at(H, 0, 0, 1.6), at(H, 0, 0, 0.8), t, 0, 0.8);
         return (
           <>
             <SubscribeSign position={at(H, 0, 3.6, -1.2)} />
-            <Kid position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "wave"} animDistance={w.animDistance} face="smile" time={t}>
+            <Kid position={w.position} rotationY={Math.PI} animation={w.moving ? "walk" : "wave"} animDistance={w.animDistance} face="smile" time={t}>
               <PoppyFlower position={[0, 0, 0.24]} scale={1.1} />
             </Kid>
             <BeeMob position={at(H, 0.9, 1.55, 1.2)} rotationY={-0.4} scale={1.1} time={t} />

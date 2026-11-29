@@ -73,10 +73,10 @@ export const scene1 = storyScene(timing, {
       zone: "hall",
       note: "Kid steps forward staring longingly at the jars, raising his wooden spoon as the bee watches.",
       stage: (t) => {
-        const w = moveBetween(at(H, 0, 0, 1.3), at(H, 0, 0, 0.5), t, 0, 1.1, { yaw: Math.PI });
+        const w = moveBetween(at(H, 0, 0, 1.3), at(H, 0, 0, 0.5), t, 0, 1.1);
         return (
           <>
-            <Kid position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "reach"} animDistance={w.animDistance} face="smile" time={t}>
+            <Kid position={w.position} rotationY={Math.PI} animation={w.moving ? "walk" : "reach"} animDistance={w.animDistance} face="smile" time={t}>
               <WoodenSpoon position={[0, 0, 0.24]} scale={1.1} />
             </Kid>
             <BeeMob position={at(H, 0.85, 1.45, 0.9)} rotationY={-0.9} scale={1.05} time={t} />
@@ -94,7 +94,7 @@ export const scene1 = storyScene(timing, {
         return (
           <>
             <Kid position={at(H, -1.4, 0, 0.8)} rotationY={0.7} animation="idle" blendTo="lookAround" blend={ease(ramp(t, 0.2, 0.9))} face="frown" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-            <Mayor position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "idle"} animDistance={w.animDistance} face="calm" time={t} />
+            <Mayor position={w.position} rotationY={Math.PI} animation={w.moving ? "walk" : "idle"} animDistance={w.animDistance} face="calm" time={t} />
           </>
         );
       },
