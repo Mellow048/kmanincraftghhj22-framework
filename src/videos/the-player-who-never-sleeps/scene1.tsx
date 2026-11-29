@@ -22,7 +22,7 @@ export const scene1 = storyScene(timing, {
   title: "200 Days Awake, Phantoms & Little Brother Truth",
   shots: [
     {
-      cue: "1.never",
+      cue: "      cue: "1.never",
       ...cam.front({ actor: at(C, 0, 0, 3.2), dist: 2.8, to: 2.25, fov: 44, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
       zone: "cabin",
       look: "lantern-night",
@@ -41,7 +41,7 @@ export const scene1 = storyScene(timing, {
       ),
     },
     {
-      cue: "1.vamp",
+      cue: "      cue: "1.vamp",
       ...cam.twoShot({ a: at(C, -1.4, 0, 4.2), b: at(C, 1.4, 0, 4.2), dist: 5.2, to: 4.42, height: 1.5, fov: 44 }),
       zone: "cabin",
       look: "lantern-night",
@@ -60,7 +60,7 @@ export const scene1 = storyScene(timing, {
       ),
     },
     {
-      cue: "1.open",
+      cue: "      cue: "1.open",
       ...cam.front({ actor: at(C, 0, 0, 3.2), dist: 3.4, to: 2.75, fov: 42, screenOffset: [0, 0.06] , ease: "inOutSine"}),
       zone: "cabin",
       look: "lantern-night",
@@ -73,7 +73,7 @@ export const scene1 = storyScene(timing, {
       },
     },
     {
-      cue: "2.three",
+      cue: "      cue: "2.three",
       ...cam.heroLow({ on: at(C, 0, 3.2, 2.5), dist: 7.2, yaw: -16, fov: 46 }),
       zone: "cabin",
       look: "overworld-night",
@@ -92,13 +92,13 @@ export const scene1 = storyScene(timing, {
       },
     },
     {
-      cue: "2.sky",
+      cue: "      cue: "2.sky",
       ...cam.sweep({ on: at(C, 0, 2.8, 2.8), dist: 6.2, distTo: 5.33, fromYaw: -20, toYaw: 20, pitch: 10, fov: 44 , ease: "inOutCubic"}),
       zone: "cabin",
       look: "overworld-night",
       impacts: [{ at: 0.28, amp: 0.06, dur: 0.3 }],
       shake: 0.022,
-      note: "Phantoms swoop down out of the midnight sky straight toward the cabin porch.",
+      note: "Phantoms swoop down out of the midnight sky straight toward the cabin porch. Framed from behind on purpose (OTS/POV).",
       stage: (t) => {
         const d = ease(ramp(t, 0, 1.35));
         return (
@@ -112,7 +112,7 @@ export const scene1 = storyScene(timing, {
       },
     },
     {
-      cue: "2.fight",
+      cue: "      cue: "2.fight",
       ...cam.front({ actor: at(C, 0, 0, 3.4), dist: 2.8, to: 2.25, fov: 42, screenOffset: [0, 0.06] , ease: "linear"}),
       zone: "cabin",
       look: "overworld-night",
@@ -130,7 +130,7 @@ export const scene1 = storyScene(timing, {
       ),
     },
     {
-      cue: "2.roof",
+      cue: "      cue: "2.roof",
       ...cam.sweep({ on: at(C, 0, 1.6, 2.8), dist: 6.0, distTo: 5.16, fromYaw: 20, toYaw: -20, pitch: -4, fov: 44 , ease: "inOutSine"}),
       zone: "cabin",
       look: "overworld-night",
@@ -142,7 +142,7 @@ export const scene1 = storyScene(timing, {
       ),
     },
     {
-      cue: "3.not",
+      cue: "      cue: "3.not",
       ...cam.front({ actor: at(C, 0, 0, 3.2), dist: 3.4, to: 2.75, fov: 40, screenOffset: [0, 0.06] , ease: "outCubic"}),
       zone: "cabin",
       look: "lantern-night",
@@ -152,7 +152,7 @@ export const scene1 = storyScene(timing, {
       ),
     },
     {
-      cue: "3.bro",
+      cue: "      cue: "3.bro",
       ...cam.twoShot({ a: at(C, -0.8, 0, 3.2), b: at(C, 0.8, 0, 3.2), dist: 4.8, to: 4.08, height: 1.4, fov: 42 }),
       zone: "cabin",
       look: "lantern-night",
@@ -165,7 +165,7 @@ export const scene1 = storyScene(timing, {
       ),
     },
     {
-      cue: "3.irl",
+      cue: "      cue: "3.irl",
       ...cam.front({ actor: at(I, 0, 0.4, -2.8), dist: 2.8, to: 2.25, fov: 42, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
       zone: "irl",
       look: "warm-room",
@@ -175,7 +175,7 @@ export const scene1 = storyScene(timing, {
       ),
     },
     {
-      cue: "3.awake",
+      cue: "      cue: "3.awake",
       ...cam.front({ actor: at(C, 0, 0, 3.2), dist: 3.4, to: 2.75, fov: 42, screenOffset: [0, 0.06] , ease: "inOutSine"}),
       zone: "cabin",
       look: "overworld-night",
@@ -190,7 +190,7 @@ export const scene1 = storyScene(timing, {
       ),
     },
     {
-      cue: "3.safe",
+      cue: "      cue: "3.safe",
       ...cam.front({ actor: at(I, 0, 0.4, -2.8), dist: 2.8, to: 2.25, fov: 42, screenOffset: [0, 0.06] , ease: "linear"}),
       zone: "irl",
       look: "warm-room",

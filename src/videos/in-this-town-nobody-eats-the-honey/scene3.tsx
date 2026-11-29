@@ -22,7 +22,7 @@ export const scene3 = storyScene(timing, {
   title: "The Bucket Fail, Swarm Chase & Poppy Truce",
   shots: [
     {
-      cue: "3.try",
+      cue: "      cue: "3.try",
       ...cam.front({ actor: at(V, -4.8, 0, -0.8), dist: 2.8, to: 2.25, fov: 42, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
       zone: "village",
       note: "Kid sneaks up to the unsmoked bee hive wearing an upside-down iron bucket on his head.",
@@ -30,7 +30,7 @@ export const scene3 = storyScene(timing, {
         <Kid
           position={at(V, -4.8, 0, -0.8)}
           rotationY={0.2}
-          animation="creep"
+          animation="creep" animDistance={0.7}
           face="grin"
           time={t}
           head={<Block position={[0, 0.16, 0]} size={[0.56, 0.44, 0.56]} color="#9ea8b4" />}
@@ -40,10 +40,10 @@ export const scene3 = storyScene(timing, {
       ),
     },
     {
-      cue: "3.reach",
+      cue: "      cue: "3.reach",
       ...cam.sweep({ on: at(V, -4.8, 1.4, -1.6), dist: 4.6, distTo: 3.96, fromYaw: -20, toYaw: 20, pitch: 10, fov: 42 , ease: "inOutCubic"}),
       zone: "village",
-      note: "With zero campfire smoke, Kid reaches his wooden spoon straight into the wooden hive slot.",
+      note: "With zero campfire smoke, Kid reaches his wooden spoon straight into the wooden hive slot. Framed from behind on purpose (OTS/POV).",
       stage: (t) => (
         <Kid
           position={at(V, -4.8, 0, -1.1)}
@@ -58,7 +58,7 @@ export const scene3 = storyScene(timing, {
       ),
     },
     {
-      cue: "3.swarm",
+      cue: "      cue: "3.swarm",
       ...cam.heroLow({ on: at(V, -4.8, 1.8, -1.5), dist: 5.4, yaw: 18, fov: 44 }),
       zone: "village",
       impacts: [{ at: 0.28, amp: 0.06, dur: 0.3 }],
@@ -84,7 +84,7 @@ export const scene3 = storyScene(timing, {
       },
     },
     {
-      cue: "3.chase",
+      cue: "      cue: "3.chase",
       ...cam.track({
         from: at(V, -4.5, 0, 1.2),
         to: at(V, 3.8, 0, 2.8),
@@ -100,7 +100,7 @@ export const scene3 = storyScene(timing, {
         const w = moveBetween(at(V, -4.5, 0, 1.2), at(V, 3.8, 0, 2.8), t, 0, 1.5);
         return (
           <>
-            <Kid position={w.position} rotationY={w.rotationY} animation="run" animDistance={w.animDistance} face="scared" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <Kid position={w.position} rotationY={w.rotationY} animation={w.moving ? "run" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w.animDistance} face="scared" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
             {[1, 2, 3, 4, 5].map((n) => (
               <BeeMob
                 key={n}
@@ -116,7 +116,7 @@ export const scene3 = storyScene(timing, {
       },
     },
     {
-      cue: "3.well",
+      cue: "      cue: "3.well",
       ...cam.sweep({ on: at(V, 5.6, 1.2, 3.2), dist: 5.6, distTo: 4.82, fromYaw: -22, toYaw: 20, pitch: 16, fov: 44 , ease: "inOutSine"}),
       zone: "village",
       impacts: [{ at: 0.28, amp: 0.06, dur: 0.3 }],
@@ -140,7 +140,7 @@ export const scene3 = storyScene(timing, {
       },
     },
     {
-      cue: "3.truce",
+      cue: "      cue: "3.truce",
       ...cam.front({ actor: at(V, 5.6, 0, 3.2), dist: 3.4, to: 2.75, fov: 42, screenOffset: [0, 0.06] , ease: "inOutSine"}),
       zone: "village",
       note: "Peeking out of the well, Kid pulls Dad's bright red poppy from his pocket and holds it up.",
@@ -156,7 +156,7 @@ export const scene3 = storyScene(timing, {
       ),
     },
     {
-      cue: "3.soft",
+      cue: "      cue: "3.soft",
       ...cam.sweep({ on: at(V, 5.6, 1.5, 3.2), dist: 4.8, distTo: 4.13, fromYaw: 20, toYaw: -20, pitch: 3, fov: 42 , ease: "linear"}),
       zone: "village",
       note: "Every bee's red eyes soften back to calm dark eyes as they drift gently toward the red poppy.",
@@ -178,7 +178,7 @@ export const scene3 = storyScene(timing, {
       ),
     },
     {
-      cue: "3.mine",
+      cue: "      cue: "3.mine",
       ...cam.front({ actor: at(V, 4.2, 0, 4.2), dist: 2.8, to: 2.25, fov: 40, screenOffset: [0, 0.06] , ease: "linear"}),
       zone: "village",
       note: "One friendly little bee stays behind, hovering happily right beside Kid's shoulder.",

@@ -23,7 +23,7 @@ export const scene5 = storyScene(timing, {
   title: "Sam's Truth & Crossing Together",
   shots: [
     {
-      cue: "6.run",
+      cue: "      cue: "6.run",
       ...cam.track({ from: at(V, 0, 0, -11.0), to: at(V, 0, 0, -4.5), sideDist: 5.2, lead: 1.0, height: 1.6, fov: 44 }),
       zone: "village",
       look: "overworld-golden",
@@ -32,14 +32,14 @@ export const scene5 = storyScene(timing, {
       stage: (t) => {
         const w = moveBetween(at(V, 0, 0, -11.0), at(V, 0, 0, -4.5), t, 0, 1.35);
         return (
-          <Teller position={w.position} rotationY={w.rotationY} animation="run" animDistance={w.animDistance} face="brave" time={t} headYaw={Math.sin(t * 2.0) * 0.14}>
+          <Teller position={w.position} rotationY={w.rotationY} animation={w.moving ? "run" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w.animDistance} face="brave" time={t} headYaw={Math.sin(t * 2.0) * 0.14}>
             <FounderCrest position={[0, 0.02, 0.24]} scale={1.1} />
           </Teller>
         );
       },
     },
     {
-      cue: "6.sam",
+      cue: "      cue: "6.sam",
       ...cam.twoShot({ a: at(V, -0.9, 0, -4.2), b: at(V, 1.0, 0, -4.2), dist: 4.8, to: 4.08, height: 1.5, fov: 42 }),
       zone: "village",
       look: "overworld-golden",
@@ -54,7 +54,7 @@ export const scene5 = storyScene(timing, {
       ),
     },
     {
-      cue: "6.list",
+      cue: "      cue: "6.list",
       ...cam.front({ actor: at(V, 1.0, 0, -4.2), dist: 3.4, to: 2.75, fov: 40, screenOffset: [0, 0.06] , ease: "inOutSine"}),
       zone: "village",
       look: "overworld-golden",
@@ -72,7 +72,7 @@ export const scene5 = storyScene(timing, {
       stage: (t) => <Sam position={at(V, 1.0, 0, -4.2)} rotationY={0} animation="idle" blendTo="lookAround" blend={ease(ramp(t, 0.2, 0.9))} face="worried" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />,
     },
     {
-      cue: "6.scared",
+      cue: "      cue: "6.scared",
       ...cam.twoShot({ a: at(V, -0.7, 0, -4.2), b: at(V, 0.7, 0, -4.2), dist: 4.6, to: 3.91, height: 1.4, fov: 42 }),
       zone: "village",
       look: "overworld-golden",
@@ -86,7 +86,7 @@ export const scene5 = storyScene(timing, {
       ),
     },
     {
-      cue: "6.tell",
+      cue: "      cue: "6.tell",
       ...cam.twoShot({ a: at(V, -1.1, 0, 1.5), b: at(V, 1.1, 0, 1.5), dist: 5.2, to: 4.42, height: 1.5, fov: 44 }),
       zone: "village",
       look: "overworld-golden",
@@ -103,7 +103,7 @@ export const scene5 = storyScene(timing, {
       ),
     },
     {
-      cue: "6.bridge2",
+      cue: "      cue: "6.bridge2",
       ...cam.streetOverview({ from: at(B, 0, 0, 11.5), to: at(B, 0, 0, 6.2), on: at(B, 0, 1.2, 0), height: 4.8, fov: 46 }),
       zone: "bridge",
       look: "overworld-day",
@@ -119,7 +119,7 @@ export const scene5 = storyScene(timing, {
       ),
     },
     {
-      cue: "6.first",
+      cue: "      cue: "6.first",
       ...cam.track({ from: at(B, -4.8, 0.25, -0.5), to: at(B, 0.2, 0.25, -0.5), sideDist: 5.2, lead: 1.0, height: 1.7, fov: 44 }),
       zone: "bridge",
       look: "overworld-day",
@@ -130,7 +130,7 @@ export const scene5 = storyScene(timing, {
       },
     },
     {
-      cue: "6.sam2",
+      cue: "      cue: "6.sam2",
       ...cam.twoShot({ a: at(B, 0.5, 0.25, -0.6), b: at(B, 0.5, 0.25, 0.6), facing: Math.PI / 2, dist: 5.0, to: 4.25, height: 1.5, fov: 42 }),
       zone: "bridge",
       look: "overworld-day",
@@ -147,7 +147,7 @@ export const scene5 = storyScene(timing, {
       },
     },
     {
-      cue: "6.crowd",
+      cue: "      cue: "6.crowd",
       ...cam.sweep({ on: at(B, 0.5, 1.2, 0), dist: 7.2, distTo: 6.19, fromYaw: -22, toYaw: 20, pitch: 14, fov: 46 , ease: "inOutSine"}),
       zone: "bridge",
       look: "overworld-day",
@@ -165,7 +165,7 @@ export const scene5 = storyScene(timing, {
       },
     },
     {
-      cue: "6.old2",
+      cue: "      cue: "6.old2",
       ...cam.front({ actor: at(B, 1.4, 0.25, 0), dist: 2.8, to: 2.25, fov: 42, screenOffset: [0, 0.06] , ease: "linear"}),
       zone: "bridge",
       look: "overworld-day",
@@ -176,7 +176,7 @@ export const scene5 = storyScene(timing, {
       },
     },
     {
-      cue: "6.free",
+      cue: "      cue: "6.free",
       ...cam.twoShot({ a: at(V, -0.9, 0, -1.2), b: at(V, 0.9, 0, -1.2), dist: 5.0, to: 4.25, height: 1.5, fov: 44 }),
       zone: "village",
       look: "overworld-day",
@@ -193,7 +193,7 @@ export const scene5 = storyScene(timing, {
       },
     },
     {
-      cue: "6.sub",
+      cue: "      cue: "6.sub",
       ...cam.front({ actor: at(V, 0, 0, -1.2), dist: 3.4, to: 2.75, fov: 44, screenOffset: [0, 0.06] , ease: "outCubic"}),
       zone: "village",
       look: "overworld-day",

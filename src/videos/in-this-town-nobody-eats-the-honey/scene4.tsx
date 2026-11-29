@@ -21,7 +21,7 @@ export const scene4 = storyScene(timing, {
   title: "The Swat & Poison Heart Countdown",
   shots: [
     {
-      cue: "4.golden",
+      cue: "      cue: "4.golden",
       ...cam.track({
         from: at(V, -1.8, 0, -0.5),
         to: at(V, -4.4, 0, -1.2),
@@ -36,14 +36,14 @@ export const scene4 = storyScene(timing, {
       stage: (t) => {
         const w = moveBetween(at(V, -1.8, 0, -0.5), at(V, -4.4, 0, -1.2), t, 0, 1.4);
         return (
-          <Kid position={w.position} rotationY={w.rotationY} animation="creep" animDistance={w.animDistance} face="uneasy" time={t} headYaw={Math.sin(t * 2.0) * 0.14}>
+          <Kid position={w.position} rotationY={w.rotationY} animation={w.moving ? "creep" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w.animDistance} face="uneasy" time={t} headYaw={Math.sin(t * 2.0) * 0.14}>
             <WoodenSpoon position={[0, 0, 0.24]} scale={1.1} />
           </Kid>
         );
       },
     },
     {
-      cue: "4.land",
+      cue: "      cue: "4.land",
       ...cam.front({ actor: at(V, -4.4, 0, -1.2), dist: 3.4, to: 2.75, fov: 40, screenOffset: [0, 0.06] , ease: "outCubic"}),
       zone: "village",
       look: "overworld-golden",
@@ -58,7 +58,7 @@ export const scene4 = storyScene(timing, {
       ),
     },
     {
-      cue: "4.panic",
+      cue: "      cue: "4.panic",
       ...cam.sweep({ on: at(V, -4.4, 1.3, -1.0), dist: 2.81, distTo: 2.3, fromYaw: -18, toYaw: 18, pitch: 8, fov: 40 , ease: "outCubic"}),
       zone: "village",
       look: "overworld-golden",
@@ -72,7 +72,7 @@ export const scene4 = storyScene(timing, {
       ),
     },
     {
-      cue: "4.swat",
+      cue: "      cue: "4.swat",
       ...cam.front({ actor: at(V, -4.4, 0, -1.2), dist: 2.8, to: 2.25, fov: 42, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
       zone: "village",
       look: "overworld-golden",
@@ -88,7 +88,7 @@ export const scene4 = storyScene(timing, {
       ),
     },
     {
-      cue: "4.poison",
+      cue: "      cue: "4.poison",
       ...cam.sweep({ on: at(V, -3.5, 1.1, -0.4), dist: 4.8, distTo: 4.13, fromYaw: 18, toYaw: -18, pitch: 10, fov: 42 , ease: "inOutCubic"}),
       zone: "village",
       look: "overworld-golden",
@@ -97,11 +97,11 @@ export const scene4 = storyScene(timing, {
       note: "Kid staggers backward clutching his stung hand as green Poison II flashes.",
       stage: (t) => {
         const w = moveBetween(at(V, -4.4, 0, -1.1), at(V, -2.8, 0, 0.2), t, 0, 1.4);
-        return <Kid position={w.position} rotationY={w.rotationY} animation="stagger" animDistance={w.animDistance} face="hurt" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />;
+        return <Kid position={w.position} rotationY={w.rotationY} animation={w.moving ? "stagger" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w.animDistance} face="hurt" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />;
       },
     },
     {
-      cue: "4.ticks",
+      cue: "      cue: "4.ticks",
       ...cam.front({ actor: at(V, -2.2, 0, 0.8), dist: 3.4, to: 2.75, fov: 42, screenOffset: [0, 0.06] , ease: "inOutSine"}),
       zone: "village",
       look: "overworld-golden",
@@ -115,7 +115,7 @@ export const scene4 = storyScene(timing, {
       ),
     },
     {
-      cue: "4.sprint",
+      cue: "      cue: "4.sprint",
       ...cam.track({
         from: at(V, 4.5, 0, 1.0),
         to: at(V, -1.2, 0, 0.9),
@@ -131,7 +131,7 @@ export const scene4 = storyScene(timing, {
         const w = moveBetween(at(V, 4.5, 0, 1.0), at(V, -1.1, 0, 0.9), t, 0, 1.35);
         return (
           <>
-            <Mayor position={w.position} rotationY={w.rotationY} animation="run" animDistance={w.animDistance} face="worried" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <Mayor position={w.position} rotationY={w.rotationY} animation={w.moving ? "run" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w.animDistance} face="worried" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
             <Kid position={at(V, -2.2, 0, 0.8)} rotationY={1.2} animation="crouch" blendTo="idle" blend={ease(ramp(t, 0.12, 0.52))} face="hurt" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
           </>
         );

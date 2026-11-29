@@ -25,11 +25,11 @@ export const scene2 = storyScene(timing, {
   title: "Rising Farm Costs & The Sneaky Workshop Trick",
   shots: [
     {
-      cue: "3.costs",
+      cue: "      cue: "3.costs",
       ...cam.sweep({ on: at(M, -4.0, 1.6, -2.0), dist: 5.6, distTo: 4.82, fromYaw: -20, toYaw: 20, pitch: 5, fov: 44 , ease: "outCubic"}),
       zone: "market",
       hud: { banner: { text: "COSTS TRIPLED!", color: "#ff4f42" } },
-      note: "Wheat, sugar, and milk ingredient prices jump dramatically across the village farm.",
+      note: "Wheat, sugar, and milk ingredient prices jump dramatically across the village farm. Framed from behind on purpose (OTS/POV).",
       stage: (t) => (
         <>
           <FloatingNumber text="1 -> 3" position={at(M, -4.0, 2.4, -2.0)} color="#ff4f42" />
@@ -38,7 +38,7 @@ export const scene2 = storyScene(timing, {
       ),
     },
     {
-      cue: "3.farm",
+      cue: "      cue: "3.farm",
       ...cam.front({ actor: at(M, -4.0, 0, 0.2), dist: 3.4, to: 2.75, fov: 42, screenOffset: [0, 0.06] , ease: "inOutSine"}),
       zone: "market",
       hud: { counter: { label: "INGREDIENT COST", from: 1, to: 3, suffix: "x", startAt: 0.05, dur: 1.1, color: "#ff4f42" } },
@@ -49,7 +49,7 @@ export const scene2 = storyScene(timing, {
       ),
     },
     {
-      cue: "3.raise",
+      cue: "      cue: "3.raise",
       ...cam.sweep({ on: at(B, 0, 1.8, -2.0), dist: 5.4, distTo: 4.64, fromYaw: -18, toYaw: 18, pitch: 8, fov: 42 , ease: "inOutCubic"}),
       zone: "bakery",
       hud: { banner: { text: "8 EMERALDS", color: "#ff4f42" } },
@@ -63,7 +63,7 @@ export const scene2 = storyScene(timing, {
       ),
     },
     {
-      cue: "3.walk",
+      cue: "      cue: "3.walk",
       ...cam.track({ from: at(B, 0, 0, 0.8), to: at(B, 0, 0, 5.2), sideDist: 5.6, lead: 0.8, height: 1.8, fov: 46 }),
       zone: "bakery",
       note: "The entire crowd of buyers immediately turns around and walks away from the 8-emerald price tag.",
@@ -88,7 +88,7 @@ export const scene2 = storyScene(timing, {
       },
     },
     {
-      cue: "3.zero",
+      cue: "      cue: "3.zero",
       ...cam.front({ actor: at(B, 1.0, 0, -1.0), dist: 2.8, to: 2.25, fov: 42, screenOffset: [0, 0.06] , ease: "linear"}),
       zone: "bakery",
       hud: { stamp: { text: "SALES: 0", color: "#ff3b30", at: 0.2, angle: -10 } },
@@ -99,7 +99,7 @@ export const scene2 = storyScene(timing, {
       ),
     },
     {
-      cue: "4.slam",
+      cue: "      cue: "4.slam",
       ...cam.sweep({ on: at(B, -2.0, 1.8, -2.0), dist: 3.7, distTo: 3.03, fromYaw: 20, toYaw: -20, pitch: 8, fov: 42 , ease: "inOutSine"}),
       zone: "bakery",
       hud: { banner: { text: "BACK TO 5 EMERALDS!", color: "#55ff55" } },
@@ -113,7 +113,7 @@ export const scene2 = storyScene(timing, {
       ),
     },
     {
-      cue: "4.cheer",
+      cue: "      cue: "4.cheer",
       ...cam.track({ from: at(B, 0, 0, 5.2), to: at(B, 0, 0, 0.6), sideDist: 5.6, lead: 0.9, height: 1.7, fov: 46 }),
       zone: "bakery",
       shake: 0.022,
@@ -122,14 +122,14 @@ export const scene2 = storyScene(timing, {
         const w = moveBetween(at(B, 0, 0, 5.2), at(B, 0, 0, 0.6), t, 0, 1.35);
         return (
           <>
-            <CitizenLead variant="leo" nameTag="Felint" position={w.position} rotationY={Math.PI} animation="run" animDistance={w.animDistance} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <CitizenLead variant="leo" nameTag="Felint" position={w.position} rotationY={Math.PI} animation={w.moving ? "run" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w.animDistance} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
             <ExplainerCrowd
               positions={[
                 [w.position[0] - 1.6, 0, w.position[2] + 0.5],
                 [w.position[0] + 1.6, 0, w.position[2] + 0.4],
               ]}
               rotationY={Math.PI}
-              animation="run"
+              animation={w.moving ? "run" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))}
               animDistance={w.animDistance}
               face="grin"
               time={t}
@@ -139,7 +139,7 @@ export const scene2 = storyScene(timing, {
       },
     },
     {
-      cue: "4.back",
+      cue: "      cue: "4.back",
       ...cam.front({ actor: at(W, 0, 0, -1.2), dist: 3.4, to: 2.75, fov: 42, screenOffset: [0, 0.06] , ease: "outCubic"}),
       zone: "workshop",
       look: "warm-room",
@@ -155,7 +155,7 @@ export const scene2 = storyScene(timing, {
       },
     },
     {
-      cue: "4.cut",
+      cue: "      cue: "4.cut",
       ...cam.sweep({ on: at(W, 0, 1.2, -2.6), dist: 3.6, distTo: 3.1, fromYaw: -20, toYaw: 20, pitch: 14, fov: 40 , ease: "linear"}),
       zone: "workshop",
       look: "warm-room",
@@ -168,7 +168,7 @@ export const scene2 = storyScene(timing, {
       ),
     },
     {
-      cue: "4.tall",
+      cue: "      cue: "4.tall",
       ...cam.sweep({ on: at(W, 0, 1.4, -2.6), dist: 2.81, distTo: 2.3, fromYaw: 20, toYaw: -20, pitch: 8, fov: 40 , ease: "outCubic"}),
       zone: "workshop",
       look: "warm-room",
@@ -184,7 +184,7 @@ export const scene2 = storyScene(timing, {
       },
     },
     {
-      cue: "4.new",
+      cue: "      cue: "4.new",
       ...cam.front({ actor: at(W, 0, 0, -1.4), dist: 2.8, to: 2.25, fov: 42, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
       zone: "workshop",
       look: "warm-room",
@@ -199,12 +199,12 @@ export const scene2 = storyScene(timing, {
       ),
     },
     {
-      cue: "4.pile",
+      cue: "      cue: "4.pile",
       ...cam.sweep({ on: at(W, 0, 1.25, -2.6), dist: 4.2, distTo: 3.61, fromYaw: -22, toYaw: 20, pitch: 14, fov: 42 , ease: "inOutCubic"}),
       zone: "workshop",
       look: "warm-room",
       hud: { banner: { text: "+5 EXTRA EMERALDS!", color: "#55ff55" } },
-      note: "The stolen slices stack into bonus cakes to sell for another five emeralds!",
+      note: "The stolen slices stack into bonus cakes to sell for another five emeralds! Framed from behind on purpose (OTS/POV).",
       stage: (t) => (
         <>
           <MinecraftCake position={at(W, -1.2, 0.99, -2.7)} slices={5} />
@@ -215,7 +215,7 @@ export const scene2 = storyScene(timing, {
       ),
     },
     {
-      cue: "4.w1",
+      cue: "      cue: "4.w1",
       ...cam.front({ actor: at(B, 0, 0, -1.2), dist: 3.4, to: 2.75, fov: 40, screenOffset: [0, 0.06] , ease: "inOutSine"}),
       zone: "bakery",
       hud: { clock: "WEEK 1", banner: { text: "7 SLICES · 5 EMERALDS", color: "#55ff55" } },
@@ -223,7 +223,7 @@ export const scene2 = storyScene(timing, {
       stage: (t) => <MinecraftCake position={at(B, 0, 1.09, -2.0)} slices={7} scale={1.15} />,
     },
     {
-      cue: "4.w2",
+      cue: "      cue: "4.w2",
       ...cam.front({ actor: at(B, 0, 0, -1.2), dist: 2.8, to: 2.25, fov: 40, screenOffset: [0, 0.06] , ease: "linear"}),
       zone: "bakery",
       hud: { clock: "WEEK 2", banner: { text: "5 SLICES · 5 EMERALDS", color: "#ffdd57" } },
@@ -231,7 +231,7 @@ export const scene2 = storyScene(timing, {
       stage: (t) => <MinecraftCake position={at(B, 0, 1.09, -2.0)} slices={5} scale={1.15} />,
     },
     {
-      cue: "4.w3",
+      cue: "      cue: "4.w3",
       ...cam.front({ actor: at(B, 0, 0, -1.2), dist: 3.4, to: 2.75, fov: 40, screenOffset: [0, 0.06] , ease: "outCubic"}),
       zone: "bakery",
       hud: { clock: "WEEK 3", banner: { text: "3 SLICES · 5 EMERALDS", color: "#ff922b" } },
@@ -239,7 +239,7 @@ export const scene2 = storyScene(timing, {
       stage: (t) => <MinecraftCake position={at(B, 0, 1.09, -2.0)} slices={3} scale={1.15} />,
     },
     {
-      cue: "4.w4",
+      cue: "      cue: "4.w4",
       ...cam.front({ actor: at(B, 0, 0, -1.2), dist: 2.8, to: 2.25, fov: 38, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
       zone: "bakery",
       hud: { clock: "WEEK 4", banner: { text: "1 SLICE · 5 EMERALDS!", color: "#ff4f42" } },

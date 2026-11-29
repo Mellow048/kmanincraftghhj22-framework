@@ -21,7 +21,7 @@ export const scene1 = storyScene(timing, {
   title: "400 Named Honey Jars Hook",
   shots: [
     {
-      cue: "1.town",
+      cue: "      cue: "1.town",
       ...cam.front({ actor: at(H, 0, 0, 0.8), dist: 2.8, to: 2.25, fov: 44, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
       zone: "hall",
       note: "Bright Frame-1 hook: Kid faces lens holding his wooden spoon up while a fuzzy bee hovers between him and 400 glowing honey jars.",
@@ -38,7 +38,7 @@ export const scene1 = storyScene(timing, {
       },
     },
     {
-      cue: "1.names",
+      cue: "      cue: "1.names",
       ...cam.truck({ on: at(H, -2.0, 2.0, -2.0), by: [4.0, 0, 0], dist: 4.2, yaw: 0, pitch: 4, fov: 42 }),
       zone: "hall",
       hud: { counter: { label: "HONEY JARS", from: 1, to: 400, startAt: 0.05, dur: 1.2, color: "#ffdd57" } },
@@ -48,7 +48,7 @@ export const scene1 = storyScene(timing, {
       ),
     },
     {
-      cue: "1.tag",
+      cue: "      cue: "1.tag",
       ...cam.sweep({ on: at(H, 0, 2.2, -2.0), dist: 3.6, distTo: 3.1, fromYaw: -20, toYaw: 20, pitch: 6, fov: 40 , ease: "inOutCubic"}),
       zone: "hall",
       hud: { banner: { text: "EVERY JAR HAS A NAME", color: "#ffdd57" } },
@@ -58,7 +58,7 @@ export const scene1 = storyScene(timing, {
       ),
     },
     {
-      cue: "1.first",
+      cue: "      cue: "1.first",
       ...cam.sweep({ on: at(H, 0, 3.2, -2.0), dist: 3.2, distTo: 2.75, fromYaw: 18, toYaw: -18, pitch: 4, fov: 38 , ease: "inOutSine"}),
       zone: "hall",
       hud: { banner: { text: "FIRST", color: "#f5c63b", sub: "OLDEST JAR ON THE WALL" } },
@@ -68,7 +68,7 @@ export const scene1 = storyScene(timing, {
       ),
     },
     {
-      cue: "1.want",
+      cue: "      cue: "1.want",
       ...cam.front({ actor: at(H, 0, 0, 0.7), dist: 3.4, to: 2.75, fov: 40, screenOffset: [0, 0.06] , ease: "inOutSine"}),
       zone: "hall",
       note: "Kid steps forward staring longingly at the jars, raising his wooden spoon as the bee watches.",
@@ -76,7 +76,7 @@ export const scene1 = storyScene(timing, {
         const w = moveBetween(at(H, 0, 0, 1.3), at(H, 0, 0, 0.5), t, 0, 1.1);
         return (
           <>
-            <Kid position={w.position} rotationY={0} animation={w.moving ? "walk" : "reach"} animDistance={w.animDistance} face="smile" time={t}>
+            <Kid position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "reach"} animDistance={w.animDistance} face="smile" time={t}>
               <WoodenSpoon position={[0, 0, 0.24]} scale={1.1} />
             </Kid>
             <BeeMob position={at(H, 0.85, 1.45, 0.9)} rotationY={-0.9} scale={1.05} time={t} />
@@ -85,7 +85,7 @@ export const scene1 = storyScene(timing, {
       },
     },
     {
-      cue: "1.misread",
+      cue: "      cue: "1.misread",
       ...cam.twoShot({ a: at(H, -1.4, 0, 0.8), b: at(H, 1.3, 0, 0.8), dist: 5.2, to: 4.42, height: 1.5, fov: 44 }),
       zone: "hall",
       note: "The Mayor walks past checking the shelves while Kid squints suspiciously, assuming he's hoarding them to sell.",

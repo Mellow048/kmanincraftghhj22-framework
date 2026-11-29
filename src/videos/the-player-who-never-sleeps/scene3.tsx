@@ -21,7 +21,7 @@ export const scene3 = storyScene(timing, {
   title: "50 Beds Waiting, First Sleep in 200 Days & Story CTA",
   shots: [
     {
-      cue: "7.join",
+      cue: "      cue: "7.join",
       ...cam.track({ from: at(H, 0, 0, 6.2), to: at(H, 0, 0, 2.8), sideDist: 4.8, lead: 0.9, height: 1.6, fov: 44 }),
       zone: "hall",
       look: "warm-room",
@@ -35,7 +35,7 @@ export const scene3 = storyScene(timing, {
       },
     },
     {
-      cue: "7.wait",
+      cue: "      cue: "7.wait",
       ...cam.sweep({ on: at(H, 0, 1.4, -0.5), dist: 7.4, distTo: 6.36, fromYaw: -22, toYaw: 22, pitch: 14, fov: 46 , ease: "inOutCubic"}),
       zone: "hall",
       look: "warm-room",
@@ -57,7 +57,7 @@ export const scene3 = storyScene(timing, {
       ),
     },
     {
-      cue: "7.chat",
+      cue: "      cue: "7.chat",
       ...cam.front({ actor: at(H, 0, 0, 2.8), dist: 3.4, to: 2.75, fov: 40, screenOffset: [0, 0.06] , ease: "inOutSine"}),
       zone: "hall",
       look: "warm-room",
@@ -71,7 +71,7 @@ export const scene3 = storyScene(timing, {
       ),
     },
     {
-      cue: "7.all",
+      cue: "      cue: "7.all",
       ...cam.streetOverview({ from: at(H, 0, 0, 9.5), to: at(H, 0, 0, 4.8), on: at(H, 0, 0.9, -0.5), height: 5.0, fov: 46 }),
       zone: "hall",
       look: "lantern-night",
@@ -93,7 +93,7 @@ export const scene3 = storyScene(timing, {
       ),
     },
     {
-      cue: "7.sleep",
+      cue: "      cue: "7.sleep",
       ...cam.sweep({ on: at(H, 0, 0.9, 1.2), dist: 2.66, distTo: 2.18, fromYaw: -18, toYaw: 18, pitch: 18, fov: 40 , ease: "inOutSine"}),
       zone: "hall",
       look: "lantern-night",
@@ -107,7 +107,7 @@ export const scene3 = storyScene(timing, {
       ),
     },
     {
-      cue: "7.dawn",
+      cue: "      cue: "7.dawn",
       ...cam.streetOverview({ from: at(C, 0, 0, 11.5), to: at(C, 0, 0, 6.2), on: at(C, 0, 2.0, 1.5), height: 4.8, fov: 46 }),
       zone: "cabin",
       look: "overworld-golden",
@@ -118,7 +118,7 @@ export const scene3 = storyScene(timing, {
       ),
     },
     {
-      cue: "7.hug",
+      cue: "      cue: "7.hug",
       ...cam.twoShot({ a: at(C, -0.7, 0, 3.2), b: at(C, 0.7, 0, 3.2), dist: 4.6, to: 3.91, height: 1.4, fov: 42 }),
       zone: "cabin",
       look: "overworld-golden",
@@ -135,8 +135,8 @@ export const scene3 = storyScene(timing, {
       },
     },
     {
-      cue: "7.sub",
-      ...cam.front({ actor: at(H, 0, 0, 2.8), dist: 2.8, to: 2.25, fov: 44, screenOffset: [0, 0.08] , ease: "linear"}),
+      cue: "      cue: "7.sub",
+      ...cam.front({ actor: at(H, 0, 0, 2.8), dist: 3.6, to: 3.0, fov: 44, screenOffset: [0, 0.08] , ease: "linear"}),
       zone: "hall",
       look: "overworld-day",
       hud: { subscribe: true },

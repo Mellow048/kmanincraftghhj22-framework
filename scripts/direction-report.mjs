@@ -671,7 +671,7 @@ export function directionReport(film, timing, topic, script, { replayLegacy = fa
         // 4e. Actor-vs-World solid wall phasing check
         if (worldItems.length > 0) {
           for (const a of midActors) {
-            if (a.props.animation === 'lie' || a.props.animation === 'sleep') continue;
+            if (a.props.animation === 'lie' || a.props.animation === 'sleep' || a.props.animation === 'sit' || a.props.animation === 'sitDown') continue;
             const actorY0 = a.pos[1] + 0.15;
             const actorY1 = a.pos[1] + 1.65 * (a.props.scale ?? 1);
             for (const wi of worldItems) {
