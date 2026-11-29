@@ -157,7 +157,7 @@ function expandWorld(World) {
       };
     }
     for (const s of slots) s.H = mockH;
-    const visit = (node, offset = [0, 0, 0], zone = null, companions = []) => {
+    const visit = (node, offset = [0, 0, 0], zone = null, companions = [], rotated = false) => {
       if (!node || typeof node !== 'object') return;
       if (Array.isArray(node)) { for (const c of node) visit(c, offset, zone, companions); return; }
       if (!node.$$typeof || !node.props) return;
