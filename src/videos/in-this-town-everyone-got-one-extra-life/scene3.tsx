@@ -80,9 +80,9 @@ export const scene3 = storyScene(timing, {
             >
               <TotemOfUndying position={[0, 0.04, 0.24]} scale={1.0} mode="gold" />
             </MrVex>
-            <Player who={1} scale={0.82} position={w1.position} rotationY={w1.rotationY} animation={w.moving ? "walk" : "talk"} animDistance={w1.animDistance} face="grin" time={t} />
-            <Player who={3} scale={0.82} position={w2.position} rotationY={w2.rotationY} animation={w.moving ? "walk" : "talk"} animDistance={w2.animDistance} face="smile" time={t + 0.2} />
-            <Player who={5} scale={0.82} position={w3.position} rotationY={w3.rotationY} animation={w.moving ? "walk" : "talk"} animDistance={w3.animDistance} face="grin" time={t + 0.35} />
+            <Player who={1} scale={0.82} position={w1.position} rotationY={w1.rotationY} animation={w1.moving ? "walk" : "talk"} animDistance={w1.animDistance} face="grin" time={t} />
+            <Player who={3} scale={0.82} position={w2.position} rotationY={w2.rotationY} animation={w2.moving ? "walk" : "talk"} animDistance={w2.animDistance} face="smile" time={t + 0.2} />
+            <Player who={5} scale={0.82} position={w3.position} rotationY={w3.rotationY} animation={w3.moving ? "walk" : "talk"} animDistance={w3.animDistance} face="grin" time={t + 0.35} />
           </>
         );
       },
