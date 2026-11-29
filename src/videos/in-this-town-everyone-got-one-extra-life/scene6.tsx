@@ -166,7 +166,7 @@ export const scene6 = storyScene(timing, {
     },
     {
       cue: "7.held",
-      ...cam.front({ actor: at(H, 0, 0, 2.1), dist: 4.4, to: 3.6, fov: 40, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
+      ...cam.push({ on: at(H, 0.35, 1.25, 1.4), dist: 3.2, to: 2.7, yaw: 150, pitch: 10, fov: 40 }),
       zone: "home",
       look: "overworld-sunset",
       note: "Golden Totem sparks bloom around Dad's hand right on 'popped' as Dad and Leo embrace.",

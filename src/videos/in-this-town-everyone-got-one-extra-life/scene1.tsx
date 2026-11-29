@@ -37,7 +37,7 @@ export const scene1 = storyScene(timing, {
         const s = ease(ramp(t, 0, 1.4));
         const lifeAt = wordAt("1.tower", "life");
         const lift = ease(ramp(t, Math.max(0.2, lifeAt - 0.15), lifeAt + 0.25));
-        const bg1 = moveBetween(at(V, -3.6, 0, -1.7), at(V, -1.2, 0, -1.7), t, 0, 1.8);
+        const bg1 = moveBetween(at(V, -1.6, 0, -1.7), at(V, -0.9, 0, -1.7), t, 0, 1.2);
         return (
           <>
             {[-1.15, 0, 1.15].map((kx, i) => (

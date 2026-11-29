@@ -121,7 +121,7 @@ export const scene2 = storyScene(timing, {
     },
     {
       cue: "3.dad",
-      ...cam.push({ on: at(H, -1.9, 1.2, 0.4), dist: 4.1, to: 3.4, yaw: 115, pitch: 11, fov: 44 }),
+      ...cam.push({ on: at(H, -1.9, 1.2, 0.4), dist: 2.85, to: 2.45, yaw: 115, pitch: 11, fov: 44 }),
       zone: "home",
       look: "warm-room",
       note: "Inside home, Dad walks down the wooden stairs right beside Leo, both glancing warmly at each other.",
