@@ -78,7 +78,7 @@ export const scene2 = storyScene(timing, {
                 [w.position[0] + 1.6, 0, w.position[2] + 0.5],
               ]}
               rotationY={0}
-              animation="walk"
+              animation={w.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))}
               animDistance={w.animDistance}
               face="frown"
               time={t}

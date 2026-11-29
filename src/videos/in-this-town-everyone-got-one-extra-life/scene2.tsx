@@ -224,7 +224,7 @@ export const scene2 = storyScene(timing, {
             <Dad
               position={w.position}
               rotationY={w.rotationY}
-              animation="walk"
+              animation={w.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))}
               animDistance={w.animDistance}
               lookAt={at(H, 0.55, 1.15, -1.0)}
               face="neutral"

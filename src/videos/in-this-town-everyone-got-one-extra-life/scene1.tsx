@@ -37,7 +37,7 @@ export const scene1 = storyScene(timing, {
         const s = ease(ramp(t, 0, 1.4));
         const lifeAt = wordAt("1.tower", "life");
         const lift = ease(ramp(t, Math.max(0.2, lifeAt - 0.15), lifeAt + 0.25));
-        const bg1 = moveBetween(at(V, -3.6, 0, -3.5), at(V, -1.2, 0, -3.5), t, 0, 1.8);
+        const bg1 = moveBetween(at(V, -3.6, 0, -2.4), at(V, -1.2, 0, -2.4), t, 0, 1.8);
         return (
           <>
             {[-1.15, 0, 1.15].map((kx, i) => (
@@ -148,7 +148,7 @@ export const scene1 = storyScene(timing, {
         const zeroAt = wordAt("1.zero", "zero");
         const w = moveBetween(at(V, 0, 0, 0.9), at(V, 0, 0, 2.2), t, 0, Math.max(0.5, zeroAt));
         const shrugK = ease(ramp(t, zeroAt - 0.1, zeroAt + 0.25));
-        const bg = moveBetween(at(V, -4.2, 0, -1.5), at(V, 2.2, 0, -1.5), t, 0, 2.0);
+        const bg = moveBetween(at(V, -1.8, 0, -1.5), at(V, 2.2, 0, -1.5), t, 0, 2.0);
         return (
           <>
             <Leo
@@ -167,7 +167,7 @@ export const scene1 = storyScene(timing, {
               scale={0.82}
               position={bg.position}
               rotationY={bg.rotationY}
-              animation="walk"
+              animation={bg.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))}
               animDistance={bg.animDistance}
               face="grin"
               time={t}
@@ -265,7 +265,7 @@ export const scene1 = storyScene(timing, {
               scale={0.95}
               position={[w.position[0], w.position[1] + hop(t, lavaAt, 0.6, 0.4), w.position[2]]}
               rotationY={w.rotationY}
-              animation="walk"
+              animation={w.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))}
               animDistance={w.animDistance}
               face="grin"
               lookAt={at(V, 4.0, 1.4, 17.0)}
