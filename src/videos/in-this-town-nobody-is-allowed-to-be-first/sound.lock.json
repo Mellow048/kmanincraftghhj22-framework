@@ -4,11 +4,11 @@
   "mix": "public/audio/in-this-town-nobody-is-allowed-to-be-first/mix.mp3",
   "seconds": 98.4667,
   "built_from": {
-    "timing.json": "3e74a67fb9f30036d7bc4b50b809d70b6685a055",
+    "timing.json": "305c150857bf2b04e53ae230ef8d61822c6c90fe",
     "sound.json": "36aaf7c937dcb2ef8c66e87310c3735dec44864e",
-    "narration.mp3": "d70750f2bd511d6350a87219679f4ea2d1dc7649"
+    "narration.mp3": "a8b05ce828afaedca6daa1a9843b54746a10f4d2"
   },
-  "mix_sha1": "42d1c71fcb42c28460007e28d2fb57d2586a081b",
+  "mix_sha1": "de37c6d32c57f6ce24f80e7a9517ab3d31edb888",
   "music_sections": [
     {
       "from": "1.door",
@@ -28,7 +28,7 @@
     {
       "from": "4.friend",
       "mood": "sad",
-      "at": 35.9
+      "at": 35.93
     },
     {
       "from": "5.dusk",
@@ -56,31 +56,29 @@
     "longestGapSeconds": 4.4,
     "longestGapAt": 55.0,
     "sfxBuried": 0,
-    "voiceOverRestMedianDb": 12.0,
-    "voiceOverRestWorstDb": 3.4,
+    "voiceOverRestMedianDb": 12.1,
+    "voiceOverRestWorstDb": 3.6,
     "voiceOverRestWorst": [
       {
-        "db": 3.4,
+        "db": 3.6,
         "t": 7.0,
         "cue": "1.what",
         "sounding": []
       },
       {
-        "db": 5.0,
-        "t": 96.2,
-        "cue": "6.free",
-        "sounding": [
-          "ding"
-        ]
-      },
-      {
-        "db": 5.0,
+        "db": 4.6,
         "t": 35.3,
         "cue": "3.laugh",
         "sounding": [
           "chime",
           "whoosh"
         ]
+      },
+      {
+        "db": 4.9,
+        "t": 50.9,
+        "cue": "5.step",
+        "sounding": []
       },
       {
         "db": 5.6,
@@ -91,24 +89,23 @@
         ]
       },
       {
-        "db": 5.9,
-        "t": 18.0,
-        "cue": "2.itch",
+        "db": 6.6,
+        "t": 59.3,
+        "cue": "5.skel",
         "sounding": [
-          "chime",
-          "plink"
+          "chime"
         ]
       },
       {
-        "db": 6.8,
+        "db": 6.6,
         "t": 62.4,
         "cue": "5.banner",
         "sounding": []
       }
     ],
-    "lufs": -14.7,
-    "truePeakDb": -2.0,
-    "limiterMaxDb": 0.7
+    "lufs": -14.8,
+    "truePeakDb": -2.2,
+    "limiterMaxDb": 1.0
   },
   "failures": []
 }

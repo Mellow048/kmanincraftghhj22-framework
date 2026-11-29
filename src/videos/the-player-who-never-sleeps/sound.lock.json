@@ -4,11 +4,11 @@
   "mix": "public/audio/the-player-who-never-sleeps/mix.mp3",
   "seconds": 68.0,
   "built_from": {
-    "timing.json": "ba299a5e8b4e01d3a6fcfe32990170a69b4ae6ef",
+    "timing.json": "3c2f71557f6cd02c743bcc181a6055afe5319f2d",
     "sound.json": "8128b52c7ea3ca08271697cdc5d95e1b8bd6dc81",
-    "narration.mp3": "80b5150c0c4cc615180e70d3b192b42b780af443"
+    "narration.mp3": "e6417ade2b4c4d70b999db8d9215b2ff3eb3af79"
   },
-  "mix_sha1": "9dd7063d2d31adcf653db7c8707a474462ecd7b0",
+  "mix_sha1": "7d61613b2b98e332c88dc403b9b9177f377d224b",
   "music_sections": [
     {
       "from": "1.never",
@@ -33,12 +33,12 @@
     {
       "from": "5.msg",
       "mood": "drone",
-      "at": 35.3
+      "at": 35.27
     },
     {
       "from": "6.one",
       "mood": "hope",
-      "at": 41.63
+      "at": 41.67
     }
   ],
   "music_file": {
@@ -56,21 +56,21 @@
     "longestGapSeconds": 2.4,
     "longestGapAt": 61.3,
     "sfxBuried": 0,
-    "voiceOverRestMedianDb": 14.0,
-    "voiceOverRestWorstDb": 4.8,
+    "voiceOverRestMedianDb": 14.1,
+    "voiceOverRestWorstDb": 4.7,
     "voiceOverRestWorst": [
       {
-        "db": 4.8,
-        "t": 38.4,
-        "cue": "5.tell",
+        "db": 4.7,
+        "t": 16.1,
+        "cue": "3.not",
         "sounding": [
           "chime"
         ]
       },
       {
-        "db": 4.8,
-        "t": 16.1,
-        "cue": "3.not",
+        "db": 4.9,
+        "t": 38.4,
+        "cue": "5.tell",
         "sounding": [
           "chime"
         ]
@@ -84,7 +84,7 @@
         ]
       },
       {
-        "db": 5.7,
+        "db": 5.4,
         "t": 14.9,
         "cue": "2.roof",
         "sounding": [
@@ -92,7 +92,7 @@
         ]
       },
       {
-        "db": 6.5,
+        "db": 5.9,
         "t": 27.6,
         "cue": "4.bully",
         "sounding": [
@@ -100,9 +100,9 @@
         ]
       },
       {
-        "db": 6.5,
-        "t": 49.0,
-        "cue": "6.fifty",
+        "db": 6.4,
+        "t": 63.6,
+        "cue": "7.dawn",
         "sounding": [
           "chime"
         ]
@@ -110,7 +110,7 @@
     ],
     "lufs": -14.7,
     "truePeakDb": -2.2,
-    "limiterMaxDb": 0.4
+    "limiterMaxDb": 0.7
   },
   "failures": []
 }

@@ -4,11 +4,11 @@
   "mix": "public/audio/in-this-town-nobody-eats-the-honey/mix.mp3",
   "seconds": 99.5,
   "built_from": {
-    "timing.json": "609a325ef9aa8f80601b21864feb5fe15f605cd7",
+    "timing.json": "03cac5c6c91fdfd85d659342251ddb23a27d0e45",
     "sound.json": "0f06e475d698ebefb8d662025bcbdfd4e9a3ef1d",
-    "narration.mp3": "d06370c05e1aedab692abb7fd18501dfb6586f2b"
+    "narration.mp3": "9cbf91389fc98fdc59b6948ed6c3531d40667556"
   },
-  "mix_sha1": "c73ae009406316715d88542fcc8205f1394bce89",
+  "mix_sha1": "f2fb5053eb07e8fdf4b3d8b98151b1fa642e519d",
   "music_sections": [
     {
       "from": "1.town",
@@ -28,7 +28,7 @@
     {
       "from": "4.golden",
       "mood": "drone",
-      "at": 40.9
+      "at": 40.87
     },
     {
       "from": "5.hall",
@@ -55,7 +55,7 @@
     "sfxKinds": 6,
     "longestGapSeconds": 4.1,
     "longestGapAt": 72.2,
-    "sfxBuried": 0,
+    "sfxBuried": 1,
     "voiceOverRestMedianDb": 13.1,
     "voiceOverRestWorstDb": 4.1,
     "voiceOverRestWorst": [
@@ -66,7 +66,7 @@
         "sounding": []
       },
       {
-        "db": 4.8,
+        "db": 4.7,
         "t": 80.6,
         "cue": "6.why",
         "sounding": [
@@ -82,15 +82,15 @@
         ]
       },
       {
-        "db": 6.0,
-        "t": 14.2,
-        "cue": "2.bus",
+        "db": 5.6,
+        "t": 97.0,
+        "cue": "6.sorry2",
         "sounding": [
-          "chime"
+          "ding"
         ]
       },
       {
-        "db": 6.1,
+        "db": 6.0,
         "t": 43.9,
         "cue": "4.land",
         "sounding": [
@@ -98,7 +98,7 @@
         ]
       },
       {
-        "db": 6.6,
+        "db": 6.3,
         "t": 34.1,
         "cue": "3.well",
         "sounding": [
@@ -106,9 +106,9 @@
         ]
       }
     ],
-    "lufs": -14.8,
+    "lufs": -14.7,
     "truePeakDb": -2.2,
-    "limiterMaxDb": 1.1
+    "limiterMaxDb": 0.8
   },
   "failures": []
 }

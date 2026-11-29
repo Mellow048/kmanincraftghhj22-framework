@@ -4,11 +4,11 @@
   "mix": "public/audio/the-player-who-kept-asking-where-his-house-was/mix.mp3",
   "seconds": 88.1,
   "built_from": {
-    "timing.json": "b00379f01053a42a4c14050bbaa8d59aa3cfec57",
+    "timing.json": "1e146687ecc6c2d8686b07627113324330fa80c8",
     "sound.json": "03c367b0122d5908fe13ba7c485b825ea3018f40",
-    "narration.mp3": "5cccd3f723a73c8d609a0c408e55564e7a928dc2"
+    "narration.mp3": "b4b8a3c42530828a0bc5fa8313eee321429229e5"
   },
-  "mix_sha1": "386ede1caf0ddcb8a00c5831bdcb2e48450272bb",
+  "mix_sha1": "56fd51efe4a3c7604418b63063d691883b8c00b5",
   "music_sections": [
     {
       "from": "1.ask",
@@ -56,11 +56,11 @@
     "longestGapSeconds": 2.7,
     "longestGapAt": 76.3,
     "sfxBuried": 0,
-    "voiceOverRestMedianDb": 13.0,
-    "voiceOverRestWorstDb": 4.1,
+    "voiceOverRestMedianDb": 12.9,
+    "voiceOverRestWorstDb": 4.2,
     "voiceOverRestWorst": [
       {
-        "db": 4.1,
+        "db": 4.2,
         "t": 5.5,
         "cue": "1.mock",
         "sounding": [
@@ -68,23 +68,16 @@
         ]
       },
       {
+        "db": 4.5,
+        "t": 20.9,
+        "cue": "3.note",
+        "sounding": [
+          "chime",
+          "plink"
+        ]
+      },
+      {
         "db": 4.7,
-        "t": 53.8,
-        "cue": "6.join",
-        "sounding": [
-          "chime"
-        ]
-      },
-      {
-        "db": 4.8,
-        "t": 61.4,
-        "cue": "6.road",
-        "sounding": [
-          "chime"
-        ]
-      },
-      {
-        "db": 4.9,
         "t": 31.2,
         "cue": "4.cobble",
         "sounding": [
@@ -93,7 +86,7 @@
         ]
       },
       {
-        "db": 4.9,
+        "db": 4.8,
         "t": 65.5,
         "cue": "6.fill",
         "sounding": [
@@ -102,18 +95,25 @@
         ]
       },
       {
-        "db": 5.1,
-        "t": 20.9,
-        "cue": "3.note",
+        "db": 5.0,
+        "t": 53.8,
+        "cue": "6.join",
         "sounding": [
-          "chime",
-          "plink"
+          "chime"
+        ]
+      },
+      {
+        "db": 5.1,
+        "t": 50.4,
+        "cue": "5.ping",
+        "sounding": [
+          "chime"
         ]
       }
     ],
-    "lufs": -14.8,
-    "truePeakDb": -2.1,
-    "limiterMaxDb": 0.7
+    "lufs": -14.7,
+    "truePeakDb": -2.2,
+    "limiterMaxDb": 0.9
   },
   "failures": []
 }
