@@ -175,15 +175,20 @@ export const scene2 = storyScene(timing, {
       look: "warm-room",
       hud: { counter: { label: "BEDS PLACED", from: 1, to: 50, startAt: 0.05, dur: 1.3, color: "#ffdd57" } },
       note: "Screenshot-worthy crane revealing 50 colorful beds lined up side by side across the hall!",
-      stage: (t) => (
+      stage: (t) => {
+        const wk = moveBetween(at(H, -3.8, 0, 6.8), at(H, -2.0, 0, 5.0), t, 0, 1.4);
+        return (
         <ServerCrowd
           members={[
             { role: "owner", position: at(H, 0, 0, 4.8), rotationY: Math.PI, animation: "cheer" },
             { role: "friendA", position: at(H, -2.5, 0, 4.6), rotationY: Math.PI, animation: "reach" },
             { role: "mom", position: at(H, 2.5, 0, 4.6), rotationY: Math.PI, animation: "reach" },
+            { role: "friendB", position: wk.position, rotationY: wk.rotationY, animation: wk.moving ? "walk" : "idle", animDistance: wk.animDistance },
           ]}
           time={t}
         />
+        );
+      },
       ),
     },
   ],
