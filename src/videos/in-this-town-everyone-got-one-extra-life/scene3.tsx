@@ -26,7 +26,7 @@ export const scene3 = storyScene(timing, {
   title: "Mr. Vex's Fake Totem Scam",
   shots: [
     {
-      cue: "      cue: "4.once",
+      cue: "4.once",
       ...cam.sweep({ on: at(S, -1.6, 1.25, 3.2), dist: 5.0, distTo: 4.2, fromYaw: -20, toYaw: 18, pitch: 11, fov: 42 , ease: "inOutCubic"}),
       zone: "shop",
       impacts: [{ at: 0.28, amp: 0.06, dur: 0.3 }],
@@ -58,7 +58,7 @@ export const scene3 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "4.shop",
+      cue: "4.shop",
       ...cam.streetOverview({ from: at(S, 0, 0, 9.8), to: at(S, 0, 0, 4.4), on: at(S, 0, 1.4, -1.5), height: 4.2, fov: 44 }),
       zone: "shop",
       note: "Crane push into Mr. Vex's purple-awning Totem shop as three kids eagerly jog up to buy fresh Totems.",
@@ -88,7 +88,7 @@ export const scene3 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "4.price",
+      cue: "4.price",
       ...cam.sweep({ on: at(S, 5.4, 2.0, -2.2), dist: 7.4, distTo: 6.2, fromYaw: 24, toYaw: -18, pitch: 11, fov: 44 , ease: "inOutSine"}),
       zone: "shop",
       impacts: [{ at: 0.28, amp: 0.06, dur: 0.3 }],
@@ -112,7 +112,7 @@ export const scene3 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "4.shed",
+      cue: "4.shed",
       ...cam.orbit({
         on: at(S, -6.2, 1.15, 1.8),
         dist: 6.2,
@@ -142,7 +142,7 @@ export const scene3 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "4.drop",
+      cue: "4.drop",
       ...cam.sweep({ on: at(S, -7.4, 0.55, 0.4), dist: 4.6, distTo: 3.8, fromYaw: -20, toYaw: 18, pitch: 14, fov: 42 , ease: "linear"}),
       zone: "shop",
       impacts: [{ at: 0.28, amp: 0.06, dur: 0.3 }],
@@ -175,7 +175,7 @@ export const scene3 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "4.splash",
+      cue: "4.splash",
       ...cam.front({ actor: at(S, -7.0, 0, 0.7), height: 0.85, dist: 2.8, to: 2.25, fov: 42, screenOffset: [0, 0.06] , ease: "linear"}),
       zone: "shop",
       note: "Leo leans forward and tips his iron Water Bucket right on 'splashed', soaking the dropped Totem in a wide spray.",
@@ -204,7 +204,7 @@ export const scene3 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "4.wood",
+      cue: "4.wood",
       ...cam.sweep({ on: at(S, -7.4, 0.45, 0.45), dist: 2.59, distTo: 2.12, fromYaw: 24, toYaw: -22, pitch: 8, fov: 38 , ease: "outCubic"}),
       zone: "shop",
       note: "Close reveal: gold paint washes off exposing carved oak wood as Leo gasps and steps back.",
@@ -229,7 +229,7 @@ export const scene3 = storyScene(timing, {
       },
     },
     {
-      cue: "      cue: "4.scam",
+      cue: "4.scam",
       ...cam.front({ actor: at(S, 0, 0, -1.1), dist: 3.4, to: 2.75, fov: 42, screenOffset: [0, 0.08] , ease: "outCubic"}),
       zone: "shop",
       hud: { stamp: { text: "FAKE!", color: "#ff3b30", at: 0.25, angle: -11 } },
