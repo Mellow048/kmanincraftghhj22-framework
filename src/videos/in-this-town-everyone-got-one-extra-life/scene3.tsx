@@ -30,7 +30,7 @@ export const scene3 = storyScene(timing, {
       ...cam.sweep({ on: at(S, -1.6, 1.25, 3.2), dist: 5.0, distTo: 4.2, fromYaw: -20, toYaw: 18, pitch: 11, fov: 42 , ease: "inOutCubic"}),
       zone: "shop",
       impacts: [{ at: 0.28, amp: 0.06, dur: 0.3 }],
-      note: "A villager walks forward holding his birth Totem; on 'dust' it bursts and vanishes, leaving him staring at empty hands.",
+      note: "A villager walks forward holding his birth Totem; on 'dust' it bursts and vanishes, leaving him staring at empty hands. Follows Leo from behind (OTS/POV).",
       stage: (t) => {
         const dustAt = wordAt("4.once", "dust");
         const w = moveBetween(at(S, -2.5, 0, 3.8), at(S, -1.6, 0, 3.2), t, 0, Math.max(0.45, dustAt - 0.2));

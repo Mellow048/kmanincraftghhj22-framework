@@ -93,6 +93,7 @@ export const scene2 = storyScene(timing, {
         from: at(V, SCH_X + 3.8, 2.5, SCH_Z - 0.6),
         to: at(V, SCH_X + 3.8, 0, SCH_Z + 2.6),
         sideDist: 5.4,
+        side: -1,
         lead: 0.8,
         height: 1.5,
         fov: 44,
@@ -105,7 +106,9 @@ export const scene2 = storyScene(timing, {
           <Leo
             position={at(V, SCH_X + 3.8, 2.5 * (1 - s), SCH_Z - 0.6 + s * 3.2)}
             rotationY={0}
-            animation="walk"
+            animation={s < 0.9 ? "walk" : "idle"}
+            blendTo="idle"
+            blend={ease(ramp(t, 1.6, 1.9))}
             animDistance={s * 3.8}
             face="neutral"
             lookAt={at(V, SCH_X + 3.8, 0.3, SCH_Z + 4.0)}
@@ -118,7 +121,7 @@ export const scene2 = storyScene(timing, {
     },
     {
       cue: "3.dad",
-      ...cam.twoShot({ a: at(H, -1.9, 1.0, 0.4), b: at(H, -0.5, 0.4, 1.2), dist: 3.2, to: 2.7, height: 1.7, fov: 44, side: -1 }),
+      ...cam.push({ on: at(H, -1.9, 1.2, 0.4), dist: 4.1, to: 3.4, yaw: 115, pitch: 11, fov: 44 }),
       zone: "home",
       look: "warm-room",
       note: "Inside home, Dad walks down the wooden stairs right beside Leo, both glancing warmly at each other.",
@@ -135,7 +138,9 @@ export const scene2 = storyScene(timing, {
             <Leo
               position={at(H, lx, ly, lz)}
               rotationY={0.22}
-              animation="walk"
+              animation={s < 0.9 ? "walk" : "idle"}
+              blendTo="idle"
+              blend={ease(ramp(t, 1.6, 1.9))}
               animDistance={s * 2.6}
               lookAt={at(H, dx, dy + 1.5, dz)}
               face="smile"
@@ -144,7 +149,9 @@ export const scene2 = storyScene(timing, {
             <Dad
               position={at(H, dx, dy, dz)}
               rotationY={-0.18}
-              animation="walk"
+              animation={s < 0.9 ? "walk" : "idle"}
+              blendTo="idle"
+              blend={ease(ramp(t, 1.6, 1.9))}
               animDistance={s * 2.1}
               lookAt={at(H, lx, ly + 1.1, lz)}
               face="smile"
