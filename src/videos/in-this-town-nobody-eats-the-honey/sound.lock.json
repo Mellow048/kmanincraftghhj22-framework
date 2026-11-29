@@ -4,11 +4,11 @@
   "mix": "public/audio/in-this-town-nobody-eats-the-honey/mix.mp3",
   "seconds": 99.5,
   "built_from": {
-    "timing.json": "03cac5c6c91fdfd85d659342251ddb23a27d0e45",
-    "sound.json": "0f06e475d698ebefb8d662025bcbdfd4e9a3ef1d",
-    "narration.mp3": "9cbf91389fc98fdc59b6948ed6c3531d40667556"
+    "timing.json": "3bf0ee9809bfcea78bf825b5351b7cb4c09d68e6",
+    "sound.json": "a1a9e3c25deae9f8c80b7a004a8cad08b2c89673",
+    "narration.mp3": "12a0424318da5a83e5ac7e2946c4ebe5524c4b2c"
   },
-  "mix_sha1": "f2fb5053eb07e8fdf4b3d8b98151b1fa642e519d",
+  "mix_sha1": "ef9fa75218b3fdde78f43b29ff68c3dae5fb5522",
   "music_sections": [
     {
       "from": "1.town",
@@ -28,7 +28,7 @@
     {
       "from": "4.golden",
       "mood": "drone",
-      "at": 40.87
+      "at": 40.9
     },
     {
       "from": "5.hall",
@@ -55,26 +55,12 @@
     "sfxKinds": 6,
     "longestGapSeconds": 4.1,
     "longestGapAt": 72.2,
-    "sfxBuried": 1,
-    "voiceOverRestMedianDb": 13.1,
-    "voiceOverRestWorstDb": 4.1,
+    "sfxBuried": 0,
+    "voiceOverRestMedianDb": 13.2,
+    "voiceOverRestWorstDb": 4.8,
     "voiceOverRestWorst": [
       {
-        "db": 4.1,
-        "t": 30.2,
-        "cue": "3.swarm",
-        "sounding": []
-      },
-      {
-        "db": 4.7,
-        "t": 80.6,
-        "cue": "6.why",
-        "sounding": [
-          "chime"
-        ]
-      },
-      {
-        "db": 4.9,
+        "db": 4.8,
         "t": 4.8,
         "cue": "1.tag",
         "sounding": [
@@ -82,15 +68,15 @@
         ]
       },
       {
-        "db": 5.6,
-        "t": 97.0,
-        "cue": "6.sorry2",
+        "db": 4.9,
+        "t": 80.6,
+        "cue": "6.why",
         "sounding": [
-          "ding"
+          "chime"
         ]
       },
       {
-        "db": 6.0,
+        "db": 5.9,
         "t": 43.9,
         "cue": "4.land",
         "sounding": [
@@ -104,11 +90,28 @@
         "sounding": [
           "chime"
         ]
+      },
+      {
+        "db": 6.4,
+        "t": 14.2,
+        "cue": "2.bus",
+        "sounding": [
+          "chime"
+        ]
+      },
+      {
+        "db": 7.4,
+        "t": 17.5,
+        "cue": "2.calm",
+        "sounding": [
+          "chime",
+          "plink"
+        ]
       }
     ],
-    "lufs": -14.7,
+    "lufs": -14.8,
     "truePeakDb": -2.2,
-    "limiterMaxDb": 0.8
+    "limiterMaxDb": 0.3
   },
   "failures": []
 }
