@@ -121,7 +121,7 @@ export const scene2 = storyScene(timing, {
     },
     {
       cue: "3.dad",
-      ...cam.push({ on: at(H, -1.9, 1.2, 0.4), dist: 2.85, to: 2.45, yaw: 115, pitch: 11, fov: 44 }),
+      ...cam.push({ on: at(H, -1.75, 1.9, -0.55), dist: 3.4, to: 2.9, yaw: 115, pitch: 6, fov: 44 }),
       zone: "home",
       look: "warm-room",
       note: "Inside home, Dad walks down the wooden stairs right beside Leo, both glancing warmly at each other.",
@@ -136,7 +136,7 @@ export const scene2 = storyScene(timing, {
         return (
           <>
             <Leo
-              position={at(H, lx, ly, lz)}
+              position={at(H, -1.05, 1.25, 0.15)}
               rotationY={0.22}
               animation={s < 0.9 ? "walk" : "idle"}
               blendTo="idle"
@@ -147,7 +147,7 @@ export const scene2 = storyScene(timing, {
               time={t}
             />
             <Dad
-              position={at(H, dx, dy, dz)}
+              position={at(H, -1.85, 1.95, -0.5)}
               rotationY={-0.18}
               animation={s < 0.9 ? "walk" : "idle"}
               blendTo="idle"
