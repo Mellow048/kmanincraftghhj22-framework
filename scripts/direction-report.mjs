@@ -420,7 +420,7 @@ export function directionReport(film, timing, topic, script, { replayLegacy = fa
         prevZone = s.zone;
         prevYawDeg = yaw0;
         const stageSrc = typeof s.stage === "function" ? s.stage.toString() : "";
-        if (/animDistance|animation:\s*["'](?:walk|run)["']/.test(stageSrc)) locomotionShots++;
+        if (/animDistance|animation:\s*["'](?:walk|run)["']|moveBetween\(/.test(stageSrc)) locomotionShots++;
         cheerCount += (stageSrc.match(/animation:\s*["']cheer["']/g) || []).length;
         waveCount += (stageSrc.match(/animation:\s*["']wave["']/g) || []).length;
         pointCount += (stageSrc.match(/animation:\s*["']point["']/g) || []).length;

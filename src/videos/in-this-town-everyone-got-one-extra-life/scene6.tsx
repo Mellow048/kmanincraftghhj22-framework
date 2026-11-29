@@ -30,13 +30,13 @@ export const scene6 = storyScene(timing, {
   shots: [
     {
       cue: "7.sunset",
-      ...cam.twoShot({ a: at(H, -1.55, 0, 0.85), b: at(H, 2.0, 0, 0.85), dist: 5.6, to: 4.6, height: 1.5, fov: 42 }),
+      ...cam.twoShot({ a: at(H, -1.15, 0, 1.95), b: at(H, 2.0, 0, 0.85), dist: 5.6, to: 4.6, height: 1.5, fov: 42 }),
       zone: "home",
       look: "overworld-sunset",
       note: "Quiet golden sunset inside home as Dad walks from the shelf carrying the glass jar and sets it on the table in front of Leo.",
       stage: (t) => {
         const jarAt = wordAt("7.sunset", "jar");
-        const w = moveBetween(at(H, -1.6, 0, -1.4), at(H, -1.55, 0, 0.75), t, 0, Math.max(0.65, jarAt));
+        const w = moveBetween(at(H, -1.0, 0, -1.5), at(H, -1.15, 0, 1.95), t, 0, Math.max(0.65, jarAt));
         const setK = ease(ramp(t, jarAt - 0.1, jarAt + 0.3));
         return (
           <>
@@ -73,7 +73,7 @@ export const scene6 = storyScene(timing, {
     },
     {
       cue: "7.band",
-      ...cam.front({ actor: at(H, -1.55, 0, 0.85), dist: 3.4, to: 2.75, fov: 38, screenOffset: [0, 0.06] , ease: "outCubic"}),
+      ...cam.front({ actor: at(H, -1.15, 0, 1.95), dist: 3.4, to: 2.75, fov: 38, screenOffset: [0, 0.06] , ease: "outCubic"}),
       zone: "home",
       look: "overworld-sunset",
       note: "Emotional push-in as Dad slowly raises his bandaged left hand and turns warmly toward Leo.",
@@ -82,7 +82,7 @@ export const scene6 = storyScene(timing, {
         const liftK = ease(ramp(t, Math.max(0.15, handAt - 0.25), handAt + 0.25));
         return (
           <Dad
-            position={at(H, -1.55, 0, 0.85)}
+            position={at(H, -1.15, 0, 1.95)}
             rotationY={mixAngle(0.05, 0.42, liftK)}
             animation="reach"
             blendTo="idle"
@@ -96,7 +96,7 @@ export const scene6 = storyScene(timing, {
     },
     {
       cue: "7.two",
-      ...cam.twoShot({ a: at(H, -1.55, 0, 0.85), b: at(H, 2.0, 0, 0.85), dist: 5.4, to: 4.5, height: 1.4, fov: 42 }),
+      ...cam.twoShot({ a: at(H, -1.15, 0, 1.95), b: at(H, 2.0, 0, 0.85), dist: 5.4, to: 4.5, height: 1.4, fov: 42 }),
       zone: "home",
       look: "overworld-sunset",
       note: "Dad speaks gently while Leo gasps and hops back on 'zero', eyes wide.",
@@ -106,7 +106,7 @@ export const scene6 = storyScene(timing, {
         return (
           <>
             <Dad
-              position={at(H, -1.55, 0, 0.85)}
+              position={at(H, -1.15, 0, 1.95)}
               rotationY={1.2}
               animation="talk"
               lookAt={at(H, 2.0, 1.15, 0.85)}
@@ -166,7 +166,7 @@ export const scene6 = storyScene(timing, {
     },
     {
       cue: "7.held",
-      ...cam.front({ actor: at(H, 0, 0, 2.1), dist: 3.4, to: 2.75, fov: 40, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
+      ...cam.front({ actor: at(H, 0, 0, 2.1), dist: 4.4, to: 3.6, fov: 40, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
       zone: "home",
       look: "overworld-sunset",
       note: "Golden Totem sparks bloom around Dad's hand right on 'popped' as Dad and Leo embrace.",
@@ -255,6 +255,7 @@ export const scene6 = storyScene(timing, {
                 position={at(V, kx, hop(t, 0.15 + (i % 3) * 0.22, 1.35, 0.6), 0.2 + s * 2.2 + (i % 2) * 0.8)}
                 rotationY={0}
                 animation={s < 0.92 ? "run" : "talk"}
+                animDistance={1.9 + (i % 2) * 0.5}
                 blendTo="talk"
                 blend={0.55}
                 face="grin"
@@ -309,7 +310,7 @@ export const scene6 = storyScene(timing, {
     },
     {
       cue: "7.sub",
-      ...cam.front({ actor: at(V, 0, 0, 1.9), dist: 3.2, to: 2.6, fov: 42, screenOffset: [0, 0.08] , ease: "inOutSine"}),
+      ...cam.front({ actor: at(V, 0, 0, 1.9), dist: 4.4, to: 3.6, fov: 42, screenOffset: [0, 0.08] , ease: "inOutSine"}),
       zone: "village",
       look: "overworld-day",
       hud: { subscribe: true },

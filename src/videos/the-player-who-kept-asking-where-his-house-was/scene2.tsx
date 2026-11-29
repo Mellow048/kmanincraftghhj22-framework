@@ -170,7 +170,7 @@ export const scene2 = storyScene(timing, {
     },
     {
       cue: "5.book",
-      ...cam.front({ actor: at(C, 0, 0, -0.2), dist: 3.6, to: 3.06, fov: 38, screenOffset: [0, 0.04] }),
+      ...cam.front({ actor: at(C, 0, 0, -0.2), dist: 4.3, to: 3.1, fov: 38, screenOffset: [0, 0.04] }),
       zone: "cabin",
       look: "warm-room",
       note: "Centered OpenBookPage reveals Arthur's note: MY HOUSE HAS A BLUE ROOF — SAM BUILT IT.",
@@ -258,20 +258,26 @@ export const scene2 = storyScene(timing, {
       zone: "smp",
       look: "lantern-night",
       note: "All night, the server rebuilds Arthur's bright glowing blue wool roof.",
-      stage: (t) => (
+      stage: (t) => {
+        const s = ease(ramp(t, 0, 1.5));
+        return (
         <>
           <BlueRoofCottage position={at(S, 0, 0, 10.5)} roofMode="glowing" />
           <ServerCrowd members={[{ role: "friendA", position: at(S, -2.5, 0, 7.6), rotationY: 0, animation: "reach" }, { role: "mom", position: at(S, 2.5, 0, 7.6), rotationY: 0, animation: "reach" }]} time={t} />
-        </>
-      ),
+          <ServerPlayer role="hero" position={at(S, -1.2 + s * 2.4, hop(t, 0.3, 0.2, 0.3), 5.6)} rotationY={0.5} animation="walk" animDistance={2.4 * s} face="grin" time={t} />
+          </>
+        );
+      },
     },
     {
       cue: "6.road",
       ...cam.streetOverview({ from: at(S, 0, 0, -2.0), to: at(S, 0, 0, 5.0), on: at(S, 0, 1.2, 8.0), height: 4.5, fov: 46 }),
       zone: "smp",
       look: "lantern-night",
-      note: "Wide crane down the glowing blue wool & sea-lantern highway leading straight to Arthur's door.",
-      stage: (t) => (
+      note: "Wide crane down the glowing blue wool & sea-lantern highway leading straight to Arthur's door while a player walks the road below.",
+      stage: (t) => {
+        const w = moveBetween(at(S, -2.6, 0, -1.0), at(S, 2.2, 0, 4.2), t, 0, 1.6);
+        return (
         <>
           <BlueRoofCottage position={at(S, 0, 0, 10.5)} roofMode="glowing" />
           <BlueLanternRoad position={at(S, 0, 0, 2.5)} />

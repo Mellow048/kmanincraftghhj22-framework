@@ -145,7 +145,7 @@ export const scene1 = storyScene(timing, {
       ...cam.sweep({ on: at(I, 0, 1.2, -1.9), dist: 3.0, distTo: 2.58, fromYaw: -52, toYaw: -34, pitch: 8, fov: 40 , ease: "inOutSine"}),
       zone: "irl",
       look: "warm-room",
-      note: "Human truth reveal: 72-year-old Arthur sits quietly at his warm lamp-lit IRL computer desk.",
+      note: "OTS POV over Arthur's shoulder: 72-year-old Arthur sits quietly at his warm lamp-lit IRL computer desk.",
       stage: (t) => (
         <ServerPlayer role="friendA" hair="#d6dbe2" shirtColor="#4a6fa5" position={at(I, 0, 0, -1.6)} rotationY={Math.PI} animation="sit" face="calm" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
       ),
@@ -156,7 +156,7 @@ export const scene1 = storyScene(timing, {
       zone: "irl",
       look: "warm-room",
       hud: { banner: { text: "FIND THE BLUE ROOF", color: "#ffe066" } },
-      note: "Close sweep on the yellow sticky note taped to Arthur's monitor: FIND THE BLUE ROOF.",
+      note: "OTS POV close sweep on the yellow sticky note taped to Arthur's monitor: FIND THE BLUE ROOF.",
       stage: (t) => (
         <ServerPlayer role="friendA" hair="#d6dbe2" shirtColor="#4a6fa5" position={at(I, 0, 0, -1.6)} rotationY={Math.PI} animation="sit" face="calm" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
       ),

@@ -27,7 +27,7 @@ export const scene3 = storyScene(timing, {
   shots: [
     {
       cue: "7.back",
-      ...cam.front({ actor: at(S, 0, 0, -2.2), dist: 2.8, to: 2.25, fov: 42, screenOffset: [0, 0.06] , ease: "linear"}),
+      ...cam.sweep({ on: at(S, 0, 1.5, -2.2), dist: 3.2, distTo: 2.5, fromYaw: 34, toYaw: -14, pitch: 4, fov: 42 , ease: "linear"}),
       zone: "smp",
       look: "overworld-sunset",
       hud: { chat: [{ text: "Arthur joined the game", color: "#ffdd57" }] },
