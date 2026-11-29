@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { useFrame, useThree } from "@react-three/fiber";
 import { useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
+import { useCollisionWorld } from "./collision";
 import { clamp01, easings, focalMmToFov, wobble } from "./math";
 import type { EaseName, Vec3 } from "./math";
 import type { Shot } from "./types";
@@ -73,6 +74,7 @@ export const Camera: React.FC<{ shots: Shot[]; duration: number; sceneId?: strin
   sceneId,
 }) => {
   const camera = useThree((s) => s.camera) as THREE.PerspectiveCamera;
+  const cworld = useCollisionWorld();
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
@@ -113,17 +115,6 @@ export const Camera: React.FC<{ shots: Shot[]; duration: number; sceneId?: strin
     }
   }
 
-  // Handheld instability: deterministic, subtle, applied to both ends of the look ray.
-  if (shot.shake && shot.shake > 0) {
-    const amp = shot.shake;
-    position.x += wobble(t * 7.1, 1) * amp;
-    position.y += wobble(t * 6.3, 2) * amp * 0.7;
-    position.z += wobble(t * 5.7, 3) * amp;
-    target.x += wobble(t * 7.9, 4) * amp * 1.2;
-    target.y += wobble(t * 8.3, 5) * amp * 0.9;
-    target.z += wobble(t * 6.9, 6) * amp * 1.2;
-  }
-
   // Operator breathing: subtle 0.01 baseline so no shot feels like a dead tripod (pass handheld: 0 to lock).
   const hhAmp = shot.handheld !== undefined ? shot.handheld : 0.01;
   if (hhAmp > 0) {
@@ -152,6 +143,14 @@ export const Camera: React.FC<{ shots: Shot[]; duration: number; sceneId?: strin
   }
 
   useFrame(() => {
+    // Camera collision ladder: pull-in -> raise over -> side-arc, lookAt locked.
+    // Pure function of (shot, frame, colliders) -> deterministic and chunk-safe.
+    // Runs at priority -1, after the SceneColliderCollector (-2) filled this frame's
+    // colliders, so the subject always stays framed even when walls crowd the boom.
+    if (cworld) {
+      const r = cworld.resolveCameraLadder(target, [position.x, position.y, position.z]);
+      position.set(r.position[0], r.position[1], r.position[2]);
+    }
     camera.position.copy(position);
     camera.up.set(0, 1, 0);
     camera.lookAt(target);

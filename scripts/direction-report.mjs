@@ -32,12 +32,16 @@ const GAITS = new Set(['walk', 'run', 'creep', 'stagger']);
 const PRIMITIVES = new Set(['Block', 'Vox', 'Water', 'Glow', 'LightPool', 'Dust', 'FogCard', 'GodRay', 'ContactShadow', 'group', 'mesh', 'Fragment', 'component']);
 const WORLD_LEAF = new Set([
   'Block', 'Vox', 'Water', 'Glow', 'LightPool', 'Dust', 'FogCard', 'GodRay', 'ContactShadow',
-  'Tree', 'Torch', 'Clouds', 'Hut', 'Room', 'LampPost', 'Lantern', 'LanternLine',
-  'Bell', 'Well', 'Fence', 'Stall', 'Furnace', 'CellarGate', 'ChalkWall', 'BedBox',
-  'Boat', 'SnowTrail', 'Plinth', 'RoyalCarpet', 'LavaSurface', 'MushroomRow',
+  'Tree', 'Torch', 'Clouds', 'LampPost', 'Lantern', 'LanternLine',
+  'Bell', 'Fence', 'Plinth', 'RoyalCarpet', 'LavaSurface', 'MushroomRow',
   'GlowstoneCluster', 'SoupCauldron', 'RuinedDoor', 'Hero', 'Mum', 'Dad', 'Baker',
   'Villager', 'IronGolem', 'SnowGolem', 'CitizenLead', 'EliteLead', 'ExplainerCrowd', 'MinecraftAvatar',
 ]);
+// Geometry components whose internals (Vox/Block walls) now EXPAND with accumulated
+// offsets: Hut, Room, Well, Stall, Furnace, CellarGate, BedBox, ChalkWall, ShopStand,
+// DeskSetup, BlueRoofCottage, PlainsVillageMap, VillageStreet, MuddyPigPen, SchoolCampusMap...
+// Rotated subtrees are skipped by the visitor (axis-aligned boxes would lie about the
+// geometry), and actor components above stay leaves so body parts never become "walls".
 
 function lens(s, end = false) {
   if (s.focalLength == null) return (end ? s.fovTo ?? s.fov : s.fov) ?? 38;
@@ -160,18 +164,21 @@ function expandWorld(World) {
       const name = elemName(node);
       const p = node.props;
       if (name === 'Zone' && typeof p.name === 'string') {
-        visit(p.children, offset, p.name, Array.isArray(p.with) ? p.with : []);
+        visit(p.children, offset, p.name, Array.isArray(p.with) ? p.with : [], rotated);
         return;
       }
-      if (typeof node.type === 'function' && !WORLD_LEAF.has(name)) {
+      const hasRotation = (Array.isArray(p.rotation) && p.rotation.some((n) => Math.abs(n) > 1e-6))
+        || (typeof p.turn === 'number' && Math.abs(p.turn) > 1e-6)
+        || (typeof p.rotationY === 'number' && Math.abs(p.rotationY) > 1e-6);
+      if (typeof node.type === 'function' && !WORLD_LEAF.has(name) && !hasRotation) {
         let rendered = null;
         try { rendered = node.type(p); } catch { rendered = null; }
-        if (rendered) { visit(rendered, offset, zone, companions); return; }
+        if (rendered) { visit(rendered, offset, zone, companions, rotated); return; }
       }
       const nextOffset = name === 'group' && isVec3(p.position) ? vecAdd(offset, p.position) : offset;
       const pos = isVec3(p.position) ? vecAdd(p.position, offset) : null;
-      if (pos || name === 'SnowTrail') items.push({ name, pos, offset, props: p, zone, with: companions });
-      if (p.children) visit(p.children, nextOffset, zone, companions);
+      if (pos && !rotated) items.push({ name, pos, offset, props: p, zone, with: companions });
+      if (p.children) visit(p.children, nextOffset, zone, companions, rotated || hasRotation);
     };
     let rootTree = null;
     try { rootTree = World({}); } catch { rootTree = null; }

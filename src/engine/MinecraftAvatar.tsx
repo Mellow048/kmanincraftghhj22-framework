@@ -364,7 +364,7 @@ export const MinecraftAvatar: React.FC<MinecraftAvatarProps> = ({
   const shadowTex = glowTex();
 
   return (
-    <group position={position} rotation-y={rotationY} scale={scale}>
+    <group position={position} rotation-y={rotationY} scale={scale} userData={{ noCollide: true }}>
       {shadow && (
         <mesh position={[0, 0.026, 0]} rotation-x={-Math.PI / 2} renderOrder={2}>
           <planeGeometry args={[0.95, 0.6]} />
