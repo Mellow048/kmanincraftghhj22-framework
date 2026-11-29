@@ -281,8 +281,10 @@ export const scene2 = storyScene(timing, {
         <>
           <BlueRoofCottage position={at(S, 0, 0, 10.5)} roofMode="glowing" />
           <BlueLanternRoad position={at(S, 0, 0, 2.5)} />
+          <ServerPlayer role="friendB" position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "wave"} animDistance={w.animDistance} face="calm" time={t} />
         </>
-      ),
+        );
+      },
     },
     {
       cue: "6.place2",
