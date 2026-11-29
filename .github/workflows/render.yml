@@ -83,7 +83,8 @@ jobs:
         if: ${{ inputs.skip_gates != 'true' }}
         env:
           COMPOSITION: ${{ inputs.composition }}
-        run: npm run typecheck && npm run check && npm run test:direction && npm run rehearse -- "$COMPOSITION" --pre-render
+          CHECK_ONLY: ${{ inputs.composition }}
+        run: npm run typecheck && npm run check -- "$COMPOSITION" && npm run test:direction && npm run rehearse -- "$COMPOSITION" --pre-render
 
       - name: Typecheck (gates skipped)
         if: ${{ inputs.skip_gates == 'true' }}

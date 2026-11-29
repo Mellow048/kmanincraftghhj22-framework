@@ -44,10 +44,14 @@ if (!fs.existsSync(videosDir)) {
 
 const allTopics = loadTopics(root);
 
-const filmDirs = fs
+const allDirs = fs
   .readdirSync(videosDir, { withFileTypes: true })
   .filter((entry) => entry.isDirectory())
   .map((entry) => entry.name);
+// A render gates only the film it renders: CHECK_ONLY (env) or the first CLI arg
+// narrows the audit to that film, so one legacy film cannot block another's render.
+const only = process.env.CHECK_ONLY || process.argv[2] || "";
+const filmDirs = only ? allDirs.filter((name) => name === only) : allDirs;
 
 if (filmDirs.length === 0) {
   console.error("No film folders in src/videos.");
