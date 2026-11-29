@@ -100,7 +100,7 @@ export const scene4 = storyScene(timing, {
     },
     {
       cue: "5.banner",
-      ...cam.front({ actor: at(C, 0, 0, -6.4), dist: 3.4, to: 2.89, fov: 38, screenOffset: [0, 0.06] }),
+      ...cam.front({ actor: at(C, 0, 0, -6.4), dist: 4.2, to: 3.5, fov: 38, screenOffset: [0, 0.06] }),
       zone: "cave",
       look: "lantern-night",
       note: "Teller lifts the faded golden Founder Crest gleaming in the torchlight.",

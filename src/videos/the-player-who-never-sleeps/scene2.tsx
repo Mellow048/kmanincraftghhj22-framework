@@ -74,7 +74,7 @@ export const scene2 = storyScene(timing, {
       hud: { chat: [{ text: "Marcus left the game", color: "#ffdd57" }] },
       note: "Marcus logs off and walks away down the dark path, leaving the porch completely empty and silent.",
       stage: (t) => {
-        const w = moveBetween(at(C, 1.1, 0, 3.4), at(C, 1.1, 0, 8.2), t, 0.1, 1.7);
+        const w = moveBetween(at(C, 1.1, 0, 3.4), at(C, 2.6, 0, 8.2), t, 0.1, 1.7);
         return (
           <>
             <MinecraftBed position={at(C, 2.2, 0, 3.2)} color="#e03131" />

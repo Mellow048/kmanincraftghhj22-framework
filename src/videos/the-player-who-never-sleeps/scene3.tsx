@@ -79,7 +79,7 @@ export const scene3 = storyScene(timing, {
       note: "All fifty players lie down in their beds at the exact same second.",
       stage: (t) => (
         <>
-          <ServerPlayer role="hero" nameTag="Marcus" position={at(H, 0, 0.58, 1.2)} rotationY={0} animation="sleep" face="sleepy" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+          <ServerPlayer role="hero" nameTag="Marcus" position={at(H, -1.1, 0.58, 1.2)} rotationY={0} animation="sleep" face="sleepy" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
           <ServerCrowd
             members={[
               { role: "owner", position: at(H, -1.8, 0.58, 1.2), rotationY: 0, animation: "sleep" },
@@ -102,7 +102,7 @@ export const scene3 = storyScene(timing, {
       stage: (t) => (
         <>
           <FloatingHeart position={at(H, 0, 1.6, 1.2)} count={6} t={t} />
-          <ServerPlayer role="hero" nameTag="Marcus" position={at(H, 0, 0.58, 1.2)} rotationY={0} animation="sleep" face="sleepy" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+          <ServerPlayer role="hero" nameTag="Marcus" position={at(H, -1.1, 0.58, 1.2)} rotationY={0} animation="sleep" face="sleepy" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
         </>
       ),
     },

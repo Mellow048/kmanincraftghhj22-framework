@@ -33,7 +33,7 @@ export const scene2 = storyScene(timing, {
       stage: (t) => (
         <>
           <FloatingNumber text="1 -> 3" position={at(M, -4.0, 2.4, -2.0)} color="#ff4f42" />
-          <EliteLead variant="pres" nameTag="Sterling" position={at(M, -4.0, 0, 0.2)} rotationY={Math.PI} animation="panic" face="worried" time={t} />
+          <EliteLead variant="pres" nameTag="Sterling" position={at(M, -4.6, 0, 1.4)} rotationY={Math.PI} animation="panic" face="worried" time={t} />
         </>
       ),
     },
@@ -45,7 +45,7 @@ export const scene2 = storyScene(timing, {
       shake: 0.022,
       note: "Sterling panics watching his ingredient costs roll from 1x to 3x.",
       stage: (t) => (
-        <EliteLead variant="pres" nameTag="Sterling" position={at(M, -4.0, 0, 0.2)} rotationY={0} animation="shrug" face="worried" time={t} />
+        <EliteLead variant="pres" nameTag="Sterling" position={at(M, -4.6, 0, 1.4)} rotationY={0} animation="shrug" face="worried" time={t} />
       ),
     },
     {
@@ -57,7 +57,7 @@ export const scene2 = storyScene(timing, {
       stage: (t) => (
         <>
           <StoneBillboard text="8 EMERALDS" position={at(B, -2.6, 1.8, -2.2)} width={3.2} height={0.9} />
-          <EliteLead variant="pres" nameTag="Sterling" position={at(B, 1.2, 0, -1.0)} rotationY={-0.3} animation="point" face="neutral" time={t} />
+          <EliteLead variant="pres" nameTag="Sterling" position={at(B, 1.6, 0, -1.9)} rotationY={-0.3} animation="point" face="neutral" time={t} />
           <MinecraftCake position={at(B, 0, 1.09, -2.0)} slices={7} />
         </>
       ),

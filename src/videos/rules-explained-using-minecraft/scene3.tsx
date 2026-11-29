@@ -147,7 +147,7 @@ export const scene3 = storyScene(timing, {
         const f = ease(ramp(t, 0.1, 1.3));
         return (
           <>
-            <Griefer position={at(C, 3.0, 0.06, 2.0)} rotationY={Math.PI - 0.3} animation="push" face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <Griefer position={at(C, 3.0, 0.06, 2.9)} rotationY={Math.PI - 0.3} animation="push" face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
             <PaperAirplane position={at(C, 2.5 - f * 5.2, 2.0 + Math.sin(f * Math.PI) * 0.6, 1.4 - f * 4.5)} rotationY={Math.PI + 0.5} />
             <EliteLead variant="pres" nameTag="Teacher" position={at(C, 0, 0.06, -2.0)} rotationY={0} animation="panic" face="surprised" time={t} />
           </>

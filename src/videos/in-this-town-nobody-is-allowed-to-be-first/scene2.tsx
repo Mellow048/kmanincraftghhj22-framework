@@ -78,7 +78,7 @@ export const scene2 = storyScene(timing, {
     },
     {
       cue: "2.cave",
-      ...cam.heroLow({ on: at(V, 0, 2.0, -12.0), dist: 6.4, yaw: -16, fov: 44 }),
+      ...cam.track({ from: at(V, 2.0, 1.7, -8.0), to: at(V, 2.0, 1.7, -11.2), sideDist: 3.0, lead: 0.8, height: 1.7, fov: 44 }),
       zone: "village",
       note: "Low dramatic tilt up at the dark timber-framed cave mouth beyond the trees.",
       stage: (t) => <Teller position={at(V, -1.2, 0, -8.5)} rotationY={Math.PI} animation="idle" blendTo="lookAround" blend={ease(ramp(t, 0.2, 0.9))} face="surprised" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />,
@@ -113,7 +113,7 @@ export const scene2 = storyScene(timing, {
     },
     {
       cue: "2.decide",
-      ...cam.front({ actor: at(V, -1.0, 0, -8.2), dist: 3.4, to: 2.75, fov: 40, screenOffset: [0, 0.06] , ease: "outCubic"}),
+      ...cam.front({ actor: at(V, -1.0, 0, -8.2), dist: 4.0, to: 3.3, fov: 40, screenOffset: [0, 0.06] , ease: "outCubic"}),
       zone: "village",
       shake: 0.022,
       note: "Teller clenches his fists with brave resolve—he decides to find out why everyone is scared.",

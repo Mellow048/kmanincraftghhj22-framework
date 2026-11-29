@@ -204,7 +204,7 @@ export const scene6 = storyScene(timing, {
       hud: { subscribe: true },
       note: "Seamless Frame-0 loop + story-locked CTA: back in Honey Hall holding a poppy beside the 400 glowing jars.",
       stage: (t) => {
-        const w = moveBetween(at(H, 0, 0, 1.6), at(H, 0, 0, 0.8), t, 0, 0.8);
+        const w = moveBetween(at(H, 0, 0, 1.6), at(H, 0, 0, 0.8), t, 0, 0.8, { yaw: Math.PI });
         return (
           <>
             <SubscribeSign position={at(H, 0, 3.6, -1.2)} />

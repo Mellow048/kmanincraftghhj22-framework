@@ -136,7 +136,7 @@ export const scene5 = storyScene(timing, {
       look: "overworld-day",
       note: "Sam steps right beside Teller—not second anymore, walking side by side across the water.",
       stage: (t) => {
-        const w1 = moveBetween(at(B, -1.2, 0.25, -0.6), at(B, 2.2, 0.25, -0.6), t, 0, 1.4);
+        const w1 = moveBetween(at(B, -1.2, 0.25, -0.6), at(B, 1.5, 0.25, -1.4), t, 0, 1.4);
         const w2 = moveBetween(at(B, -1.2, 0.25, 0.6), at(B, 2.2, 0.25, 0.6), t, 0, 1.4);
         return (
           <>

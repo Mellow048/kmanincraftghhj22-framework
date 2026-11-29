@@ -30,7 +30,7 @@ export const scene3 = storyScene(timing, {
         <Kid
           position={at(V, -4.8, 0, -0.8)}
           rotationY={0.2}
-          animation="creep" animDistance={0.7}
+          animation={t < 0.75 ? "creep" : "idle"} blendTo="idle" blend={ease(ramp(t, 0.75, 0.95))} animDistance={0.7}
           face="grin"
           time={t}
           head={<Block position={[0, 0.16, 0]} size={[0.56, 0.44, 0.56]} color="#9ea8b4" />}

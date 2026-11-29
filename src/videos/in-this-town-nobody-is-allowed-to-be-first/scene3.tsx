@@ -39,11 +39,11 @@ export const scene3 = storyScene(timing, {
       shake: 0.022,
       note: "Five neighbors sprint past him shoving to grab second place!",
       stage: (t) => {
-        const w1 = moveBetween(at(V, 2.0, 0, 1.4), at(V, 5.2, 0, 1.4), t, 0, 1.2);
-        const w2 = moveBetween(at(V, 1.8, 0, 3.0), at(V, 5.4, 0, 3.0), t, 0, 1.2);
+        const w1 = moveBetween(at(V, 2.0, 0, 1.4), at(V, 4.5, 0, 1.4), t, 0, 1.2);
+        const w2 = moveBetween(at(V, 1.8, 0, 3.0), at(V, 4.7, 0, 3.0), t, 0, 1.2);
         return (
           <>
-            <Teller position={at(V, 3.8, 0, 2.2)} rotationY={Math.PI / 2} animation="stagger" animDistance={0.7} face="surprised" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <Teller position={at(V, 3.8, 0, 2.2)} rotationY={Math.PI / 2} animation={t < 1.3 ? "stagger" : "cower"} blendTo="cower" blend={ease(ramp(t, 1.3, 1.6))} face="surprised" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
             <Player who={1} scale={0.88} position={w1.position} rotationY={w1.rotationY} animation={w1.moving ? "run" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w1.animDistance} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
             <Player who={3} scale={0.88} position={w2.position} rotationY={w2.rotationY} animation={w2.moving ? "run" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w2.animDistance} face="grin" time={t + 0.15} headYaw={Math.sin(t * 2.0) * 0.14} />
           </>

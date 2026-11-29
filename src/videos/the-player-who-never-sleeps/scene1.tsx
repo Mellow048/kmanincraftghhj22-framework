@@ -171,7 +171,7 @@ export const scene1 = storyScene(timing, {
       look: "warm-room",
       note: "IRL house cutaway: his little brother hugs his knees on the couch, afraid of the dark.",
       stage: (t) => (
-        <ServerPlayer role="friendA" scale={0.78} position={at(I, 0, 0.42, -2.8)} rotationY={0} animation="cower" blendTo="idle" blend={ease(ramp(t, 0.15, 0.55))} face="scared" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+        <ServerPlayer role="friendA" scale={0.78} position={at(I, -0.55, 0.42, -2.15)} rotationY={0} animation="cower" blendTo="idle" blend={ease(ramp(t, 0.15, 0.55))} face="scared" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
       ),
     },
     {
@@ -196,7 +196,7 @@ export const scene1 = storyScene(timing, {
       look: "warm-room",
       note: "Inside the warm lamp-lit house, his little brother hops around playing safe.",
       stage: (t) => (
-        <ServerPlayer role="friendA" scale={0.78} position={at(I, 0, 0.42, -2.8)} rotationY={0} animation="jump" blendTo="idle" blend={ease(ramp(t, 0.08, 0.5))} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+        <ServerPlayer role="friendA" scale={0.78} position={at(I, -0.55, 0.42, -2.15)} rotationY={0} animation="jump" blendTo="idle" blend={ease(ramp(t, 0.08, 0.5))} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
       ),
     },
   ],

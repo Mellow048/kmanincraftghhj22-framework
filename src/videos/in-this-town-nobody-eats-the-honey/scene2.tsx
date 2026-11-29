@@ -71,7 +71,7 @@ export const scene2 = storyScene(timing, {
         <>
           <BeeHiveBox position={at(V, -4.8, 0, -2.2)} smoke time={t} />
           <BeeHiveBox position={at(V, -6.6, 0, -2.2)} smoke time={t + 0.4} />
-          <Mayor position={at(V, -3.8, 0, -0.4)} rotationY={Math.PI} animation="reach" blendTo="idle" blend={ease(ramp(t, 0.1, 0.52))} face="calm" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+          <Mayor position={at(V, -3.0, 0, -0.1)} rotationY={Math.PI} animation="reach" blendTo="idle" blend={ease(ramp(t, 0.1, 0.52))} face="calm" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
         </>
       ),
     },
