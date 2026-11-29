@@ -28,7 +28,7 @@ export const scene3 = storyScene(timing, {
       hud: { chat: [{ text: "Marcus joined the game", color: "#ffdd57" }] },
       note: "Next evening: Marcus steps inside the grand wooden hall and freezes in awe.",
       stage: (t) => {
-        const w = moveBetween(at(H, 0, 0, 6.2), at(H, 0, 0, 2.8), t, 0, 1.3);
+        const w = moveBetween(at(H, 1.5, 0, 6.2), at(H, 1.3, 0, 2.8), t, 0, 1.3);
         return (
           <ServerPlayer role="hero" nameTag="Marcus" position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "idle"} animDistance={w.animDistance} face="surprised" time={t} />
         );
