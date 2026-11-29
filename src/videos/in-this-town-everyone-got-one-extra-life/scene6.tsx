@@ -30,7 +30,7 @@ export const scene6 = storyScene(timing, {
   shots: [
     {
       cue: "7.sunset",
-      ...cam.twoShot({ a: at(H, -1.15, 0, 1.95), b: at(H, 2.0, 0, 0.85), dist: 5.6, to: 4.6, height: 1.5, fov: 42 }),
+      ...cam.twoShot({ a: at(H, -1.15, 0, 1.95), b: at(H, 1.85, 0, 0.85), dist: 3.2, to: 2.7, height: 1.5, fov: 42 }),
       zone: "home",
       look: "overworld-sunset",
       note: "Quiet golden sunset inside home as Dad walks from the shelf carrying the glass jar and sets it on the table in front of Leo.",
@@ -52,7 +52,7 @@ export const scene6 = storyScene(timing, {
               time={t}
             />
             <Leo
-              position={at(H, 2.0, 0, 0.85)}
+              position={at(H, 1.85, 0, 0.85)}
               rotationY={-1.15}
               animation="idle"
               lookAt={at(H, -1.0, 1.0, 0.8)}
@@ -96,7 +96,7 @@ export const scene6 = storyScene(timing, {
     },
     {
       cue: "7.two",
-      ...cam.twoShot({ a: at(H, -1.15, 0, 1.95), b: at(H, 2.0, 0, 0.85), dist: 5.4, to: 4.5, height: 1.4, fov: 42 }),
+      ...cam.twoShot({ a: at(H, -1.15, 0, 1.95), b: at(H, 1.85, 0, 0.85), dist: 3.2, to: 2.7, height: 1.4, fov: 42 }),
       zone: "home",
       look: "overworld-sunset",
       note: "Dad speaks gently while Leo gasps and hops back on 'zero', eyes wide.",
@@ -114,7 +114,7 @@ export const scene6 = storyScene(timing, {
               time={t}
             />
             <Leo
-              position={at(H, 2.0 + gaspK * 0.25, hop(t, zeroAt, 0.22, 0.26), 0.85)}
+              position={at(H, 1.85 + gaspK * 0.25, hop(t, zeroAt, 0.22, 0.26), 0.85)}
               rotationY={-1.2}
               animation="scared"
               blendTo="idle"

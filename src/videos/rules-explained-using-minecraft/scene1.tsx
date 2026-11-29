@@ -81,7 +81,7 @@ export const scene1 = storyScene(timing, {
         return (
           <>
             <SpawnChest position={at(S, 0, 0.04, -0.4)} />
-            <Griefer position={w.position} rotationY={w.rotationY} animation="walk" animDistance={w.animDistance} face="smug" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <Griefer position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w.animDistance} face="smug" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
           </>
         );
       },

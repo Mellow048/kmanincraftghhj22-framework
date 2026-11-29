@@ -118,7 +118,7 @@ export const scene2 = storyScene(timing, {
     },
     {
       cue: "3.dad",
-      ...cam.twoShot({ a: at(H, -1.9, 1.0, 0.4), b: at(H, -0.5, 0.4, 1.2), dist: 5.6, to: 4.6, height: 1.7, fov: 44, side: -1 }),
+      ...cam.twoShot({ a: at(H, -1.9, 1.0, 0.4), b: at(H, -0.5, 0.4, 1.2), dist: 3.2, to: 2.7, height: 1.7, fov: 44, side: -1 }),
       zone: "home",
       look: "warm-room",
       note: "Inside home, Dad walks down the wooden stairs right beside Leo, both glancing warmly at each other.",
@@ -184,7 +184,7 @@ export const scene2 = storyScene(timing, {
       ...cam.sweep({ on: at(H, -0.85, 1.92, -2.18), dist: 2.59, distTo: 2.12, fromYaw: -20, toYaw: 18, pitch: 8, fov: 38 , ease: "outCubic"}),
       zone: "home",
       look: "warm-room",
-      note: "Planted Clue #2: Crisp non-glare sweep onto the oak wall shelf holding the glass jar and cracked gold Totem wing.",
+      note: "OTS POV over Leo's shoulder: crisp non-glare sweep onto the oak wall shelf holding the glass jar and cracked gold Totem wing.",
       stage: (t) => {
         const w = moveBetween(at(H, 0.2, 0, -0.1), at(H, -0.35, 0, -0.75), t, 0, 1.1);
         return (

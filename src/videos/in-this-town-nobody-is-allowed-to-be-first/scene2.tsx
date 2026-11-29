@@ -63,7 +63,7 @@ export const scene2 = storyScene(timing, {
       note: "The Oldest Man strolls calmly behind everyone else, always going dead last.",
       stage: (t) => {
         const w = moveBetween(at(V, -3.5, 0, 3.5), at(V, 0.5, 0, 3.5), t, 0, 1.5);
-        return <Elder position={w.position} rotationY={w.rotationY} animation="walk" animDistance={w.animDistance} time={t} headYaw={Math.sin(t * 2.0) * 0.14} />;
+        return <Elder position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w.animDistance} time={t} headYaw={Math.sin(t * 2.0) * 0.14} />;
       },
     },
     {
@@ -73,7 +73,7 @@ export const scene2 = storyScene(timing, {
       note: "Teller walks toward the edge of the trees, staring curiously toward the hills.",
       stage: (t) => {
         const w = moveBetween(at(V, 0, 0, -3.2), at(V, 0, 0, -4.8), t, 0, 1.2);
-        return <Teller position={w.position} rotationY={0.25} animation="walk" animDistance={w.animDistance} face="uneasy" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />;
+        return <Teller position={w.position} rotationY={0.25} animation={w.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w.animDistance} face="uneasy" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />;
       },
     },
     {
@@ -106,7 +106,7 @@ export const scene2 = storyScene(timing, {
         return (
           <>
             <Teller position={at(V, -1.0, 0, -8.2)} rotationY={0.8} animation="idle" blendTo="lookAround" blend={ease(ramp(t, 0.2, 0.9))} face="uneasy" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-            <Elder position={w.position} rotationY={w.rotationY} animation="walk" animDistance={w.animDistance} time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <Elder position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w.animDistance} time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
           </>
         );
       },

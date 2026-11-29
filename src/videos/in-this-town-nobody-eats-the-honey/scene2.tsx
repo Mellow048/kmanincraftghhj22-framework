@@ -31,7 +31,7 @@ export const scene2 = storyScene(timing, {
       stage: (t) => {
         const w = moveBetween(at(V, -4.0, 0, 2.5), at(V, 1.5, 0, 2.5), t, 0, 1.5);
         return (
-          <Dad position={w.position} rotationY={w.rotationY} animation="walk" animDistance={w.animDistance} face="smile" time={t} headYaw={Math.sin(t * 2.0) * 0.14}>
+          <Dad position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w.animDistance} face="smile" time={t} headYaw={Math.sin(t * 2.0) * 0.14}>
             <PoppyFlower position={[0, -0.02, 0.24]} scale={1.1} />
           </Dad>
         );
@@ -46,7 +46,7 @@ export const scene2 = storyScene(timing, {
         const w = moveBetween(at(V, -1.5, 0, 2.5), at(V, 2.5, 0, 2.5), t, 0, 1.5);
         return (
           <>
-            <Dad position={w.position} rotationY={w.rotationY} animation="walk" animDistance={w.animDistance} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14}>
+            <Dad position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w.animDistance} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14}>
               <PoppyFlower position={[0, -0.02, 0.24]} scale={1.1} />
             </Dad>
             {[1, 2, 3, 4, 5, 6].map((n) => (

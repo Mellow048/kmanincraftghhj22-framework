@@ -264,7 +264,7 @@ export const scene2 = storyScene(timing, {
         <>
           <BlueRoofCottage position={at(S, 0, 0, 10.5)} roofMode="glowing" />
           <ServerCrowd members={[{ role: "friendA", position: at(S, -2.5, 0, 7.6), rotationY: 0, animation: "reach" }, { role: "mom", position: at(S, 2.5, 0, 7.6), rotationY: 0, animation: "reach" }]} time={t} />
-          <ServerPlayer role="hero" position={at(S, -1.2 + s * 2.4, hop(t, 0.3, 0.2, 0.3), 5.6)} rotationY={0.5} animation="walk" animDistance={2.4 * s} face="grin" time={t} />
+          <ServerPlayer role="hero" position={at(S, -1.2 + s * 2.4, hop(t, 0.3, 0.2, 0.3), 5.6)} rotationY={Math.PI / 2} animation={s < 0.92 ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.5, 1.75))} animDistance={2.4 * s} face="grin" time={t} />
           </>
         );
       },

@@ -126,7 +126,7 @@ export const scene5 = storyScene(timing, {
       note: "Nobody shoves, nobody hides—Teller proudly takes the very first step onto the sunlit bridge.",
       stage: (t) => {
         const w = moveBetween(at(B, -4.8, 0.25, -0.5), at(B, 0.2, 0.25, -0.5), t, 0, 1.4);
-        return <Teller position={w.position} rotationY={w.rotationY} animation="walk" animDistance={w.animDistance} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />;
+        return <Teller position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w.animDistance} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />;
       },
     },
     {
@@ -140,8 +140,8 @@ export const scene5 = storyScene(timing, {
         const w2 = moveBetween(at(B, -1.2, 0.25, 0.6), at(B, 2.2, 0.25, 0.6), t, 0, 1.4);
         return (
           <>
-            <Teller position={w1.position} rotationY={w1.rotationY} animation="walk" animDistance={w1.animDistance} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-            <Sam position={w2.position} rotationY={w2.rotationY} animation="walk" animDistance={w2.animDistance} face="grin" time={t + 0.15} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <Teller position={w1.position} rotationY={w1.rotationY} animation={w1.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w1.animDistance} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <Sam position={w2.position} rotationY={w2.rotationY} animation={w2.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w2.animDistance} face="grin" time={t + 0.15} headYaw={Math.sin(t * 2.0) * 0.14} />
           </>
         );
       },
@@ -157,8 +157,8 @@ export const scene5 = storyScene(timing, {
         const w2 = moveBetween(at(B, -5.5, 0.25, 0.6), at(B, 0.5, 0.25, 0.6), t, 0, 1.5);
         return (
           <>
-            <Player who={1} scale={0.88} position={w1.position} rotationY={w1.rotationY} animation="walk" animDistance={w1.animDistance} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-            <Player who={3} scale={0.88} position={w2.position} rotationY={w2.rotationY} animation="walk" animDistance={w2.animDistance} face="grin" time={t + 0.2} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <Player who={1} scale={0.88} position={w1.position} rotationY={w1.rotationY} animation={w1.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w1.animDistance} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <Player who={3} scale={0.88} position={w2.position} rotationY={w2.rotationY} animation={w2.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w2.animDistance} face="grin" time={t + 0.2} headYaw={Math.sin(t * 2.0) * 0.14} />
             <Player who={4} scale={0.88} position={at(B, 2.8, 0.25, 0)} rotationY={Math.PI / 2} animation="cheer" blendTo="idle" blend={ease(ramp(t, 0.08, 0.5))} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
           </>
         );
@@ -172,7 +172,7 @@ export const scene5 = storyScene(timing, {
       note: "Even the silver-haired Oldest Man smiles and walks near the front of the town.",
       stage: (t) => {
         const w = moveBetween(at(B, 0.2, 0.25, 0), at(B, 2.4, 0.25, 0), t, 0, 1.3);
-        return <Elder position={w.position} rotationY={w.rotationY} animation="walk" animDistance={w.animDistance} time={t} headYaw={Math.sin(t * 2.0) * 0.14} />;
+        return <Elder position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w.animDistance} time={t} headYaw={Math.sin(t * 2.0) * 0.14} />;
       },
     },
     {

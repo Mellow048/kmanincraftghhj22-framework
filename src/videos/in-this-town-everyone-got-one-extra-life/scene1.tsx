@@ -29,7 +29,7 @@ export const scene1 = storyScene(timing, {
   shots: [
     {
       cue: "1.tower",
-      ...cam.push({ on: at(V, 0, 9.5, -9.2), dist: 14.2, to: 11.4, yaw: 14, pitch: -16, fov: 44 }),
+      ...cam.push({ on: at(V, 0, 9.5, -9.2), dist: 8.2, to: 6.9, yaw: 14, pitch: -16, fov: 44 }),
       zone: "village",
       shake: 0.022,
       note: "Dynamic push-in up toward the sunlit clocktower as three kids sprint to the front parapet holding golden Totems while villagers stroll below.",
@@ -140,7 +140,7 @@ export const scene1 = storyScene(timing, {
     },
     {
       cue: "1.zero",
-      ...cam.front({ actor: at(V, 0, 0, 2.2), dist: 2.8, to: 2.25, fov: 40, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
+      ...cam.front({ actor: at(V, 0, 0, 2.2), dist: 4.4, to: 3.6, fov: 40, screenOffset: [0, 0.06] , ease: "inOutCubic"}),
       zone: "village",
       hud: { banner: { text: "0 EXTRA LIVES", color: "#ff4f42" } },
       note: "Push-in front shot on Leo stepping forward and shrugging with empty hands as 'zero' lands, while two kids walk past behind him.",
@@ -148,7 +148,7 @@ export const scene1 = storyScene(timing, {
         const zeroAt = wordAt("1.zero", "zero");
         const w = moveBetween(at(V, 0, 0, 0.9), at(V, 0, 0, 2.2), t, 0, Math.max(0.5, zeroAt));
         const shrugK = ease(ramp(t, zeroAt - 0.1, zeroAt + 0.25));
-        const bg = moveBetween(at(V, -4.2, 0, -2.2), at(V, 2.2, 0, -2.2), t, 0, 2.0);
+        const bg = moveBetween(at(V, -4.2, 0, -1.5), at(V, 2.2, 0, -1.5), t, 0, 2.0);
         return (
           <>
             <Leo

@@ -163,7 +163,7 @@ export const scene2 = storyScene(timing, {
         return (
           <>
             <RuleBoard position={at(S, 0, 1.8, -2.6)} mode="order" width={3.0} height={1.5} />
-            <EliteLead variant="pres" nameTag="Mod" position={w.position} rotationY={w.rotationY} animation="walk" animDistance={w.animDistance} face="calm" time={t} />
+            <EliteLead variant="pres" nameTag="Mod" position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w.animDistance} face="calm" time={t} />
           </>
         );
       },

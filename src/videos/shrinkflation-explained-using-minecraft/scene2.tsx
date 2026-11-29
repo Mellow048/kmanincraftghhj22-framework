@@ -69,7 +69,7 @@ export const scene2 = storyScene(timing, {
         const w = moveBetween(at(B, 0, 0, 0.6), at(B, 0, 0, 5.4), t, 0, 1.4);
         return (
           <>
-            <CitizenLead variant="leo" nameTag="Felint" position={w.position} rotationY={0} animation="walk" animDistance={w.animDistance} face="frown" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <CitizenLead variant="leo" nameTag="Felint" position={w.position} rotationY={0} animation={w.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w.animDistance} face="frown" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
             <ExplainerCrowd
               positions={[
                 [w.position[0] - 1.6, 0, w.position[2] + 0.4],

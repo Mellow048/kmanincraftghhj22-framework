@@ -419,11 +419,10 @@ export function directionReport(film, timing, topic, script, { replayLegacy = fa
         }
         prevZone = s.zone;
         prevYawDeg = yaw0;
-        const stageSrc = typeof s.stage === "function" ? s.stage.toString() : "";
-        if (/animDistance|animation:\s*["'](?:walk|run)["']|moveBetween\(/.test(stageSrc)) locomotionShots++;
-        cheerCount += (stageSrc.match(/animation:\s*["']cheer["']/g) || []).length;
-        waveCount += (stageSrc.match(/animation:\s*["']wave["']/g) || []).length;
-        pointCount += (stageSrc.match(/animation:\s*["']point["']/g) || []).length;
+        let shotMoved = false;
+        let shotCheer = 0;
+        let shotWave = 0;
+        let shotPoint = 0;
       }
       // Same threshold as pickShot: the earliest output frame that actually selects it.
       const first = Math.max(0, Math.ceil((s.at - 1e-6) * fps));
@@ -495,6 +494,11 @@ export function directionReport(film, timing, topic, script, { replayLegacy = fa
           const pts = actorSamples.map((list) => list[k]);
           const maxMove = Math.max(0, ...pts.map((pt) => gap(pt.pos, pts[0].pos)));
           const totalHoriz = Math.hypot(pts[pts.length - 1].pos[0] - pts[0].pos[0], pts[pts.length - 1].pos[2] - pts[0].pos[2]);
+          if (totalHoriz >= 0.30 && !shotMoved) { shotMoved = true; locomotionShots++; }
+          const sampleAnims = new Set(pts.map((pt) => pt.props.animation));
+          if (sampleAnims.has('cheer')) shotCheer++;
+          if (sampleAnims.has('wave')) shotWave++;
+          if (sampleAnims.has('point')) shotPoint++;
           const totalVert = Math.max(0, ...pts.map((pt) => Math.abs(pt.pos[1] - pts[0].pos[1])));
           const hasPos = pts.some((pt) => Array.isArray(pt.props.position));
           const hasAlt = pts.some((pt) => pt.props.shift !== undefined || pt.props.at !== undefined || pt.props.positions !== undefined);

@@ -41,7 +41,7 @@ export const scene4 = storyScene(timing, {
       stage: (t) => {
         const w = moveBetween(at(V, 0, 0, -9.2), at(V, 0, 0, -12.0), t, 0, 1.4);
         return (
-          <Teller position={w.position} rotationY={w.rotationY} animation="walk" animDistance={w.animDistance} face="brave" time={t} headYaw={Math.sin(t * 2.0) * 0.14}>
+          <Teller position={w.position} rotationY={w.rotationY} animation={w.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w.animDistance} face="brave" time={t} headYaw={Math.sin(t * 2.0) * 0.14}>
             <HandTorch position={[0, 0.02, 0.24]} scale={1.1} />
           </Teller>
         );

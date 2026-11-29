@@ -120,8 +120,8 @@ export const scene3 = storyScene(timing, {
         const w2 = moveBetween(at(B, -5.4, 0.25, 0), at(B, 1.4, 0.25, 0), t, 0, 1.5);
         return (
           <>
-            <Teller position={w1.position} rotationY={w1.rotationY} animation="walk" animDistance={w1.animDistance} face="smile" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-            <Sam position={w2.position} rotationY={w2.rotationY} animation="walk" animDistance={w2.animDistance} face="worried" time={t + 0.2} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <Teller position={w1.position} rotationY={w1.rotationY} animation={w1.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w1.animDistance} face="smile" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <Sam position={w2.position} rotationY={w2.rotationY} animation={w2.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w2.animDistance} face="worried" time={t + 0.2} headYaw={Math.sin(t * 2.0) * 0.14} />
           </>
         );
       },
@@ -137,7 +137,7 @@ export const scene3 = storyScene(timing, {
         return (
           <>
             <Teller position={w1.position} rotationY={w1.rotationY} animation="run" animDistance={w1.animDistance} face="grin" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
-            <Sam position={w2.position} rotationY={w2.rotationY} animation="walk" animDistance={w2.animDistance} face="calm" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
+            <Sam position={w2.position} rotationY={w2.rotationY} animation={w2.moving ? "walk" : "idle"} blendTo="idle" blend={ease(ramp(t, 1.55, 1.8))} animDistance={w2.animDistance} face="calm" time={t} headYaw={Math.sin(t * 2.0) * 0.14} />
           </>
         );
       },
