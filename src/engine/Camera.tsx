@@ -148,7 +148,7 @@ export const Camera: React.FC<{ shots: Shot[]; duration: number; sceneId?: strin
     // Runs at priority -1, after the SceneColliderCollector (-2) filled this frame's
     // colliders, so the subject always stays framed even when walls crowd the boom.
     if (cworld) {
-      const r = cworld.resolveCameraLadder(target, [position.x, position.y, position.z]);
+      const r = cworld.resolveCameraLadder([target.x, target.y, target.z], [position.x, position.y, position.z]);
       position.set(r.position[0], r.position[1], r.position[2]);
     }
     camera.position.copy(position);
